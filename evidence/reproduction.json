@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "bytes": 950156,
+  "firmware_sha256": "b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2",
+  "byte_identical_to_release": true,
+  "payload_bytes": 4652,
+  "scope": "source/toolchain reproduction, not a new hardware test"
+}

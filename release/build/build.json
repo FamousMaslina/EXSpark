@@ -1,0 +1,27 @@
+{
+  "source_base": "0x1780000",
+  "source_bytes": 524288,
+  "output_name": "SDRAM   BIN",
+  "output_profile": "ram-and-nor-preservation-v2",
+  "preserve_bytes": 98304,
+  "nor_sources": [
+    {
+      "address": "0x0",
+      "bytes": 65536
+    },
+    {
+      "address": "0xf8000",
+      "bytes": 32768
+    }
+  ],
+  "payload_bytes": 4652,
+  "sources": {
+    "slice.c": "24e12041ffab13120f66091849313a6f09e390b94ea9955120c7d762c858b5c6",
+    "target.c": "e99bfe79423da5b0be204e32505112a2c7f62f78ec325a5615cf28ec073815e0",
+    "hooks.c": "a288be80b97561c40a43e82bcb1449ff821747f602ab1082586dda8607b621b9",
+    "open.S": "de7df3202fde9f95ce176deede27d563e258f7e4c6013f68e444b02fd8d86a76",
+    "payload.h": "82f595528f84fca8dc9464f847d39b3df9c3b597b8a06c18626d07cc50f10403",
+    "payload.ld": "e0787d2c573cbc6b0ebd281fd50f96d36b2ff8c247c72bb6ff6f1beb07628607",
+    "build.py": "12b74ddfd5fad82853dfddf4331d93a9b6fce15410a89c1785471f491cc85067"
+  }
+}

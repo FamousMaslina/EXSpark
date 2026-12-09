@@ -1,0 +1,189 @@
+{
+  "stock": {
+    "region": "global",
+    "version": "v973u-75",
+    "path": "fw\\OLYMPUS_C-2\\C-2\\Firmware v973u-75\\Firmware.bin",
+    "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+    "payload_sha256": "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+    "package_bytes": 950156,
+    "header_bytes": 96,
+    "load_base": "0x10000",
+    "payload_bytes": 950060,
+    "end_exclusive": "0xf7f2c"
+  },
+  "candidate_sha256": "b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2",
+  "candidate_payload_sha256": "741f960cb96f30fe03e88e5f25229314dbcd00440785cd181bc6d2d03887ec95",
+  "patches": [
+    {
+      "address": "0x86d8c",
+      "package_offset": "0x76dec",
+      "bytes": 8,
+      "original_sha256": "f7159acabd3ca53f22f7e8dfd9a328c4895cf50a203de37deed039a20411f5a9",
+      "patched_sha256": "e50b97896ee046df0edf3e24cbbf238f133c085ccf8222c12412a1583558d1e0",
+      "original_hex": "9de3bf98b92f2018",
+      "patched_hex": "81c3e00890103fff",
+      "reason": "DPOF formatter disabled: return -1"
+    },
+    {
+      "address": "0x86d94",
+      "package_offset": "0x76df4",
+      "bytes": 4652,
+      "original_sha256": "c8d5de1bb9c588940eff52cc5bac07cba7cc6d1fa33e64387971e1a52c94747e",
+      "patched_sha256": "7e705c5210dafefff159efcf6e31ed26a865bd5683b7f61d446d924830dc50aa",
+      "original_hex": null,
+      "patched_hex": null,
+      "reason": "compiled memory-slice payload in DPOF formatter body"
+    },
+    {
+      "address": "0x8ab34",
+      "package_offset": "0x7ab94",
+      "bytes": 8,
+      "original_sha256": "949d47f3b466555d338107ca21e9c86ac6b72f62b33af350b5b7246f61c96c20",
+      "patched_sha256": "14f6126c80d9d57d6ee7ad83d4efcec7ebf6a73d7b84935da3daa2cc51f785ef",
+      "original_hex": "9de3bf8829005fbe",
+      "patched_hex": "81c3e00890102001",
+      "reason": "DPOF writer disabled: return 1 before any operation"
+    },
+    {
+      "address": "0x4555c",
+      "package_offset": "0x355bc",
+      "bytes": 4,
+      "original_sha256": "fcc2c49c230e1cd6cd23cb130f8ac4fa08a9e71b832b010628ef148469955ce5",
+      "patched_sha256": "ad07092ab69840bcdc6bac430b60bff28263a947f8da985e544c0e8a8da58af1",
+      "original_hex": "40023010",
+      "patched_hex": "40010998",
+      "reason": "c2_metadata"
+    },
+    {
+      "address": "0x45598",
+      "package_offset": "0x355f8",
+      "bytes": 4,
+      "original_sha256": "9a346db9815f8176f00d8890115317fffcf324e54923b83d4ca97c8fec772079",
+      "patched_sha256": "f965fb23356278726edc31d82deaaf82f69b0cce2a50349f265a23baff1e994b",
+      "original_hex": "40023001",
+      "patched_hex": "40010989",
+      "reason": "c2_metadata"
+    },
+    {
+      "address": "0x98350",
+      "package_offset": "0x883b0",
+      "bytes": 4,
+      "original_sha256": "f5c238330103e3ab0ab7b5133dd2eb82cbd1fcbd71b75d3640f88b72c7b68e3d",
+      "patched_sha256": "dff0742b9c7a41bd780f7cfaaa5f2a5cbfee369aa541a9e8508ba5bb4bdbee8e",
+      "original_hex": "7ffebe69",
+      "patched_hex": "7fffbedf",
+      "reason": "c2_playback_open"
+    },
+    {
+      "address": "0x9835c",
+      "package_offset": "0x883bc",
+      "bytes": 4,
+      "original_sha256": "9cafa90d01d3020c154a2dce58ad66b75c97590065c5744de8d78420cb3733e8",
+      "patched_sha256": "cf466c50c018641f29c1e78ec6fc6d7ed8b0d94ac1b0710e6452e63b290a760c",
+      "original_hex": "7ffec20e",
+      "patched_hex": "7fffbeaf",
+      "reason": "c2_playback_close"
+    },
+    {
+      "address": "0x9644c",
+      "package_offset": "0x864ac",
+      "bytes": 4,
+      "original_sha256": "332004e01cb916928d74d510ffd82980ce52c1c4e7280f760953859bb9bb73d9",
+      "patched_sha256": "871002941ca2be8a8267ea8e83201338193f42b7f96caf540e9af29010541fd4",
+      "original_hex": "7ffec62a",
+      "patched_hex": "7fffc6a0",
+      "reason": "c2_playback_open"
+    },
+    {
+      "address": "0x96458",
+      "package_offset": "0x864b8",
+      "bytes": 4,
+      "original_sha256": "8158ed6fb2ace2ee5225e8c6bf3aa7eb0abf5f55e47aeb6c3672301f706826be",
+      "patched_sha256": "ce10e356b0ceb5fd1c9a8cb132ab7f4011a6eecf6205383d0e616fac213c496c",
+      "original_hex": "7ffec9cf",
+      "patched_hex": "7fffc670",
+      "reason": "c2_playback_close"
+    },
+    {
+      "address": "0x9b810",
+      "package_offset": "0x8b870",
+      "bytes": 4,
+      "original_sha256": "555eba47650b8b00daebb539caa90a09ea5d6a8958ce284413df41b79311c0d4",
+      "patched_sha256": "d0f0f5a9636f02bbab5b28d29eea852f8fb2d826a33c7f3d75de5407259035fe",
+      "original_hex": "7ffeb139",
+      "patched_hex": "7fffb1af",
+      "reason": "c2_playback_open"
+    },
+    {
+      "address": "0x9b81c",
+      "package_offset": "0x8b87c",
+      "bytes": 4,
+      "original_sha256": "8b1852e0ff8c5b221be14ced096a7350098a22ca8c5f7d146b61f45061b07b48",
+      "patched_sha256": "90c3f97870cc997a1bc6d895f90d7f9199ba5c329dc4f6aadcb8cc84f9d211cb",
+      "original_hex": "7ffeb4de",
+      "patched_hex": "7fffb17f",
+      "reason": "c2_playback_close"
+    }
+  ],
+  "changed_payload_bytes": 4380,
+  "protected_ranges_unchanged": [
+    {
+      "name": "native updater",
+      "start": "0x2f380",
+      "end_exclusive": "0x30d00",
+      "sha256": "6b7f8419615425272a85cf274376c738369e5d16a324646fe4deafb32149825c"
+    },
+    {
+      "name": "card detection/parser",
+      "start": "0x363c0",
+      "end_exclusive": "0x36ca4",
+      "sha256": "debddfd4ac501cf8a0ef0ad6c01decf258f1607431005db315786094e09d86e6"
+    },
+    {
+      "name": "update confirmation",
+      "start": "0xb1780",
+      "end_exclusive": "0xb1814",
+      "sha256": "f8c00f32b7ade40d6b80627d0dd55c541f13917750cda4ef7c0c108fdf752ff0"
+    },
+    {
+      "name": "shared application open/close",
+      "start": "0x47cf4",
+      "end_exclusive": "0x491a0",
+      "sha256": "cfb6624543e5040bbec2f04222a9c0e48bd6755d269bbe61be67c0f517f484e8"
+    },
+    {
+      "name": "stock storage/filesystem",
+      "start": "0x15ba8",
+      "end_exclusive": "0x276c0",
+      "sha256": "9a5e60801329486069e72ca73c8cbc521d38863761af533ce67521c47f578b64"
+    },
+    {
+      "name": "runtime initialization",
+      "start": "0xdca70",
+      "end_exclusive": "0xdcd00",
+      "sha256": "90d2314e5238fcc93ae2eecf95022d04048a95428b87379a44fc1a0f44013f12"
+    },
+    {
+      "name": "startup records",
+      "start": "0xf7ef8",
+      "end_exclusive": "0xf7f2c",
+      "sha256": "ef15fad87ac8b6b10f2d2da773f81910c03bac427ce6502cfb1586d694231cb4"
+    },
+    {
+      "name": "DPOF reader used before update probe",
+      "start": "0x8a27c",
+      "end_exclusive": "0x8ab34",
+      "sha256": "8e2b883eaa1dcac2107a76ae238e610e794e5737a63a4c14ecb8637a2cdb8d69"
+    }
+  ],
+  "formatter_incoming_references": [
+    {
+      "site": "0x8b020",
+      "target": "0x86d8c",
+      "kind": "direct_call"
+    }
+  ],
+  "build": "c2-dump-update\\build\\ram-preserve-final-c",
+  "version_policy": "Original VER and DVR retained; stock parser accepts equal/lower/higher labels offline",
+  "status": "candidate; release requires native integration/error matrix and update checks"
+}

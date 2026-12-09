@@ -1,0 +1,7 @@
+# Preserve exact copied bytes and the release manifest across checkouts.
+* -text
+*.bin binary
+*.BIN binary
+*.elf binary
+*.JPG binary
+*.png binary

@@ -1,0 +1,28 @@
+Third-party firmware and distribution scope
+
+The exact original Olympus Global update is included at:
+  fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin
+  SHA-256 9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8
+
+The combined Olympus + EXSpark image is:
+  release/Firmware/firmware.bin
+  SHA-256 b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2
+
+The original firmware and retained Olympus program/resource bytes are
+proprietary third-party material, not covered by this project's GPL grant.
+The modified image contains EXSpark additions and retained Olympus code; the
+GPL grant concerns the EXSpark contributions, subject to LICENSE-EXCEPTION.
+No complete Olympus firmware source is available in this repository.
+
+No grant permitting public redistribution of the Olympus firmware has been
+identified in the supplied materials. These copies are retained for exact
+local reproducibility and restoration research. Their presence does not
+establish that public redistribution is permitted. A public source/patch-only
+distribution can identify the required stock package by hash and require it
+to be supplied separately.
+
+Olympus, C-2 and D-230 are names of their respective rights holders. This is
+an independent research project, not an official Olympus release.
+
+The EXSpark wordmark was copied unchanged from the project owner's supplied
+root asset. No Olympus logo or endorsement is used by this project.

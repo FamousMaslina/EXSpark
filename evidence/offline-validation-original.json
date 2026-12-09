@@ -1,0 +1,88 @@
+{
+  "status": "offline checks passed; experimental hardware test only",
+  "created_utc": "2026-12-09T19:06:49.557124+00:00",
+  "firmware_sha256": "b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2",
+  "stock_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+  "profile": {
+    "RAM_base": "0x1780000",
+    "RAM_bytes": 524288,
+    "NOR_boot_bytes": 65536,
+    "NOR_tail_base": "0xf8000",
+    "NOR_tail_bytes": 32768
+  },
+  "checks": {
+    "native_matrix": {
+      "file": "evidence\\ram-preserve-final-matrix\\report.json",
+      "sha256": "3d5970f3e2753a636c2d8c8769ed059114f67803b85d9f512a47f5a3f238667c"
+    },
+    "step": {
+      "file": "evidence\\ram-preserve-final-step\\report.json",
+      "sha256": "aa3b1de726730d62bccb271e2848ff82497d6564c328a7d5cc0d10991670ae00"
+    },
+    "mode": {
+      "file": "evidence\\ram-preserve-final-mode\\report.json",
+      "sha256": "ed10d53ccde59e2da895cd6e557afa2579344a4410c231eececa2f6ba4172b8b"
+    },
+    "updater": {
+      "file": "evidence\\ram-preserve-final-updater-v2\\report.json",
+      "sha256": "35e2cacbaa6b30217b15f0007b41e968fe445cd3c96a791edd2871f11dee02d8"
+    },
+    "updater_detail": {
+      "file": "evidence\\ram-preserve-final-updater-v2\\checks.json",
+      "sha256": "d0992e356314478cc2346fd12f03260bbd786a62fc7eb5df9c598784e2d69fb0"
+    },
+    "independent_audit": {
+      "file": "evidence\\ram-preserve-final-c-audit.json",
+      "sha256": "07a41f1480f908768d6b2c08b07a07403bd779a6c88019b0ebd08d888ff5d15d"
+    },
+    "host_protocol": {
+      "file": "evidence\\ram-preserve-final-host.json",
+      "sha256": "09980d32ff4cf944b6bdd19542bd39b8caef4cea569ef00e3c915e0c25110016"
+    },
+    "owned_trigger": {
+      "file": "evidence\\owned-trigger-compatibility.json",
+      "sha256": "080a2baf781148f7312adbba4b724a8331bde48e87835a769a8d67f90fbb0da1"
+    },
+    "read_hook_control": {
+      "file": "evidence\\ram-preserve-final-read-hook-differential.json",
+      "sha256": "4393d71c1bbbcb9ffd451a189a6452dceb346ad1e7de78a45b7552f5006fdbc5"
+    },
+    "reproducibility": {
+      "file": "evidence\\ram-preserve-final-reproducibility-v2.json",
+      "sha256": "a3cb1f0eed10ff6520828e4ea295af89810d1b8c7451e138fe1d2ec2e6f3561e"
+    }
+  },
+  "native_cases": 32,
+  "host_cases": 22,
+  "harness_integrity": [
+    {
+      "folder": "exsharness",
+      "result": {
+        "name": "EXS-Harness",
+        "version": "1.3",
+        "files_verified": 18,
+        "manifest_sha256": "c603831decd9e5e37697812263568a4ed7c747d69b56a2b2b76431c6c8ab73e2",
+        "status": "passed"
+      }
+    },
+    {
+      "folder": "exsharness-full",
+      "result": {
+        "name": "EXS-Harness Full",
+        "version": "3.3",
+        "files_verified": 38,
+        "manifest_sha256": "a00ba6c640a83f171d0ac105c81de503d0ab5a1f0b65f3c6abc3b37edbebe667",
+        "status": "passed"
+      }
+    }
+  ],
+  "scope_changes": "User explicitly selected one 512 KiB RAM range and replaced full NOR with boot64K plus tail32K",
+  "limits": [
+    "No physical flash, boot or camera playback test",
+    "Host raw filesystem and NAND dispatcher fixtures",
+    "No complete ASIC/JPEG/interrupt/cache/power-loss model",
+    "CPU data mapping, especially boot NOR at zero, needs hardware validation",
+    "RAM is live and includes dumper/stock activity",
+    "Physical indicator behavior unmeasured"
+  ]
+}

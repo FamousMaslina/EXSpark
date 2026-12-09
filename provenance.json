@@ -1,0 +1,198 @@
+{
+  "release": "EXSpark V0.1",
+  "date": "2026-12-09",
+  "copied_inputs": {
+    "src/slice.c": {
+      "source": "c2-dump-update/slice.c",
+      "source_sha256": "24e12041ffab13120f66091849313a6f09e390b94ea9955120c7d762c858b5c6",
+      "copied_sha256": "24e12041ffab13120f66091849313a6f09e390b94ea9955120c7d762c858b5c6",
+      "adapted": false,
+      "published_sha256": "24e12041ffab13120f66091849313a6f09e390b94ea9955120c7d762c858b5c6"
+    },
+    "src/target.c": {
+      "source": "c2-dump-update/target.c",
+      "source_sha256": "e99bfe79423da5b0be204e32505112a2c7f62f78ec325a5615cf28ec073815e0",
+      "copied_sha256": "e99bfe79423da5b0be204e32505112a2c7f62f78ec325a5615cf28ec073815e0",
+      "adapted": false,
+      "published_sha256": "e99bfe79423da5b0be204e32505112a2c7f62f78ec325a5615cf28ec073815e0"
+    },
+    "src/hooks.c": {
+      "source": "c2-dump-update/hooks.c",
+      "source_sha256": "a288be80b97561c40a43e82bcb1449ff821747f602ab1082586dda8607b621b9",
+      "copied_sha256": "a288be80b97561c40a43e82bcb1449ff821747f602ab1082586dda8607b621b9",
+      "adapted": false,
+      "published_sha256": "a288be80b97561c40a43e82bcb1449ff821747f602ab1082586dda8607b621b9"
+    },
+    "src/open.S": {
+      "source": "c2-dump-update/open.S",
+      "source_sha256": "de7df3202fde9f95ce176deede27d563e258f7e4c6013f68e444b02fd8d86a76",
+      "copied_sha256": "de7df3202fde9f95ce176deede27d563e258f7e4c6013f68e444b02fd8d86a76",
+      "adapted": false,
+      "published_sha256": "de7df3202fde9f95ce176deede27d563e258f7e4c6013f68e444b02fd8d86a76"
+    },
+    "src/payload.h": {
+      "source": "c2-dump-update/payload.h",
+      "source_sha256": "82f595528f84fca8dc9464f847d39b3df9c3b597b8a06c18626d07cc50f10403",
+      "copied_sha256": "82f595528f84fca8dc9464f847d39b3df9c3b597b8a06c18626d07cc50f10403",
+      "adapted": false,
+      "published_sha256": "82f595528f84fca8dc9464f847d39b3df9c3b597b8a06c18626d07cc50f10403"
+    },
+    "src/payload.ld": {
+      "source": "c2-dump-update/payload.ld",
+      "source_sha256": "e0787d2c573cbc6b0ebd281fd50f96d36b2ff8c247c72bb6ff6f1beb07628607",
+      "copied_sha256": "e0787d2c573cbc6b0ebd281fd50f96d36b2ff8c247c72bb6ff6f1beb07628607",
+      "adapted": false,
+      "published_sha256": "e0787d2c573cbc6b0ebd281fd50f96d36b2ff8c247c72bb6ff6f1beb07628607"
+    },
+    "src/build.py": {
+      "source": "c2-dump-update/build.py",
+      "source_sha256": "12b74ddfd5fad82853dfddf4331d93a9b6fce15410a89c1785471f491cc85067",
+      "copied_sha256": "12b74ddfd5fad82853dfddf4331d93a9b6fce15410a89c1785471f491cc85067",
+      "adapted": false,
+      "published_sha256": "12b74ddfd5fad82853dfddf4331d93a9b6fce15410a89c1785471f491cc85067"
+    },
+    "src/session.py": {
+      "source": "c2-dump-update/session.py",
+      "source_sha256": "8be1976efa3fc83869524ad9417f8ed6aad968bf028941a8a49d349800a88526",
+      "copied_sha256": "8be1976efa3fc83869524ad9417f8ed6aad968bf028941a8a49d349800a88526",
+      "adapted": false,
+      "published_sha256": "8be1976efa3fc83869524ad9417f8ed6aad968bf028941a8a49d349800a88526"
+    },
+    "src/trigger.py": {
+      "source": "c2-dump-update/trigger.py",
+      "source_sha256": "523ed76c7aa5cdf032fdd5ddddbece20c0b1f504a3684acccb880f52a7eea7be",
+      "copied_sha256": "523ed76c7aa5cdf032fdd5ddddbece20c0b1f504a3684acccb880f52a7eea7be",
+      "adapted": true,
+      "published_sha256": "86b5e1c7b0459e28d12817a59f3ff14c4a2876e7d75e94cc76a00c667810f0b2"
+    },
+    "src/candidate.py": {
+      "source": "c2-dump-update/candidate.py",
+      "source_sha256": "0a68321761f64cd0e957302f2e819acf4259a9c90c6b3eef8f14a2023468ee5d",
+      "copied_sha256": "0a68321761f64cd0e957302f2e819acf4259a9c90c6b3eef8f14a2023468ee5d",
+      "adapted": true,
+      "published_sha256": "71fc1e9190bb7c68ef92190181b3d0a1ca7d689b086f4cca223f19d18e390ae8"
+    },
+    "src/check_card.py": {
+      "source": "c2-dump-update/check_card.py",
+      "source_sha256": "88a3ce8be807e05d92cccc544f5cb3a56526b8cf2ad8bc0f22c15a8cf79a043d",
+      "copied_sha256": "88a3ce8be807e05d92cccc544f5cb3a56526b8cf2ad8bc0f22c15a8cf79a043d",
+      "adapted": true,
+      "published_sha256": "02d8342dd6bf01b6fa6c645d34b99f50dbc138a393ad79f15eafc930d654b0c2"
+    },
+    "support/c2re/__init__.py": {
+      "source": "exsharness-full/c2re/__init__.py",
+      "source_sha256": "cb283f29649d891e621bb632a24c0ca0aa3ce0a632a63bf9cb4088978d1f3a65",
+      "copied_sha256": "cb283f29649d891e621bb632a24c0ca0aa3ce0a632a63bf9cb4088978d1f3a65",
+      "adapted": false,
+      "published_sha256": "cb283f29649d891e621bb632a24c0ca0aa3ce0a632a63bf9cb4088978d1f3a65"
+    },
+    "support/c2re/firmware.py": {
+      "source": "exsharness-full/c2re/firmware.py",
+      "source_sha256": "dfb021522434348249f96c8472455e010fe88f2ae30591fffe4fc5c87ad0a16a",
+      "copied_sha256": "dfb021522434348249f96c8472455e010fe88f2ae30591fffe4fc5c87ad0a16a",
+      "adapted": false,
+      "published_sha256": "dfb021522434348249f96c8472455e010fe88f2ae30591fffe4fc5c87ad0a16a"
+    },
+    "support/c2re/fat.py": {
+      "source": "exsharness-full/c2re/fat.py",
+      "source_sha256": "214444e042c4bb007aaf73d76f0b9354316f8b124b4042fbd3151ebd161db84e",
+      "copied_sha256": "214444e042c4bb007aaf73d76f0b9354316f8b124b4042fbd3151ebd161db84e",
+      "adapted": false,
+      "published_sha256": "214444e042c4bb007aaf73d76f0b9354316f8b124b4042fbd3151ebd161db84e"
+    },
+    "assets/exspark-wordmark.png": {
+      "source": "Futuristic EXSpark Wordmark.png",
+      "source_sha256": "a8bcd5ee149330df5a87bcf28bce1f455f45351429634b87ab2f71e728910ad8",
+      "copied_sha256": "a8bcd5ee149330df5a87bcf28bce1f455f45351429634b87ab2f71e728910ad8",
+      "adapted": false,
+      "published_sha256": "a8bcd5ee149330df5a87bcf28bce1f455f45351429634b87ab2f71e728910ad8"
+    },
+    "samples/P7100009.JPG": {
+      "source": "P7100009.JPG",
+      "source_sha256": "72b5b4a3f0807df7963f5503b8cacabd811b5008c2a4c99f9ca09d3bc7425b10",
+      "copied_sha256": "72b5b4a3f0807df7963f5503b8cacabd811b5008c2a4c99f9ca09d3bc7425b10",
+      "adapted": false,
+      "published_sha256": "72b5b4a3f0807df7963f5503b8cacabd811b5008c2a4c99f9ca09d3bc7425b10"
+    },
+    "release/Firmware/firmware.bin": {
+      "source": "c2-dump-update/releases/C2-RAM512K-PRESERVE96K-V1/Firmware/firmware.bin",
+      "source_sha256": "b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2",
+      "copied_sha256": "b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2",
+      "adapted": false,
+      "published_sha256": "b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2"
+    },
+    "fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin": {
+      "source": "c2-dump-update/releases/C2-RAM512K-PRESERVE96K-V1/stock-original-v973u-75.bin",
+      "source_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+      "copied_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+      "adapted": false,
+      "published_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8"
+    },
+    "release/trigger/P7100009.JPG": {
+      "source": "c2-dump-update/releases/C2-RAM512K-PRESERVE96K-V1/trigger/P7100009.JPG",
+      "source_sha256": "978cae28f61898f4e5530e35abecd83351ffa0dd8c28378b287e8b038472f0f7",
+      "copied_sha256": "978cae28f61898f4e5530e35abecd83351ffa0dd8c28378b287e8b038472f0f7",
+      "adapted": false,
+      "published_sha256": "978cae28f61898f4e5530e35abecd83351ffa0dd8c28378b287e8b038472f0f7"
+    },
+    "release/patch-map.json": {
+      "source": "c2-dump-update/releases/C2-RAM512K-PRESERVE96K-V1/patch-map.json",
+      "source_sha256": "2fc52abd5cf11490139d091cefb2761e4d802f7f018f048428d81467382c64b7",
+      "copied_sha256": "2fc52abd5cf11490139d091cefb2761e4d802f7f018f048428d81467382c64b7",
+      "adapted": false,
+      "published_sha256": "2fc52abd5cf11490139d091cefb2761e4d802f7f018f048428d81467382c64b7"
+    },
+    "evidence/offline-validation-original.json": {
+      "source": "c2-dump-update/releases/C2-RAM512K-PRESERVE96K-V1/VALIDATION.json",
+      "source_sha256": "3fb051cbd02dfcdf2f4a16724adde542f1d6241be9d1b4fc22993c979fcc8153",
+      "copied_sha256": "3fb051cbd02dfcdf2f4a16724adde542f1d6241be9d1b4fc22993c979fcc8153",
+      "adapted": false,
+      "published_sha256": "3fb051cbd02dfcdf2f4a16724adde542f1d6241be9d1b4fc22993c979fcc8153"
+    },
+    "release/build/payload.bin": {
+      "source": "c2-dump-update/releases/C2-RAM512K-PRESERVE96K-V1/build/payload.bin",
+      "source_sha256": "7e705c5210dafefff159efcf6e31ed26a865bd5683b7f61d446d924830dc50aa",
+      "copied_sha256": "7e705c5210dafefff159efcf6e31ed26a865bd5683b7f61d446d924830dc50aa",
+      "adapted": false,
+      "published_sha256": "7e705c5210dafefff159efcf6e31ed26a865bd5683b7f61d446d924830dc50aa"
+    },
+    "release/build/payload.asm": {
+      "source": "c2-dump-update/releases/C2-RAM512K-PRESERVE96K-V1/build/payload.asm",
+      "source_sha256": "7d73137b683f25316b07c5b340c9381691b3bfacb1f8acf4e22d36f6867d1944",
+      "copied_sha256": "7d73137b683f25316b07c5b340c9381691b3bfacb1f8acf4e22d36f6867d1944",
+      "adapted": false,
+      "published_sha256": "7d73137b683f25316b07c5b340c9381691b3bfacb1f8acf4e22d36f6867d1944"
+    },
+    "release/build/payload.elf": {
+      "source": "c2-dump-update/releases/C2-RAM512K-PRESERVE96K-V1/build/payload.elf",
+      "source_sha256": "d0e7b926c0d72832126d46df6b748a522783bddf00dc720d88cb7cc3d828bbb2",
+      "copied_sha256": "d0e7b926c0d72832126d46df6b748a522783bddf00dc720d88cb7cc3d828bbb2",
+      "adapted": false,
+      "published_sha256": "d0e7b926c0d72832126d46df6b748a522783bddf00dc720d88cb7cc3d828bbb2"
+    },
+    "release/build/payload.elf.txt": {
+      "source": "c2-dump-update/releases/C2-RAM512K-PRESERVE96K-V1/build/payload.elf.txt",
+      "source_sha256": "ab444aaf76cb0d3bcb7e8be855be5e263064d0ab9e3d3ca8b1b691e8a5a28b34",
+      "copied_sha256": "ab444aaf76cb0d3bcb7e8be855be5e263064d0ab9e3d3ca8b1b691e8a5a28b34",
+      "adapted": false,
+      "published_sha256": "ab444aaf76cb0d3bcb7e8be855be5e263064d0ab9e3d3ca8b1b691e8a5a28b34"
+    },
+    "release/build/symbols.txt": {
+      "source": "c2-dump-update/releases/C2-RAM512K-PRESERVE96K-V1/build/symbols.txt",
+      "source_sha256": "906cc5ed2d4459da9dda901b2f9df8515f4ee836ffb587bd0d085d0464d05a29",
+      "copied_sha256": "906cc5ed2d4459da9dda901b2f9df8515f4ee836ffb587bd0d085d0464d05a29",
+      "adapted": false,
+      "published_sha256": "906cc5ed2d4459da9dda901b2f9df8515f4ee836ffb587bd0d085d0464d05a29"
+    }
+  },
+  "frozen_inputs_verified": {
+    "c2-dump-update": 695,
+    "first fw-exspark revision": 696,
+    "the first test": 10
+  },
+  "derived_host_tests": {
+    "verify_host.py": "c2-dump-update/verify_host.py, support import paths adapted",
+    "fixtures.py": "fixture() copied from c2-dump-update/verify_candidate.py; CPU emulation dependencies omitted"
+  },
+  "license_text_source": "GNU GPL v2 text copied verbatim from installed Git distribution COPYING.GPLv2; FSF license-text copying permission retained"
+}

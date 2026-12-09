@@ -1,0 +1,201 @@
+{
+  "project": "EXSpark",
+  "version": "0.1",
+  "date": "2026-12-09",
+  "creator": "FamousMaslina",
+  "license": "GPL-2.0-only with the additional permission in LICENSE-EXCEPTION; Olympus material excluded",
+  "files": {
+    ".gitattributes": {
+      "bytes": 146,
+      "sha256": "66e3db4de795cfdcf59f95a46b80d7eae4dff766d552b48fc3fbdc84df60fd65"
+    },
+    ".gitignore": {
+      "bytes": 74,
+      "sha256": "7da08ccebcb8ce66ca42fb2d530906a9900bcf33111038740e233c2d622bd593"
+    },
+    "assets/exspark-wordmark.png": {
+      "bytes": 433646,
+      "sha256": "a8bcd5ee149330df5a87bcf28bce1f455f45351429634b87ab2f71e728910ad8"
+    },
+    "CHANGELOG.md": {
+      "bytes": 752,
+      "sha256": "d7a9d92bc15d025557b25065a337316e62d0a1785809bcaac9b0ce2eac229d53"
+    },
+    "CONTRIBUTING.md": {
+      "bytes": 884,
+      "sha256": "3846487dd3a20050bebbfbf2aad5b400c3f46979b348d797b94f53c079786761"
+    },
+    "COPYRIGHT": {
+      "bytes": 719,
+      "sha256": "94d8b99eea2583fa2bdc82ba3b9dc4419b37623be8a7d95f6b4f4cc5067308ef"
+    },
+    "CREDITS.md": {
+      "bytes": 673,
+      "sha256": "3ee9048a0d0fd44deec49624bc93cf124f42c6455236c20e3fbb1477a3ac4e65"
+    },
+    "docs/BUILD.md": {
+      "bytes": 3452,
+      "sha256": "ed406d08f49bc374825ea36de839a946c5ff68018bb3761c18163994831400c3"
+    },
+    "docs/INSTALL.md": {
+      "bytes": 6303,
+      "sha256": "3cff215c48e5e3fc9bca8f21c0b71763f7f265bb981f023b933a6285b2e72658"
+    },
+    "docs/VALIDATION.md": {
+      "bytes": 3809,
+      "sha256": "322e1c0140825062d9cc3e88e1037faf94a7efca1d29702eca3a7fbc295f3297"
+    },
+    "evidence/offline-validation-original.json": {
+      "bytes": 3465,
+      "sha256": "3fb051cbd02dfcdf2f4a16724adde542f1d6241be9d1b4fc22993c979fcc8153"
+    },
+    "evidence/reproduction.json": {
+      "bytes": 272,
+      "sha256": "21ca101d8269ad5772911ccf31aec6ee00352711c14ba15a9b5f8986933ed047"
+    },
+    "evidence/standalone-host.json": {
+      "bytes": 709,
+      "sha256": "09980d32ff4cf944b6bdd19542bd39b8caef4cea569ef00e3c915e0c25110016"
+    },
+    "fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin": {
+      "bytes": 950156,
+      "sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8"
+    },
+    "LICENSE": {
+      "bytes": 17984,
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+    },
+    "LICENSE-EXCEPTION": {
+      "bytes": 1443,
+      "sha256": "6651c71007d024cbc662e9d9e01ffba3c2012ace93f88e18cd49380581879c3a"
+    },
+    "NOTICE": {
+      "bytes": 1438,
+      "sha256": "61cd9610f9f0fd7b263c028ce907a0e0b4f47a48e312fb963bc63206db485e1c"
+    },
+    "provenance.json": {
+      "bytes": 11160,
+      "sha256": "f569bd84568bd86e1e89a5a8b784f8ae175880ca659de9744f12c92145422064"
+    },
+    "README.md": {
+      "bytes": 5147,
+      "sha256": "d6f10bdd0c018fc631da281cc771544821f4be170237d37c595a8d51eedfedea"
+    },
+    "release/build/build.json": {
+      "bytes": 970,
+      "sha256": "c6b38d3002669ef3897f8eb104c887d2d298f921f7d6610654a967830b2650c5"
+    },
+    "release/build/payload.asm": {
+      "bytes": 50637,
+      "sha256": "7d73137b683f25316b07c5b340c9381691b3bfacb1f8acf4e22d36f6867d1944"
+    },
+    "release/build/payload.bin": {
+      "bytes": 4652,
+      "sha256": "7e705c5210dafefff159efcf6e31ed26a865bd5683b7f61d446d924830dc50aa"
+    },
+    "release/build/payload.elf": {
+      "bytes": 33572,
+      "sha256": "d0e7b926c0d72832126d46df6b748a522783bddf00dc720d88cb7cc3d828bbb2"
+    },
+    "release/build/payload.elf.txt": {
+      "bytes": 2138,
+      "sha256": "ab444aaf76cb0d3bcb7e8be855be5e263064d0ab9e3d3ca8b1b691e8a5a28b34"
+    },
+    "release/build/symbols.txt": {
+      "bytes": 320,
+      "sha256": "906cc5ed2d4459da9dda901b2f9df8515f4ee836ffb587bd0d085d0464d05a29"
+    },
+    "release/Firmware/firmware.bin": {
+      "bytes": 950156,
+      "sha256": "b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2"
+    },
+    "release/patch-map.json": {
+      "bytes": 7191,
+      "sha256": "2fc52abd5cf11490139d091cefb2761e4d802f7f018f048428d81467382c64b7"
+    },
+    "release/trigger/P7100009.JPG": {
+      "bytes": 372037,
+      "sha256": "978cae28f61898f4e5530e35abecd83351ffa0dd8c28378b287e8b038472f0f7"
+    },
+    "samples/P7100009.JPG": {
+      "bytes": 372025,
+      "sha256": "72b5b4a3f0807df7963f5503b8cacabd811b5008c2a4c99f9ca09d3bc7425b10"
+    },
+    "src/build.py": {
+      "bytes": 3293,
+      "sha256": "12b74ddfd5fad82853dfddf4331d93a9b6fce15410a89c1785471f491cc85067"
+    },
+    "src/candidate.py": {
+      "bytes": 6185,
+      "sha256": "71fc1e9190bb7c68ef92190181b3d0a1ca7d689b086f4cca223f19d18e390ae8"
+    },
+    "src/check_card.py": {
+      "bytes": 3947,
+      "sha256": "02d8342dd6bf01b6fa6c645d34b99f50dbc138a393ad79f15eafc930d654b0c2"
+    },
+    "src/hooks.c": {
+      "bytes": 2282,
+      "sha256": "a288be80b97561c40a43e82bcb1449ff821747f602ab1082586dda8607b621b9"
+    },
+    "src/open.S": {
+      "bytes": 1066,
+      "sha256": "de7df3202fde9f95ce176deede27d563e258f7e4c6013f68e444b02fd8d86a76"
+    },
+    "src/payload.h": {
+      "bytes": 1521,
+      "sha256": "82f595528f84fca8dc9464f847d39b3df9c3b597b8a06c18626d07cc50f10403"
+    },
+    "src/payload.ld": {
+      "bytes": 472,
+      "sha256": "e0787d2c573cbc6b0ebd281fd50f96d36b2ff8c247c72bb6ff6f1beb07628607"
+    },
+    "src/session.py": {
+      "bytes": 5844,
+      "sha256": "8be1976efa3fc83869524ad9417f8ed6aad968bf028941a8a49d349800a88526"
+    },
+    "src/slice.c": {
+      "bytes": 9110,
+      "sha256": "24e12041ffab13120f66091849313a6f09e390b94ea9955120c7d762c858b5c6"
+    },
+    "src/target.c": {
+      "bytes": 809,
+      "sha256": "e99bfe79423da5b0be204e32505112a2c7f62f78ec325a5615cf28ec073815e0"
+    },
+    "src/trigger.py": {
+      "bytes": 1613,
+      "sha256": "86b5e1c7b0459e28d12817a59f3ff14c4a2876e7d75e94cc76a00c667810f0b2"
+    },
+    "support/c2re/__init__.py": {
+      "bytes": 91,
+      "sha256": "cb283f29649d891e621bb632a24c0ca0aa3ce0a632a63bf9cb4088978d1f3a65"
+    },
+    "support/c2re/fat.py": {
+      "bytes": 10506,
+      "sha256": "214444e042c4bb007aaf73d76f0b9354316f8b124b4042fbd3151ebd161db84e"
+    },
+    "support/c2re/firmware.py": {
+      "bytes": 2744,
+      "sha256": "dfb021522434348249f96c8472455e010fe88f2ae30591fffe4fc5c87ad0a16a"
+    },
+    "tests/fixtures.py": {
+      "bytes": 2138,
+      "sha256": "1a569d34151fc287bb5463c351ffb1ff1f2fe5f6d00c4ee14ea872fd068e5bfe"
+    },
+    "tests/verify_host.py": {
+      "bytes": 4354,
+      "sha256": "13a7db0d36cd35491d3e73f11d31b032690d2e4a3b9575876580c7834bed72e7"
+    },
+    "tools/build.py": {
+      "bytes": 1077,
+      "sha256": "12c6887a92fe5257009b382e9b3b74e9548c2efd7a961ee38615c17531d83283"
+    },
+    "tools/rebuild.py": {
+      "bytes": 1774,
+      "sha256": "d461ce72bfe1512c904794cf390234d939f22e9a0afd35ac7f45bb1f504f401a"
+    },
+    "tools/verify_release.py": {
+      "bytes": 3940,
+      "sha256": "8dade8625644dd1eeb1bd3806da3b24b7f689bcb84e363489b8e7c8e3d87a1f5"
+    }
+  }
+}

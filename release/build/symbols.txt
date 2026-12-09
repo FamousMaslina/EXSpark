@@ -1,0 +1,14 @@
+00086d94 t le32
+00086de0 t getbe32
+00086de8 t crc_update
+00086e34 t locate
+00087460 t dump_range
+00087580 t record
+00087768 T c2_dump
+00087b28 T c2_memory_byte
+00087b34 T c2_signal
+00087bbc T c2_metadata
+00087e18 T c2_playback_close
+00087ecc T c2_playback_open
+00087fb8 r magic.0
+00087fc0 R c2_payload_end

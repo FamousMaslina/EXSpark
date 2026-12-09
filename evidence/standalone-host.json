@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "cases": [
+    "valid record",
+    "different attempt",
+    "data corruption",
+    "NOR corruption",
+    "log corruption",
+    "truncated file",
+    "truncated NOR",
+    "placeholder",
+    "running",
+    "write failure",
+    "partial verification",
+    "partial NOR verification",
+    "wrong range",
+    "wrong NOR layout",
+    "FAT12 saved-image preflight",
+    "FAT12 shared allocation",
+    "FAT12 wrong prepared log",
+    "FAT12 read-only output",
+    "FAT16 saved-image preflight",
+    "FAT16 shared allocation",
+    "FAT16 wrong prepared log",
+    "FAT16 read-only output"
+  ],
+  "scope": "host protocol and saved logical FAT images; no hardware"
+}
