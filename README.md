@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/exspark-wordmark.png" alt="EXSpark" width="800"></p>
 
-# EXSpark
+# EXSpark - Custom Firmware for modding old Olympus cameras
 
 Custom firmware for classic Olympus cameras, with a native core loaded from
 SmartMedia. The current build targets the **Olympus C-2 / SR973 with Global
@@ -30,6 +30,10 @@ core updates need only a replacement `CORE.BIN` and a restart. Firmware and core
 versions are tracked independently.
 
 ## Get started
+
+> [!WARNING]
+> **Installing EXSpark requires a full firmware update.**
+> Reversibility (restoring the original firmware) **has not been tested on real hardware**.
 
 Install the firmware using the [release instructions](versions/fw-v1.3.1/README.md).
 For everyday use, the card needs:
