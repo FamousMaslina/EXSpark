@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-10",
+  "source": "User feedback in the Firmware V1.3.1 / Core V0.1.1 discussion",
+  "verbatim": "its perfect.",
+  "firmware_version": "1.3.1",
+  "core_version": "0.1.1",
+  "published_firmware_sha256": "c43604364ed73779f7e7a4f0d00491ef797e554652930e34798b0010afa280bb",
+  "published_core_sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29",
+  "result": "User-reported working baseline",
+  "installed_file_hashes_read_back": false,
+  "limits": [
+    "No separate direct-playback versus quick-view results were supplied.",
+    "No detailed tap/hold/release sequence, video or raw input capture was supplied.",
+    "This feedback does not establish physical stock restoration or forced recovery."
+  ]
+}

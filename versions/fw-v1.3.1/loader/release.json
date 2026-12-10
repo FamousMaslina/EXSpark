@@ -1,0 +1,90 @@
+{
+  "name": "C2-EXSPARK-LOADER-V1.1",
+  "date": "2026-12-10",
+  "status": "offline-validated camera test build; camera test pending",
+  "bridge_version": "1.1",
+  "core_version": "0.1.1",
+  "core_changed": false,
+  "firmware_sha256": "c43604364ed73779f7e7a4f0d00491ef797e554652930e34798b0010afa280bb",
+  "core_sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29",
+  "bridge_bytes": 6496,
+  "DPOF_capacity_bytes": 8588,
+  "DPOF_remaining_bytes": 2092,
+  "bridge_growth_from_V1_bytes": 64,
+  "persistent_RAM_growth_bytes": 0,
+  "core_file_bytes": 3808,
+  "core_memory_bytes": 14176,
+  "bridge_state_bytes": 808,
+  "repeat_build_identical": true,
+  "loader_cases": 34,
+  "input_playback_paths": 3,
+  "reports": {
+    "patch": {
+      "path": "evidence/patch-audit-a.json",
+      "sha256": "eeba74242576a36fd84e8838a25b2182fc5edac80a0d4280846771abb9d75762"
+    },
+    "input": {
+      "path": "evidence/input-final/checks.json",
+      "sha256": "4bc8b945a2bc306098f1678a04f9279062d74cb53f0a766960b08fcd5ccfb238"
+    },
+    "loader": {
+      "path": "evidence/native-a/report.json",
+      "sha256": "7c2c265bdfe15ea532f954886811b541c4346015f9fd34f8e4f21c4a181da9e3"
+    },
+    "updater": {
+      "path": "evidence/updater-a/checks.json",
+      "sha256": "47eb01e67e3425ca4fab63d68e1f3d77d96a09d3f9cc09d55e9c4286ff7ac8b5"
+    },
+    "JPEG": {
+      "path": "evidence/jpeg-continuation.json",
+      "sha256": "920de4d811b49fc422f7ff557cb2568cd2e3cc1a2eeaf9676edd8457ab8cc91b"
+    },
+    "stock-keys": {
+      "path": "evidence/stock-key-probe.json",
+      "sha256": "5fb4ce27f4898a507870e4a9bd5455ca1ddd55857e888d0024e2ad4fc7a63eb2"
+    }
+  },
+  "preservation_before_and_after": {
+    "earlier_dumpers": {
+      "status": "passed",
+      "second_original_files": 261,
+      "second_handoff_sha256": "47548940d66f4a68f7cbd948028ad32a9e1e774caa42475434fb2d0eb47345e6",
+      "second_manifest_sha256": "1d7d79ddefe1cb0ec0618c2a4cb588ede7f87ea19d0ee0ffc5bd398dc5c06f0b",
+      "original_files": 695,
+      "snapshots": {
+        "first fw-exspark revision": {
+          "manifest_sha256": "1ceb168bc9c499a25e67626452fed18cce6564951742892e9566e470f00deb2c"
+        },
+        "the first test": {
+          "manifest_sha256": "fe1f4b052ba128e74fbee66508457e90c3929613f13fab3a689da4abce74789f"
+        }
+      },
+      "handoff_sha256": "4e0794cfccfcbb101f25411e7098272b3009bcee0200e8e80aff1f2e7c9bab70"
+    },
+    "chunked": {
+      "status": "passed",
+      "original_files": 506,
+      "manifest_sha256": "c3476e602c6c3b5fbb92af2fb734cf3696201dc692a9ef0f59144ee228f62013",
+      "handoff_sha256": "d30a702afc51fc2dca9fc2d71653083bdaed3baf3050cad9415255b29038c15f",
+      "archive_sha256": "8b3fad37c0914b760e6b83d006c91d3147eb91fdf88e0dd865f749ec302751a1"
+    },
+    "core_v011": {
+      "status": "passed",
+      "files": 127,
+      "handoff_sha256": "07ef834af42bd806334992c13f579ca9f50d7b0f49d77282ca92a2eab9c34feb",
+      "archive_sha256": "d975e7085934cd2203ce435f3db9f513cf8e164baee281cdb31e224ae1a57369"
+    },
+    "harnesses": {
+      "exsharness": {
+        "manifest_sha256": "c603831decd9e5e37697812263568a4ed7c747d69b56a2b2b76431c6c8ab73e2",
+        "files": 18
+      },
+      "exsharness-full": {
+        "manifest_sha256": "a00ba6c640a83f171d0ac105c81de503d0ab5a1f0b65f3c6abc3b37edbebe667",
+        "files": 38
+      }
+    }
+  },
+  "camera_observations": null,
+  "limits": "MCU messages supplied by fixtures; physical UP/release/hold and quick view require camera test. No forced recovery proof."
+}

@@ -1,0 +1,9 @@
+{
+  "V1_sha256": "ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974",
+  "V1_1_sha256": "c43604364ed73779f7e7a4f0d00491ef797e554652930e34798b0010afa280bb",
+  "changed_package_bytes": 4923,
+  "all_changes_within_same_DPOF_and_hook_spans": true,
+  "new_hook_sites": [],
+  "core_unchanged": true,
+  "CALL_words_changed_from_V1": []
+}

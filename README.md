@@ -10,41 +10,44 @@ including the D-230, have not been hardware-validated for this build.
 
 | Component | Version |
 | --- | --- |
-| EXSpark Firmware | **V1.3** |
+| EXSpark Firmware | **V1.3.1** |
 | EXSpark Core | **V0.1.1** |
 
-## EXSpark Core V0.1.1
+## Firmware V1.3.1: UP toggle correction
 
-EXSpark Firmware V1.3 installs a small loader bridge in the camera and loads the
-EXSpark core from the SmartMedia card when you view the marked launcher JPEG.
-The menu, text and display behavior live in `EXSPARK/CORE/CORE.BIN`, so compatible
-core updates can be installed by replacing that file and restarting the camera.
-The loader firmware was originally made for Core V0.1 and also supports V0.1.1.
+The firmware bridge now handles UP release without closing the panel and ignores
+repeated UP notifications while the button is held. The intended behavior is one
+toggle for each distinct press: hide, release, press again to reopen and remain
+visible. **This update requires new firmware. Core V0.1.1 is byte-for-byte unchanged**,
+including the stable menu text, pixels and compositor loaded from SmartMedia.
 
-**Core V0.1.1 has been tested on the owner's C-2.** The panel appears
-automatically on the launcher photo and stays steady without any button held.
-Pressing UP hides it; bringing it back currently requires holding UP. Moving to
-another photo and back to the launcher resets this sequence. The behavior after
-releasing a held UP was not separately reported.
+The owner reports the current pair works (“its perfect.”). This is an overall
+human result; no separate direct-playback/quick-view trace or video was supplied.
+Native input checks, the 34-case loader matrix, byte-preservation audits and
+modeled stock restoration passed. The stock updater and dependencies remain
+unchanged. DPOF print-order saving stays disabled. Live camera-mode activation,
+exposure controls, RAW and the future `exsapi` remain research goals.
 
-This improves the unstable panel observed with Core V0.1, though UP does not yet
-behave as the intended press-to-toggle control. Live camera-mode activation,
-exposure controls and RAW are future research. The packaged test documents were
-written before the V0.1.1 camera observation.
+Download the [Firmware V1.3.1 release](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.3.1).
+See [installation and version identity](versions/fw-v1.3.1/README.md),
+[UP test instructions](versions/fw-v1.3.1/loader/TESTING.md) and
+[native input findings](versions/fw-v1.3.1/loader/evidence/INPUT-FINDINGS.md).
+The source, exact patch map, hashes and offline evidence are included.
+
+| File | SHA-256 |
+| --- | --- |
+| Firmware V1.3.1 | `c43604364ed73779f7e7a4f0d00491ef797e554652930e34798b0010afa280bb` |
+| Core V0.1.1 | `eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29` |
+
+Firmware V1.3.1 was originally packaged as C2-EXSPARK-LOADER-V1.1. Firmware V1.3
+was C2-EXSPARK-LOADER-V1; its unchanged historical files and the Core V0.1.1
+release remain under [versions/v0.1.1](versions/v0.1.1). On that older firmware,
+the stable panel still needed UP held to reopen. The Olympus header/version
+remains v973u-75; the EXSpark firmware and core are numbered independently.
 
 Firmware updates are experimental and a failed update can leave the camera
 unusable. The stock update path is preserved and restoration was modeled offline,
-but physical restoration and forced recovery have not been demonstrated. DPOF
-print-order saving is disabled to make room for the loader. See the
-[loader engineering notes](versions/v0.1.1/loader/ENGINEERING.md).
-
-Firmware V1.3 is the image identified in its original package as
-`C2-EXSPARK-LOADER-V1`; its displayed Olympus version remains v973u-75.
-The firmware SHA-256 is
-`ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974`;
-the V0.1.1 core SHA-256 is
-`eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29`.
-The exact patch map and offline evidence are included in the loader package.
+but physical restoration and forced recovery have not been demonstrated.
 
 ## Earlier V0.1 dumper
 

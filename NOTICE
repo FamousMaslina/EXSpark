@@ -26,3 +26,12 @@ an independent research project, not an official Olympus release.
 
 The EXSpark wordmark was copied unchanged from the project owner's supplied
 root asset. No Olympus logo or endorsement is used by this project.
+
+
+Firmware V1.3.1 distribution adds the preserved development package at
+versions/fw-v1.3.1/loader/. Its combined image is loader/Firmware/firmware.bin
+(relative to that version directory), SHA-256 c43604364ed73779f7e7a4f0d00491ef797e554652930e34798b0010afa280bb.
+Its stock-original-v973u-75.bin is the same Olympus stock package identified
+above. Raw stock instruction ranges in its offline evidence and retained Olympus
+bytes in the combined image remain Olympus material; the EXSpark license and
+exception do not grant rights to them. Core V0.1.1 is unchanged, SHA-256 eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29.

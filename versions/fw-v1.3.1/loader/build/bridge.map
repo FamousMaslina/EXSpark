@@ -1,0 +1,76 @@
+
+Discarded input sections
+
+ .comment       0x00000000       0x23 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\hooks.o
+ .comment       0x00000000       0x23 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\loader.o
+ .comment       0x00000000       0x23 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\fat.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00086d94                        . = 0x86d94
+
+.text           0x00086d94     0x18e8
+ *(.text*)
+ .text          0x00086d94      0x564 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\hooks.o
+                0x00086d94                c2_metadata
+                0x0008700c                c2_playback_open
+                0x000870d4                c2_playback_close
+                0x00087150                c2_idle
+                0x00087194                c2_display
+                0x000871d0                c2_receive
+                0x00087214                c2_key
+ .text          0x000872f8      0x8a0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\loader.o
+                0x00087388                c2_crc
+                0x00087584                c2_context
+                0x00087660                c2_core
+                0x000876b4                c2_load_tick
+ .text          0x00087b98      0xae4 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\fat.o
+                0x00087fd4                c2_locate
+
+.rodata         0x00088680       0x74
+ *(.rodata*)
+ .rodata        0x00088680        0x8 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\hooks.o
+ .rodata        0x00088688       0x40 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\loader.o
+ .rodata.str1.8
+                0x000886c8       0x2c D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\fat.o
+
+.rela.dyn       0x000886f4        0x0
+ .rela.iplt     0x000886f4        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\hooks.o
+
+.data           0x000886f4        0x0
+ *(.data*)
+ .data          0x000886f4        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\hooks.o
+ .data          0x000886f4        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\loader.o
+ .data          0x000886f4        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\fat.o
+
+.iplt           0x000886f4        0x0
+ .iplt          0x000886f4        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\hooks.o
+
+.bss            0x000886f4        0x0
+ *(.bss*)
+ .bss           0x000886f4        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\hooks.o
+ .bss           0x000886f4        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\loader.o
+ .bss           0x000886f4        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\fat.o
+ *(COMMON)
+                0x000886f4                        c2_payload_end = .
+                0x00000001                        ASSERT (((SIZEOF (.data) == 0x0) && (SIZEOF (.bss) == 0x0)), unexpected bridge writable data)
+                0x00000001                        ASSERT ((c2_payload_end <= 0x88f20), bridge exceeds audited DPOF formatter)
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\hooks.o
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\loader.o
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\fat.o
+OUTPUT(D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\bridge.elf elf32-sparc)
+
+.gnu.attributes
+                0x00000000       0x10
+ .gnu.attributes
+                0x00000000       0x10 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\build\a\fat.o

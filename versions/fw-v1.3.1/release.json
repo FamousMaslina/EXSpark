@@ -1,0 +1,25 @@
+{
+  "project": "EXSpark",
+  "date": "2026-12-10",
+  "tag": "fw-v1.3.1",
+  "firmware": {
+    "version": "1.3.1",
+    "path": "loader/Firmware/firmware.bin",
+    "sha256": "c43604364ed73779f7e7a4f0d00491ef797e554652930e34798b0010afa280bb"
+  },
+  "core": {
+    "version": "0.1.1",
+    "path": "loader/card/EXSPARK/CORE/CORE.BIN",
+    "sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29",
+    "changed": false
+  },
+  "legacy_package": {
+    "name": "C2-EXSPARK-LOADER-V1.1",
+    "manifest_sha256": "d5e006a8cc7b9ca473c15ecb0c200bf5e6a674f4cb9d95136692e8cf849238ad"
+  },
+  "status": "Offline validated; owner-reported working baseline",
+  "camera_observation": "camera-observation.json",
+  "stock_updater_unchanged": true,
+  "physical_restoration_demonstrated": false,
+  "forced_recovery_demonstrated": false
+}

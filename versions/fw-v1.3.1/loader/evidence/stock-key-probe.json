@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "stock": {
+    "region": "global",
+    "version": "v973u-75",
+    "path": "fw\\OLYMPUS_C-2\\C-2\\Firmware v973u-75\\Firmware.bin",
+    "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+    "payload_sha256": "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+    "package_bytes": 950156,
+    "header_bytes": 96,
+    "load_base": "0x10000",
+    "payload_bytes": 950060,
+    "end_exclusive": "0xf7f2c"
+  },
+  "entry": "0xa6878",
+  "probe_sha256": "ed081977b158ca0ab9093fee963d7f3c310260eb9cb2666c36ff9d429979b9bd",
+  "cases": [
+    {
+      "key": 10,
+      "initial_17f081b": 0,
+      "final_17f081b": 1,
+      "stop": "0x200000",
+      "returned": true
+    },
+    {
+      "key": 11,
+      "initial_17f081b": 0,
+      "final_17f081b": 1,
+      "stop": "0x200000",
+      "returned": true
+    },
+    {
+      "key": 15,
+      "initial_17f081b": 1,
+      "final_17f081b": 0,
+      "stop": "0x200000",
+      "returned": true
+    },
+    {
+      "key": 15,
+      "initial_17f081b": 0,
+      "final_17f081b": 0,
+      "stop": "0x200000",
+      "returned": true
+    },
+    {
+      "key": 0,
+      "initial_17f081b": 1,
+      "final_17f081b": 0,
+      "stop": "0xa2544",
+      "returned": false
+    },
+    {
+      "key": 0,
+      "initial_17f081b": 0,
+      "final_17f081b": 0,
+      "stop": "0x200000",
+      "returned": true
+    }
+  ],
+  "execution": "Full V3.3 NativeBlocks, no instruction hooks/counting or helper substitutions",
+  "fixture": "Zero RAM except playback state 1 and stated gesture flag; image-present word is zero.",
+  "scope": "Original key dispatch sets flag on A/B, clears it on F/0. For active 0, stops before stock UI helper a2544. Physical event delivery is not measured."
+}

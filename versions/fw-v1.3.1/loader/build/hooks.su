@@ -1,0 +1,7 @@
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\hooks.c:33:10:c2_metadata	104	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\hooks.c:40:10:c2_playback_open	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\hooks.c:51:10:c2_playback_close	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\hooks.c:58:10:c2_idle	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\hooks.c:63:10:c2_display	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\hooks.c:68:10:c2_receive	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\bridge-v1.1\hooks.c:73:10:c2_key	96	static

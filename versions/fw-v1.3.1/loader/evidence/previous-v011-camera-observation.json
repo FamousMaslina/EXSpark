@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-10",
+  "source": "User camera observation; no binary input trace returned",
+  "reported_version": "0.1.1",
+  "published_core_sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29",
+  "required_V1_firmware_sha256": "ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974",
+  "installed_file_hashes_read_back": false,
+  "verbatim": "the message is rock solid. stable. perfect. when moving to trigger photo the message appears and it stays there without holding/pressing anything. if we click up, it dissapears. to make it reappear, in 0.1.1 we have to keep UP held. moving away and back to trigger resets the behaviour [so on without holding, pressing up to hide, then needing to hold UP to make it appaer]",
+  "observations": [
+    "Panel is stable and appears automatically on the trigger image.",
+    "Clicking UP hides the panel.",
+    "Reopening requires holding UP.",
+    "Leaving and revisiting the trigger resets this sequence."
+  ],
+  "limits": [
+    "No physical key event sequence, repeat interval or MCU capture was supplied.",
+    "This report does not separately describe what happens after releasing a held UP."
+  ]
+}

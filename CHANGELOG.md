@@ -1,5 +1,15 @@
 # Changelog
 
+## Firmware V1.3.1 / Core V0.1.1 - 10 December 2026
+
+- Correct UP-end routing in the firmware bridge, so releasing UP does not close a reopened panel.
+- Emit one toggle per UP gesture; ignore repeated start notifications during a hold.
+- Keep Core V0.1.1 and its stable panel byte-for-byte unchanged. No new core version.
+- Reuse the existing state word and hook sites; DPOF bridge grows by 64 bytes.
+- Native input checks, 34 loader cases, patch audits, repeat build and modeled stock restoration pass.
+- Owner feedback: “its perfect.”; detailed mode-by-mode traces and physical restoration are not claimed.
+- Preserve the original C2-EXSPARK-LOADER-V1.1 package and publish it under the canonical independent Firmware V1.3.1 label.
+
 ## V0.1.1 - 10 December 2026
 
 - Add the C-2 loader firmware, matching launcher JPEG and SmartMedia Core V0.1.1.

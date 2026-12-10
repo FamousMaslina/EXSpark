@@ -1,0 +1,182 @@
+{
+  "status": "passed",
+  "candidate_sha256": "c43604364ed73779f7e7a4f0d00491ef797e554652930e34798b0010afa280bb",
+  "core_sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29",
+  "verifier_sha256": "f27ec73c0231fc752c84fd3af2d9d33a72cccf2a5f01b35f0d21ca25f51de6c1",
+  "old_bridge_regression_reproduced": [
+    {
+      "event": "automatic open",
+      "visible": true
+    },
+    {
+      "event": 10,
+      "visible": false,
+      "stock_forwarded": []
+    },
+    {
+      "event": 15,
+      "visible": false,
+      "stock_forwarded": [
+        15
+      ]
+    },
+    {
+      "event": 10,
+      "visible": true,
+      "stock_forwarded": [
+        15
+      ]
+    },
+    {
+      "event": 15,
+      "visible": false,
+      "stock_forwarded": [
+        15,
+        15
+      ]
+    },
+    {
+      "event": 10,
+      "visible": true,
+      "stock_forwarded": [
+        15,
+        15
+      ]
+    },
+    {
+      "event": 10,
+      "visible": false,
+      "stock_forwarded": [
+        15,
+        15
+      ]
+    },
+    {
+      "event": 15,
+      "visible": false,
+      "stock_forwarded": [
+        15,
+        15,
+        15
+      ]
+    }
+  ],
+  "new_bridge": [
+    {
+      "path": "initial",
+      "status": "passed",
+      "per_tick_reads": [
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ten_taps": [
+        "hidden",
+        "visible",
+        "hidden",
+        "visible",
+        "hidden",
+        "visible",
+        "hidden",
+        "visible",
+        "hidden",
+        "visible"
+      ],
+      "repeat_notifications_per_hold": 12,
+      "release_did_not_hide": true,
+      "release_during_busy_and_mode_exit": true,
+      "native_main_class7_CALL_and_return": true,
+      "DOWN_and_navigation_forwarded": true,
+      "idle_prepare_framebuffer_writes": 0,
+      "stock_partial_redraw_preserved": true,
+      "core_RO_unchanged": true,
+      "adjacent_DPOF_reader_word_unchanged": true,
+      "resident_core_reused": true
+    },
+    {
+      "path": "step",
+      "status": "passed",
+      "per_tick_reads": [
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ten_taps": [
+        "hidden",
+        "visible",
+        "hidden",
+        "visible",
+        "hidden",
+        "visible",
+        "hidden",
+        "visible",
+        "hidden",
+        "visible"
+      ],
+      "repeat_notifications_per_hold": 12,
+      "release_did_not_hide": true,
+      "release_during_busy_and_mode_exit": true,
+      "native_main_class7_CALL_and_return": true,
+      "DOWN_and_navigation_forwarded": true,
+      "idle_prepare_framebuffer_writes": 0,
+      "stock_partial_redraw_preserved": true,
+      "core_RO_unchanged": true,
+      "adjacent_DPOF_reader_word_unchanged": true,
+      "resident_core_reused": true
+    },
+    {
+      "path": "mode",
+      "status": "passed",
+      "per_tick_reads": [
+        10,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ten_taps": [
+        "hidden",
+        "visible",
+        "hidden",
+        "visible",
+        "hidden",
+        "visible",
+        "hidden",
+        "visible",
+        "hidden",
+        "visible"
+      ],
+      "repeat_notifications_per_hold": 12,
+      "release_did_not_hide": true,
+      "release_during_busy_and_mode_exit": true,
+      "native_main_class7_CALL_and_return": true,
+      "DOWN_and_navigation_forwarded": true,
+      "idle_prepare_framebuffer_writes": 0,
+      "stock_partial_redraw_preserved": true,
+      "core_RO_unchanged": true,
+      "adjacent_DPOF_reader_word_unchanged": true,
+      "resident_core_reused": true
+    }
+  ],
+  "scope": "Native UP routing regression; exact frozen v0.1.1 core on both bridges.\n\nMCU messages are supplied explicitly. This proves routing/composition for those\nmessages, not the physical camera's press/repeat delivery or scanout timing.\n",
+  "limits": [
+    "Physical key event sequence and quick-view delivery require a camera test.",
+    "Identical-to-overlay stock pixel writes remain unobservable; compositor is unchanged."
+  ]
+}
