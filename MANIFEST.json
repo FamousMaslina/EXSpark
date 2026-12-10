@@ -77,8 +77,8 @@
       "sha256": "f569bd84568bd86e1e89a5a8b784f8ae175880ca659de9744f12c92145422064"
     },
     "README.md": {
-      "bytes": 6682,
-      "sha256": "8814327d7f560e623293e9ec0042236dfb4759aa109c48036c4cb62a205cebf5"
+      "bytes": 2938,
+      "sha256": "c11637754532fcd8d29c2f38ab5956052965bea62158b896e25a5fd7cf43336d"
     },
     "release/build/build.json": {
       "bytes": 970,
@@ -1479,6 +1479,10 @@
     "versions/v0.1.1/loader/trigger/P7100009.JPG": {
       "bytes": 372037,
       "sha256": "f63e594584d5327bd8c2ddf24d901fea4486071201d5f08edaa865d733c1c85b"
+    },
+    "docs/NOR_FINDINGS.md": {
+      "bytes": 2755,
+      "sha256": "bd50a3ec6a6b88958778044de16e9feb4b90d1e4ed6f73cc8636440efbfe9a94"
     }
   },
   "firmware_version": "1.3.1",
