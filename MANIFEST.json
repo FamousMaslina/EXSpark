@@ -18,8 +18,8 @@
       "sha256": "a8bcd5ee149330df5a87bcf28bce1f455f45351429634b87ab2f71e728910ad8"
     },
     "CHANGELOG.md": {
-      "bytes": 752,
-      "sha256": "d7a9d92bc15d025557b25065a337316e62d0a1785809bcaac9b0ce2eac229d53"
+      "bytes": 1223,
+      "sha256": "3710e245553a729cb65f93c2ddc42ff53a29c959a1552ed23c02716832ecdc19"
     },
     "CONTRIBUTING.md": {
       "bytes": 884,
@@ -78,8 +78,8 @@
       "sha256": "f569bd84568bd86e1e89a5a8b784f8ae175880ca659de9744f12c92145422064"
     },
     "README.md": {
-      "bytes": 7873,
-      "sha256": "58d7c2e19e945bd68596d4d92ca6e8ca767ea712ccf989a706792b081dcee24e"
+      "bytes": 7075,
+      "sha256": "0450cd10df165b30bb0a7d6e648af8580017bd1879fef54c7b725e341d1eed75"
     },
     "release/build/build.json": {
       "bytes": 970,

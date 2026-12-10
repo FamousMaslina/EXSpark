@@ -1,0 +1,12 @@
+0000001c t hide
+000000a4 t text
+000001e8 t show
+000002d0 T exspark_main
+00000470 r font
+000004e8 r letters
+00000500 b desired
+00000500 B exs_image_end
+00000504 b held
+00000508 b visible
+0000050c b saved
+00002f10 B exs_memory_end

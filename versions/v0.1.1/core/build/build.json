@@ -1,0 +1,322 @@
+{
+  "version": "0.1.1",
+  "ABI": 1,
+  "kind": "SmartMedia core only; no firmware supplied",
+  "required_firmware_sha256": "ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974",
+  "core": {
+    "file_bytes": 3808,
+    "image_bytes": 3408,
+    "memory_bytes": 14176,
+    "entry_offset": "0x17c",
+    "relocation_records": [
+      [
+        0,
+        3,
+        500
+      ],
+      [
+        4,
+        3,
+        528
+      ],
+      [
+        8,
+        3,
+        556
+      ],
+      [
+        12,
+        3,
+        640
+      ],
+      [
+        16,
+        3,
+        708
+      ],
+      [
+        20,
+        3,
+        672
+      ],
+      [
+        56,
+        9,
+        3416
+      ],
+      [
+        64,
+        9,
+        3420
+      ],
+      [
+        76,
+        9,
+        732
+      ],
+      [
+        84,
+        12,
+        3416
+      ],
+      [
+        92,
+        12,
+        3420
+      ],
+      [
+        120,
+        12,
+        732
+      ],
+      [
+        368,
+        12,
+        3416
+      ],
+      [
+        480,
+        9,
+        0
+      ],
+      [
+        484,
+        12,
+        0
+      ],
+      [
+        500,
+        9,
+        3416
+      ],
+      [
+        504,
+        12,
+        3416
+      ],
+      [
+        508,
+        9,
+        3412
+      ],
+      [
+        512,
+        12,
+        3412
+      ],
+      [
+        516,
+        9,
+        3408
+      ],
+      [
+        524,
+        12,
+        3408
+      ],
+      [
+        528,
+        9,
+        3412
+      ],
+      [
+        536,
+        12,
+        3412
+      ],
+      [
+        556,
+        9,
+        3412
+      ],
+      [
+        560,
+        12,
+        3412
+      ],
+      [
+        572,
+        12,
+        3412
+      ],
+      [
+        588,
+        9,
+        3416
+      ],
+      [
+        592,
+        12,
+        3416
+      ],
+      [
+        604,
+        9,
+        3408
+      ],
+      [
+        620,
+        9,
+        3408
+      ],
+      [
+        628,
+        12,
+        3408
+      ],
+      [
+        640,
+        9,
+        3408
+      ],
+      [
+        644,
+        12,
+        3408
+      ],
+      [
+        660,
+        12,
+        3408
+      ],
+      [
+        672,
+        9,
+        3416
+      ],
+      [
+        676,
+        12,
+        3416
+      ],
+      [
+        688,
+        9,
+        3412
+      ],
+      [
+        704,
+        9,
+        3412
+      ],
+      [
+        708,
+        9,
+        3412
+      ],
+      [
+        712,
+        12,
+        3412
+      ]
+    ],
+    "relative_relocations": [],
+    "sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29"
+  },
+  "panel": {
+    "lines": [
+      [
+        "EXSPARK",
+        80
+      ],
+      [
+        "CORE V0.1.1",
+        93
+      ],
+      [
+        "CORE LOADED",
+        106
+      ],
+      [
+        "UP - HIDE OR SHOW",
+        119
+      ]
+    ],
+    "rectangle": {
+      "first_row": 72,
+      "rows": 64,
+      "first_word": 4,
+      "words": 84
+    },
+    "packed_words": 5376,
+    "RLE_runs": 668,
+    "RLE_bytes": 2672,
+    "packed_sha256": "5ea5ceadcff46e6d93754a4f36c98bcea0b863af474267393a84a0ac998d5a10"
+  },
+  "commands": [
+    [
+      "D:\\Tudi\\Proiecte\\c2proj\\tools\\sparc-bcc-2.3.1-gcc\\bin\\sparc-gaisler-elf-gcc.exe",
+      "-mcpu=sparclite",
+      "-msoft-float",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-pic",
+      "-fno-stack-protector",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-ffixed-g2",
+      "-ffixed-g3",
+      "-ffixed-g4",
+      "-ffixed-g5",
+      "-ffixed-g6",
+      "-ffixed-g7",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I",
+      "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\build\\a",
+      "-c",
+      "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\core.c",
+      "-o",
+      "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\build\\a\\core.o"
+    ],
+    [
+      "D:\\Tudi\\Proiecte\\c2proj\\tools\\sparc-bcc-2.3.1-gcc\\bin\\sparc-gaisler-elf-gcc.exe",
+      "-mcpu=sparclite",
+      "-msoft-float",
+      "-nostdlib",
+      "-Wl,--emit-relocs",
+      "-Wl,-T,D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core\\core.ld",
+      "-Wl,-Map,D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\build\\a\\core.map",
+      "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\build\\a\\core.o",
+      "-o",
+      "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\build\\a\\core.elf"
+    ],
+    [
+      "D:\\Tudi\\Proiecte\\c2proj\\tools\\sparc-bcc-2.3.1-gcc\\bin\\sparc-gaisler-elf-objcopy.exe",
+      "-O",
+      "binary",
+      "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\build\\a\\core.elf",
+      "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\build\\a\\core.bin"
+    ],
+    [
+      "D:\\Tudi\\Proiecte\\c2proj\\tools\\sparc-bcc-2.3.1-gcc\\bin\\sparc-gaisler-elf-objdump.exe",
+      "-dr",
+      "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\build\\a\\core.elf"
+    ],
+    [
+      "D:\\Tudi\\Proiecte\\c2proj\\tools\\sparc-bcc-2.3.1-gcc\\bin\\sparc-gaisler-elf-readelf.exe",
+      "-h",
+      "-l",
+      "-S",
+      "-r",
+      "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\build\\a\\core.elf"
+    ],
+    [
+      "D:\\Tudi\\Proiecte\\c2proj\\tools\\sparc-bcc-2.3.1-gcc\\bin\\sparc-gaisler-elf-nm.exe",
+      "-n",
+      "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.1.1\\build\\a\\core.elf"
+    ]
+  ],
+  "sources": {
+    "core-v0.1.1/core.c": "3f3db100f78f217618488d9ad93b96bd681e4c282aa049756ff30865233eda61",
+    "core-v0.1.1/build_core.py": "28f9d3ac46495ba99b9cc448357f3bfadeadbd456685beaa5121e3ec1ed5adb3",
+    "core-v0.1.1/make_panel.py": "265acf67ac502c1d33dfcbb8cc8ffd4bad94adec88e6b42f5c5b9f8201b464b4",
+    "abi.h": "7badf53a7390469a9c518cbc1178bf87ca6c5fefd39ad0ee660ce01a10da4798",
+    "core/core.ld": "efd8cc294711dca3370095296a482108ae97574f8c19114f2a37e2597f8d10df",
+    "build.py": "a4b08443155d6403dcfa87882f394cac7a87c377d825a9f6bdcfb24151edb855"
+  },
+  "baseline_bridge_sha256": "7132dd5d75ded80b3f6ea95a7451367fc09a551472ed51805e53afe0da9555ce"
+}

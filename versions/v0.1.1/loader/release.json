@@ -1,0 +1,80 @@
+{
+  "name": "C2-EXSPARK-LOADER-V1",
+  "date": "2026-12-10",
+  "status": "offline-validated; camera test pending",
+  "firmware_sha256": "ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974",
+  "core_sha256": "2420af4f0e0c640bbea7e8054dd08cf54105c8ffae02f03b80ab18ba14f7ffe1",
+  "bridge_bytes": 6432,
+  "DPOF_available_bytes": 8588,
+  "DPOF_remaining_bytes": 2156,
+  "core_file_bytes": 1768,
+  "core_memory_bytes": 12048,
+  "native_cases": 34,
+  "reports": {
+    "patch-audit": {
+      "path": "evidence/v1-e-patch-audit.json",
+      "sha256": "a5b8dc5a368a8289e7016ac0e14564fec7cbc3876c348b7d6e1b71421be781e0"
+    },
+    "native-matrix": {
+      "path": "evidence/native-v1-final/report.json",
+      "sha256": "638a69ebe362c61a8819a4deaceef87936fbeb199295dc0f5b7a58461be98ef3"
+    },
+    "JPEG-continuation": {
+      "path": "evidence/v1-e-jpeg-continuation.json",
+      "sha256": "920de4d811b49fc422f7ff557cb2568cd2e3cc1a2eeaf9676edd8457ab8cc91b"
+    },
+    "JPEG-pixels": {
+      "path": "evidence/v1-trigger.json",
+      "sha256": "efffa9620e2ca0663538f4abe85a7b6f5b4aafafd04eabab63d9238c96101f02"
+    },
+    "updater-and-restoration": {
+      "path": "evidence/updater-v1-e-resident/checks.json",
+      "sha256": "a56d112a5c4058642ef37303cb51a282c01f5efc628e94beab193ce0fbb363f8"
+    },
+    "parser-controls": {
+      "path": "evidence/parser-controls-v1-e/cases.json",
+      "sha256": "2e0ed56b812b77284b3921177d67adf775a4e4aebb9b31a92e3396215b769165"
+    }
+  },
+  "harnesses": {
+    "exsharness": {
+      "manifest_sha256": "c603831decd9e5e37697812263568a4ed7c747d69b56a2b2b76431c6c8ab73e2",
+      "files": 18
+    },
+    "exsharness-full": {
+      "manifest_sha256": "a00ba6c640a83f171d0ac105c81de503d0ab5a1f0b65f3c6abc3b37edbebe667",
+      "files": 38
+    }
+  },
+  "repeat_build": {
+    "bridge_identical": true,
+    "core_identical": true
+  },
+  "frozen_inventories": {
+    "first_and_second": {
+      "status": "passed",
+      "second_original_files": 261,
+      "second_handoff_sha256": "47548940d66f4a68f7cbd948028ad32a9e1e774caa42475434fb2d0eb47345e6",
+      "second_manifest_sha256": "1d7d79ddefe1cb0ec0618c2a4cb588ede7f87ea19d0ee0ffc5bd398dc5c06f0b",
+      "original_files": 695,
+      "snapshots": {
+        "first fw-exspark revision": {
+          "manifest_sha256": "1ceb168bc9c499a25e67626452fed18cce6564951742892e9566e470f00deb2c"
+        },
+        "the first test": {
+          "manifest_sha256": "fe1f4b052ba128e74fbee66508457e90c3929613f13fab3a689da4abce74789f"
+        }
+      },
+      "handoff_sha256": "4e0794cfccfcbb101f25411e7098272b3009bcee0200e8e80aff1f2e7c9bab70"
+    },
+    "third": {
+      "status": "passed",
+      "original_files": 506,
+      "manifest_sha256": "c3476e602c6c3b5fbb92af2fb734cf3696201dc692a9ef0f59144ee228f62013",
+      "handoff_sha256": "d30a702afc51fc2dca9fc2d71653083bdaed3baf3050cad9415255b29038c15f",
+      "archive_sha256": "8b3fad37c0914b760e6b83d006c91d3147eb91fdf88e0dd865f749ec302751a1"
+    }
+  },
+  "camera_observations": null,
+  "artifact_notes": "Menu is in the card core. No private RAM/NOR dump is bundled. Twelve CALL words, two DPOF stubs, DPOF bridge and header SUM only."
+}

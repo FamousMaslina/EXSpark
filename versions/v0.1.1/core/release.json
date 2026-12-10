@@ -1,0 +1,29 @@
+{
+  "name": "EXSPARK-CORE-V0.1.1",
+  "version": "0.1.1",
+  "date": "2026-12-10",
+  "status": "offline-validated core-only camera test build",
+  "core_sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29",
+  "core_file_bytes": 3808,
+  "image_bytes": 3408,
+  "core_memory_bytes": 14176,
+  "allocation_request_bytes": 15095,
+  "required_firmware_sha256": "ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974",
+  "firmware_changed": false,
+  "new_NOR_patch_spans": [],
+  "V1_manifest_sha256": "7a30dba08d3e10a34952f2809fe07f72bea7e26f80303404d0c67395a5a75514",
+  "V1_archive_sha256": "3ae129a152f1bc8265035a54b642ca0856f214485a2f18d2aaf0d8ac18626601",
+  "firmware_patch_map_sha256": "8f2f3d2247f749e8d9fec3f910f6df3b44019e12aaab10534fa5b8fbe07ef952",
+  "build_reproducible": true,
+  "native_playback_paths": 3,
+  "extra_native_fixtures": 3,
+  "negative_loader_cases": 27,
+  "reports": {
+    "evidence/core-audit.json": "3e7d52a6bd4cd3ce5cae48fcc618ccfb89b8035f14def3a52bcaa9c8a135ca85",
+    "evidence/native/checks.json": "d4a98b2e9ad9c8ea66978b218632cc1a0e534af270375778485a5dcd545def08",
+    "evidence/v01-regressions.json": "5a7d8589f155bdbcf2be48582c6852e548471678b957348927261dc62724f022"
+  },
+  "camera_observations_for_v011": null,
+  "input_contract": "Each UP notification from V1 toggles once; physical press/repeat equivalence remains unverified.",
+  "display_limit": "Stock pixel writes identical to overlay values are unobservable by the core-only compositor."
+}

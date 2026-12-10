@@ -1,0 +1,742 @@
+{
+  "firmware": {
+    "region": "global",
+    "version": "v973u-75",
+    "path": "fw\\OLYMPUS_C-2\\C-2\\Firmware v973u-75\\Firmware.bin",
+    "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+    "payload_sha256": "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+    "package_bytes": 950156,
+    "header_bytes": 96,
+    "load_base": "0x10000",
+    "payload_bytes": 950060,
+    "end_exclusive": "0xf7f2c"
+  },
+  "cases": [
+    {
+      "version": "v973u-75",
+      "revision": 75,
+      "bad_model": false,
+      "loader_flags": "0x0",
+      "corrupt_payload": false,
+      "accepted_to_updater_preparation": true,
+      "stop": "0x2fa64",
+      "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+      "descriptor": [
+        "0xe7f2c",
+        "0x10000",
+        "0x112546c"
+      ],
+      "services": [
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36598",
+          "args": [
+            4,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x365a4",
+          "args": [
+            2,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x365ac",
+          "args": [
+            0,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x24a70",
+          "service": "raw filesystem open",
+          "caller": "0x48448",
+          "args": [
+            25092380,
+            0,
+            25161720
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36664",
+          "args": [
+            10,
+            25161708,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x25c40",
+          "service": "raw filesystem read",
+          "caller": "0x44b90",
+          "args": [
+            17978380,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x26a70",
+          "service": "raw filesystem close",
+          "caller": "0x4915c",
+          "args": [
+            25050068,
+            950156,
+            0
+          ],
+          "result": 0
+        }
+      ],
+      "elapsed_seconds": 1.1822171000021626
+    },
+    {
+      "version": "v973u-74",
+      "revision": 74,
+      "bad_model": false,
+      "loader_flags": "0x0",
+      "corrupt_payload": false,
+      "accepted_to_updater_preparation": true,
+      "stop": "0x2fa64",
+      "package_sha256": "5381bc087cc0440d1c729860acb9d663b4c2802300fc2cb2a8011784ce3b9d94",
+      "descriptor": [
+        "0xe7f2c",
+        "0x10000",
+        "0x112546c"
+      ],
+      "services": [
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36598",
+          "args": [
+            4,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x365a4",
+          "args": [
+            2,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x365ac",
+          "args": [
+            0,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x24a70",
+          "service": "raw filesystem open",
+          "caller": "0x48448",
+          "args": [
+            25092380,
+            0,
+            25161720
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36664",
+          "args": [
+            10,
+            25161708,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x25c40",
+          "service": "raw filesystem read",
+          "caller": "0x44b90",
+          "args": [
+            17978380,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x26a70",
+          "service": "raw filesystem close",
+          "caller": "0x4915c",
+          "args": [
+            25050068,
+            950156,
+            0
+          ],
+          "result": 0
+        }
+      ],
+      "elapsed_seconds": 1.1546613999998954
+    },
+    {
+      "version": "v973u-76",
+      "revision": 76,
+      "bad_model": false,
+      "loader_flags": "0x0",
+      "corrupt_payload": false,
+      "accepted_to_updater_preparation": true,
+      "stop": "0x2fa64",
+      "package_sha256": "b8d6a3837c9f2cad4eb3e5db47e55671cea02b42643519c435517a9eb1e54760",
+      "descriptor": [
+        "0xe7f2c",
+        "0x10000",
+        "0x112546c"
+      ],
+      "services": [
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36598",
+          "args": [
+            4,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x365a4",
+          "args": [
+            2,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x365ac",
+          "args": [
+            0,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x24a70",
+          "service": "raw filesystem open",
+          "caller": "0x48448",
+          "args": [
+            25092380,
+            0,
+            25161720
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36664",
+          "args": [
+            10,
+            25161708,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x25c40",
+          "service": "raw filesystem read",
+          "caller": "0x44b90",
+          "args": [
+            17978380,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x26a70",
+          "service": "raw filesystem close",
+          "caller": "0x4915c",
+          "args": [
+            25050068,
+            950156,
+            0
+          ],
+          "result": 0
+        }
+      ],
+      "elapsed_seconds": 1.1656875000007858
+    },
+    {
+      "version": "v973u-99",
+      "revision": 0,
+      "bad_model": false,
+      "loader_flags": "0x0",
+      "corrupt_payload": false,
+      "accepted_to_updater_preparation": true,
+      "stop": "0x2fa64",
+      "package_sha256": "7a622c187a5b7edd772846df2c4fffdf48dce0136ea20463174bb91c65b8c09a",
+      "descriptor": [
+        "0xe7f2c",
+        "0x10000",
+        "0x112546c"
+      ],
+      "services": [
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36598",
+          "args": [
+            4,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x365a4",
+          "args": [
+            2,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x365ac",
+          "args": [
+            0,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x24a70",
+          "service": "raw filesystem open",
+          "caller": "0x48448",
+          "args": [
+            25092380,
+            0,
+            25161720
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36664",
+          "args": [
+            10,
+            25161708,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x25c40",
+          "service": "raw filesystem read",
+          "caller": "0x44b90",
+          "args": [
+            17978380,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x26a70",
+          "service": "raw filesystem close",
+          "caller": "0x4915c",
+          "args": [
+            25050068,
+            950156,
+            0
+          ],
+          "result": 0
+        }
+      ],
+      "elapsed_seconds": 1.1876367999975628
+    },
+    {
+      "version": "v973u-75",
+      "revision": 75,
+      "bad_model": true,
+      "loader_flags": "0x0",
+      "corrupt_payload": false,
+      "accepted_to_updater_preparation": false,
+      "stop": "0x200000",
+      "package_sha256": "684468cf28a0eedba3eb120ef1487dd5ff98d73e1230797b8163fc9ea1c4f45d",
+      "descriptor": [
+        "0xe7f8c",
+        "0x112540c",
+        "0x0"
+      ],
+      "services": [
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36598",
+          "args": [
+            4,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x365a4",
+          "args": [
+            2,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x365ac",
+          "args": [
+            0,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x24a70",
+          "service": "raw filesystem open",
+          "caller": "0x48448",
+          "args": [
+            25092380,
+            0,
+            25161720
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36664",
+          "args": [
+            10,
+            25161708,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x25c40",
+          "service": "raw filesystem read",
+          "caller": "0x44b90",
+          "args": [
+            17978380,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x26a70",
+          "service": "raw filesystem close",
+          "caller": "0x4915c",
+          "args": [
+            25050068,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x368c8",
+          "args": [
+            3,
+            25161660,
+            2
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x368d0",
+          "args": [
+            0,
+            25161660,
+            2
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x368dc",
+          "args": [
+            2,
+            25161660,
+            2
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x368e8",
+          "args": [
+            1,
+            25161660,
+            2
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "service": "delay",
+          "caller": "0x368f4",
+          "args": [
+            120,
+            25161660,
+            2
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36900",
+          "args": [
+            1,
+            25161660,
+            2
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "service": "delay",
+          "caller": "0x36910",
+          "args": [
+            5000,
+            25161660,
+            2
+          ],
+          "result": 0
+        }
+      ],
+      "elapsed_seconds": 0.2217153000019607
+    },
+    {
+      "version": "v973u-75",
+      "revision": 75,
+      "bad_model": false,
+      "loader_flags": "0x0",
+      "corrupt_payload": true,
+      "accepted_to_updater_preparation": false,
+      "stop": "0x200000",
+      "package_sha256": "561b95b4ac894657d2d193956c3145a3b948137aa1e3187e446ae6b83695c245",
+      "descriptor": [
+        "0xe7f8c",
+        "0x112540c",
+        "0x0"
+      ],
+      "services": [
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36598",
+          "args": [
+            4,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x365a4",
+          "args": [
+            2,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x365ac",
+          "args": [
+            0,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x24a70",
+          "service": "raw filesystem open",
+          "caller": "0x48448",
+          "args": [
+            25092380,
+            0,
+            25161720
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36664",
+          "args": [
+            10,
+            25161708,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x25c40",
+          "service": "raw filesystem read",
+          "caller": "0x44b90",
+          "args": [
+            17978380,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x26a70",
+          "service": "raw filesystem close",
+          "caller": "0x4915c",
+          "args": [
+            25050068,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x36a6c",
+          "args": [
+            3,
+            68185190,
+            25161724
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x36a74",
+          "args": [
+            0,
+            68185190,
+            25161724
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36a80",
+          "args": [
+            2,
+            68185190,
+            25161724
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36a8c",
+          "args": [
+            1,
+            68185190,
+            25161724
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "service": "delay",
+          "caller": "0x36a98",
+          "args": [
+            120,
+            68185190,
+            25161724
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36aa4",
+          "args": [
+            1,
+            68185190,
+            25161724
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "service": "delay",
+          "caller": "0x36ab4",
+          "args": [
+            5000,
+            68185190,
+            25161724
+          ],
+          "result": 0
+        }
+      ],
+      "elapsed_seconds": 1.2734340999995766
+    }
+  ],
+  "scope": "native 0x3656c through pre-0x2fa64 including stock app file wrappers; host UI/raw filesystem services; no hardware/reboot",
+  "execution": "Full V3.3 NativeBlocks; native calls/returns; no instruction hooks/counting"
+}

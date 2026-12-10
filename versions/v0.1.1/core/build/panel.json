@@ -1,0 +1,30 @@
+{
+  "lines": [
+    [
+      "EXSPARK",
+      80
+    ],
+    [
+      "CORE V0.1.1",
+      93
+    ],
+    [
+      "CORE LOADED",
+      106
+    ],
+    [
+      "UP - HIDE OR SHOW",
+      119
+    ]
+  ],
+  "rectangle": {
+    "first_row": 72,
+    "rows": 64,
+    "first_word": 4,
+    "words": 84
+  },
+  "packed_words": 5376,
+  "RLE_runs": 668,
+  "RLE_bytes": 2672,
+  "packed_sha256": "5ea5ceadcff46e6d93754a4f36c98bcea0b863af474267393a84a0ac998d5a10"
+}

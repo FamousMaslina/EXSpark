@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "candidate_sha256": "ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974",
+  "processes": [
+    {
+      "argv": [
+        "D:\\Tudi\\Proiecte\\c2proj\\.venv\\Scripts\\python.exe",
+        "-B",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\verify_updater.py",
+        "--child",
+        "--candidate",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\candidates\\v1-e\\candidate.bin",
+        "--out",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\evidence\\updater-v1-e-resident\\checks.json"
+      ],
+      "cwd": "D:\\Tudi\\Proiecte\\c2proj",
+      "timeout_seconds": 120,
+      "log": "updater.log",
+      "executable_sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+      "returncode": 0,
+      "elapsed_seconds": 19.254
+    }
+  ]
+}

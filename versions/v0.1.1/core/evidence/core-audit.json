@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "core_sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29",
+  "file_bytes": 3808,
+  "image_bytes": 3408,
+  "memory_bytes": 14176,
+  "entry_offset": "0x17c",
+  "relocations": 40,
+  "allocated_sections": [
+    {
+      "address_offset": "0x0",
+      "bytes": 732,
+      "flags": 6,
+      "type": 1
+    },
+    {
+      "address_offset": "0x2dc",
+      "bytes": 2672,
+      "flags": 2,
+      "type": 1
+    },
+    {
+      "address_offset": "0xd50",
+      "bytes": 10764,
+      "flags": 3,
+      "type": 8
+    }
+  ],
+  "firmware_sha256": "ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974",
+  "firmware_changed": false,
+  "firmware_patch_map_sha256": "8f2f3d2247f749e8d9fec3f910f6df3b44019e12aaab10534fa5b8fbe07ef952",
+  "replacement_map": {
+    "file": "EXSPARK/CORE/CORE.BIN",
+    "operation": "replace complete card file",
+    "original_bytes": 1768,
+    "original_sha256": "2420af4f0e0c640bbea7e8054dd08cf54105c8ffae02f03b80ab18ba14f7ffe1",
+    "modified_bytes": 3808,
+    "modified_sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29",
+    "NOR_patch_spans": []
+  },
+  "scope": "ELF32 big-endian SPARC, no undefined symbols, all fixups internal, V1 limits/CRC checks, unchanged firmware hash. No physical input/refresh proof."
+}

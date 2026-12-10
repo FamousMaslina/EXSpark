@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-10",
+  "source": "Direct user report in this conversation",
+  "user_report_verbatim": "okay so observations: the exspark loaded message appeared. the observed behaviour is only in direct playback mode [cover closed] first UP button press hides it, but pressing up again doesnt bring it back. it also is not stable on the screen. its blinking or rather... like refreshing somehow? i dont know how to explain. when moving to a clean image, and back to the trigger, the message with the core reappeares. image appears normally. in camera mode pressing up doesnt show the core message. from camera mode in quick view, it activates, showing same symptomps as playback mode",
+  "associated_release": "C2-EXSPARK-LOADER-V1",
+  "association_basis": "Report follows the V1 package supplied in this conversation; no new file hashes or camera readback were supplied",
+  "released_firmware_sha256": "ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974",
+  "released_core_sha256": "2420af4f0e0c640bbea7e8054dd08cf54105c8ffae02f03b80ab18ba14f7ffe1",
+  "camera_observations": {
+    "core_loaded_message_displayed": true,
+    "direct_playback_cover_closed": {
+      "initial_panel_appears": true,
+      "first_UP_hides_panel": true,
+      "subsequent_UP_reopens_panel": false,
+      "panel_blinks_or_refreshes_visibly": true,
+      "ordinary_image_then_trigger_reopens_panel": true,
+      "image_displays_normally": true
+    },
+    "camera_mode": {
+      "UP_shows_panel": false,
+      "note": "V1 was designed for playback; live-camera activation was not implemented"
+    },
+    "quick_view_from_camera_mode": {
+      "activates_panel": true,
+      "same_toggle_and_refresh_symptoms_reported": true
+    }
+  },
+  "not_established": [
+    "Exact MCU press, hold, repeat and release event sequence",
+    "Whether a release callback was delivered to the core",
+    "Whether an eventual second press was delivered but ignored by the core latch",
+    "Hardware timing and exact source of the visible refresh",
+    "Full camera-menu and normal power-off behavior",
+    "Physical stock firmware restoration",
+    "Direct measurement that core loading occurs only once"
+  ],
+  "interpretation": "Camera execution and ordinary image display are reported. Panel stability and repeated UP toggling fail the intended milestone. Offline passes remain separate evidence; the original V1 release, manifest and ZIP are unchanged. Investigate a compatible core-only revision first; firmware callback changes remain a separate possibility."
+}

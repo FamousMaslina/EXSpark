@@ -1,0 +1,50 @@
+
+Discarded input sections
+
+ .comment       0x00000000       0x23 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.1.1\build\a\core.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00000000                        . = 0x0
+
+.text           0x00000000      0x2dc
+ *(.text*)
+ .text          0x00000000      0x2dc D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.1.1\build\a\core.o
+                0x0000017c                exspark_main
+
+.rodata         0x000002dc      0xa70
+ *(.rodata*)
+ .rodata        0x000002dc      0xa70 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.1.1\build\a\core.o
+
+.rela.dyn       0x00000d4c        0x0
+ .rela.iplt     0x00000d4c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.1.1\build\a\core.o
+
+.data           0x00000d4c        0x0
+ *(.data*)
+ .data          0x00000d4c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.1.1\build\a\core.o
+
+.iplt           0x00000d4c        0x0
+ .iplt          0x00000d4c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.1.1\build\a\core.o
+                0x00000d50                        . = ALIGN (0x8)
+                0x00000d50                        exs_image_end = .
+
+.bss            0x00000d50     0x2a0c
+ *(.bss*)
+ .bss           0x00000d50     0x2a0c D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.1.1\build\a\core.o
+ *(COMMON)
+                0x00003760                        . = ALIGN (0x8)
+                0x00003760                        exs_memory_end = .
+                0x00000001                        ASSERT ((exs_image_end <= 0x2000), core image too large)
+                0x00000001                        ASSERT ((exs_memory_end <= 0x5000), core memory too large)
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.1.1\build\a\core.o
+OUTPUT(D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.1.1\build\a\core.elf elf32-sparc)

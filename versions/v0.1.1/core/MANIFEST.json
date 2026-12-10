@@ -1,0 +1,149 @@
+{
+  "name": "EXSPARK-CORE-V0.1.1",
+  "files": {
+    "build/build.json": {
+      "bytes": 6472,
+      "sha256": "03fe2bfa8d6d7ba3d3a046223be9f226a7fe93dce2d202adf761034e3f52c62e"
+    },
+    "build/core.asm": {
+      "bytes": 8626,
+      "sha256": "fb78f7abdfccb64a8aeb8d0308066703c19951fecf35a7daad751ddc9f5c7130"
+    },
+    "build/core.bin": {
+      "bytes": 3808,
+      "sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29"
+    },
+    "build/core.elf": {
+      "bytes": 70192,
+      "sha256": "84648d93ae5ab9414468471e4ef5d83a2e4c20194fe0a0120e066736acc8ee79"
+    },
+    "build/core.elf.txt": {
+      "bytes": 4792,
+      "sha256": "aa4800bf2358182faa2e5c54695b3d87d7b43ebbb79265a3c20b91d58c33844d"
+    },
+    "build/core.map": {
+      "bytes": 2096,
+      "sha256": "e19169d202ee205bc552091ab185380ba9517e667cc63d34f62c57e42268cb02"
+    },
+    "build/core.o": {
+      "bytes": 4748,
+      "sha256": "75dc0d171c87bc40f15206270c28a3e8bad2a63209bf92616d763b8ae5a6456e"
+    },
+    "build/core.su": {
+      "bytes": 178,
+      "sha256": "7cb74f6ea37324f9033ccdbe8dea42a0daf4c725a3813302f5577a118e661236"
+    },
+    "build/core.symbols.txt": {
+      "bytes": 210,
+      "sha256": "6066d67393087aaffb3452249967438093c4c9c49861035e865ef9fff093caf4"
+    },
+    "build/panel.json": {
+      "bytes": 473,
+      "sha256": "244f4e0b7a3d0fb3f0d06b4e44a5206102a59166937e792a173c92743dc64f45"
+    },
+    "build/panel_runs.h": {
+      "bytes": 12281,
+      "sha256": "8e7df13562eb0bc20db69a3a567dd6d234fcb043bc7e3127940265e3fcb63499"
+    },
+    "card/EXSPARK/CORE/CORE.BIN": {
+      "bytes": 3808,
+      "sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29"
+    },
+    "evidence/core-audit.json": {
+      "bytes": 1355,
+      "sha256": "3e7d52a6bd4cd3ce5cae48fcc618ccfb89b8035f14def3a52bcaa9c8a135ca85"
+    },
+    "evidence/native/checks.json": {
+      "bytes": 4132006,
+      "sha256": "d4a98b2e9ad9c8ea66978b218632cc1a0e534af270375778485a5dcd545def08"
+    },
+    "evidence/native/core.log": {
+      "bytes": 54,
+      "sha256": "79a31857e7e397e300b439eadf0f18ff54e228143e64762c54b6d844d60e8f60"
+    },
+    "evidence/native/panel-preview.png": {
+      "bytes": 48921,
+      "sha256": "f917111cd6785e6796ff5f4f16f0b387f13b9885acc19914aee3ae4603573853"
+    },
+    "evidence/native/panel.bin": {
+      "bytes": 44160,
+      "sha256": "237f43aacde8f8571496355a62821efa584fd66272bac59ff3251c86b70d7ffb"
+    },
+    "evidence/native/report.json": {
+      "bytes": 848,
+      "sha256": "bfd7bb9f571cf67b5def08848f9ba44abaaa49d717a6b4ecf38f2335c85b6b5c"
+    },
+    "evidence/unchanged-V1-firmware-patch-map.json": {
+      "bytes": 9061,
+      "sha256": "8f2f3d2247f749e8d9fec3f910f6df3b44019e12aaab10534fa5b8fbe07ef952"
+    },
+    "evidence/v01-regressions.json": {
+      "bytes": 380,
+      "sha256": "5a7d8589f155bdbcf2be48582c6852e548471678b957348927261dc62724f022"
+    },
+    "evidence/V1-camera-observation.json": {
+      "bytes": 2543,
+      "sha256": "c28411aaf76159e4a948256cff788fdf7589c9479943f5ea3a448b716b1ea990"
+    },
+    "README.md": {
+      "bytes": 4629,
+      "sha256": "368319a42520ec8a21933d2976ff59fee9f7eb05a99b875c6a9567c3ff40bfe7"
+    },
+    "release.json": {
+      "bytes": 1535,
+      "sha256": "54d22a82eacec2fe659c4e8b6db5d2d610302239f5620de6ab49658b662c4d76"
+    },
+    "source/abi.h": {
+      "bytes": 435,
+      "sha256": "7badf53a7390469a9c518cbc1178bf87ca6c5fefd39ad0ee660ce01a10da4798"
+    },
+    "source/build.py": {
+      "bytes": 5084,
+      "sha256": "a4b08443155d6403dcfa87882f394cac7a87c377d825a9f6bdcfb24151edb855"
+    },
+    "source/candidate.py": {
+      "bytes": 6615,
+      "sha256": "8598e9d4b8dbaf700e200e4d8e1dd0f94cf71370868fd6790e47fbc4263a113a"
+    },
+    "source/core/core.ld": {
+      "bytes": 475,
+      "sha256": "efd8cc294711dca3370095296a482108ae97574f8c19114f2a37e2597f8d10df"
+    },
+    "source/core-v0.1.1/audit_core.py": {
+      "bytes": 3809,
+      "sha256": "25642d9db2211c2006427ea696a6899120581a6e0e8a5bed38500e7b490dea0b"
+    },
+    "source/core-v0.1.1/build_core.py": {
+      "bytes": 2452,
+      "sha256": "28f9d3ac46495ba99b9cc448357f3bfadeadbd456685beaa5121e3ec1ed5adb3"
+    },
+    "source/core-v0.1.1/core.c": {
+      "bytes": 2842,
+      "sha256": "3f3db100f78f217618488d9ad93b96bd681e4c282aa049756ff30865233eda61"
+    },
+    "source/core-v0.1.1/make_panel.py": {
+      "bytes": 3235,
+      "sha256": "265acf67ac502c1d33dfcbb8cc8ffd4bad94adec88e6b42f5c5b9f8201b464b4"
+    },
+    "source/core-v0.1.1/package_core.py": {
+      "bytes": 6371,
+      "sha256": "7d2559f54d5d32adeb27a1477d8c4902caeed0ad5d370f0ef5c40584172b27a9"
+    },
+    "source/core-v0.1.1/verify_core.py": {
+      "bytes": 10471,
+      "sha256": "a2fd67c297938a8d3e157a527d650c036b74c55503a0e8f95caed75605266e16"
+    },
+    "source/trigger.py": {
+      "bytes": 1605,
+      "sha256": "26a34c0411d3baa56b98644976d6e2e3b1623801cb8e206d3ee933bc1e9f4689"
+    },
+    "source/verify_native.py": {
+      "bytes": 17801,
+      "sha256": "83d6be411b641529764573073453f015303e7781295de3811a4c053dbb3b63b4"
+    },
+    "tools/verify_release.py": {
+      "bytes": 1704,
+      "sha256": "0cafdd6d48b8746fe8ffec8925eca0441b1f1ed41bec9952c55bf0496d8fea22"
+    }
+  }
+}

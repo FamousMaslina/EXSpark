@@ -1,0 +1,58 @@
+
+Discarded input sections
+
+ .comment       0x00000000       0x23 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00000000                        . = 0x0
+
+.text           0x00000000      0x430
+ *(.text*)
+ .text          0x00000000      0x430 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.o
+                0x000002d0                exspark_main
+
+.rodata         0x00000430       0xd0
+ *(.rodata*)
+ .rodata.str1.8
+                0x00000430       0x3a D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.o
+ *fill*         0x0000046a        0x6 
+ .rodata        0x00000470       0x90 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.o
+
+.rela.dyn       0x00000500        0x0
+ .rela.iplt     0x00000500        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.o
+
+.data           0x00000500        0x0
+ *(.data*)
+ .data          0x00000500        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.o
+
+.iplt           0x00000500        0x0
+ .iplt          0x00000500        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.o
+                0x00000500                        . = ALIGN (0x8)
+                0x00000500                        exs_image_end = .
+
+.bss            0x00000500     0x2a0c
+ *(.bss*)
+ .bss           0x00000500     0x2a0c D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.o
+ *(COMMON)
+                0x00002f10                        . = ALIGN (0x8)
+                0x00002f10                        exs_memory_end = .
+                0x00000001                        ASSERT ((exs_image_end <= 0x2000), core image too large)
+                0x00000001                        ASSERT ((exs_memory_end <= 0x5000), core memory too large)
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.o
+OUTPUT(D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.elf elf32-sparc)
+
+.gnu.attributes
+                0x00000000       0x10
+ .gnu.attributes
+                0x00000000       0x10 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\build\v1-e\core.o

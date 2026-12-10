@@ -1,5 +1,13 @@
 # Changelog
 
+## V0.1.1 - 10 December 2026
+
+- Add the C-2 loader firmware, matching launcher JPEG and SmartMedia Core V0.1.1.
+- The loader firmware was developed for Core V0.1 and supports the ABI-compatible V0.1.1 core.
+- Improve panel redraw and repeated UP handling; V0.1.1 camera validation is pending.
+- Preserve the stock updater path; DPOF print-order saving remains disabled.
+- Keep the V0.1 dumper and its camera evidence as a separate historical release.
+
 ## V0.1 - 9 December 2026
 
 - First working C-2 SR973 Global v973u-75 RAM + NOR preservation firmware.
@@ -11,4 +19,4 @@
 - Successful dump and ordinary photography reported by the project owner.
 - Standalone source/build/usage repository; exact camera-tested image retained.
 
-Full 8 MiB RAM dumping and a card-loaded Exspark core are outside V0.1.
+Full 8 MiB RAM dumping and the later card-loaded EXSpark core are outside the V0.1 dumper.

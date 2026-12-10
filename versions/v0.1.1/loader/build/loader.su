@@ -1,0 +1,7 @@
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\loader.c:7:17:be32	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\loader.c:38:13:fail	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\loader.c:10:10:c2_crc	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\loader.c:24:12:header	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\loader.c:17:5:c2_context	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\loader.c:45:10:c2_core	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\loader.c:84:6:c2_load_tick	920	static

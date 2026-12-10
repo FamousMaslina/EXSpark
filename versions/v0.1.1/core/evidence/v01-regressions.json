@@ -1,0 +1,7 @@
+{
+  "status": "reproduced",
+  "core_sha256": "2420af4f0e0c640bbea7e8054dd08cf54105c8ffae02f03b80ab18ba14f7ffe1",
+  "PREPARE_exposes_underlay": true,
+  "second_UP_without_RELEASE_ignored": true,
+  "scope": "Original native core on exact V1 firmware; synthetic omission of release reproduces the reported latch symptom, without identifying actual camera release delivery."
+}

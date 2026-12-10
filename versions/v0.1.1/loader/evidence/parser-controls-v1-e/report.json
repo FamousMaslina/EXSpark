@@ -1,0 +1,22 @@
+{
+  "children": [],
+  "source_sha256": "c56f5f2c6dafe8e814f1d2d9fe67da7611e9f9dde981cd1d60c252957957394c",
+  "processes": [
+    {
+      "argv": [
+        "D:\\Tudi\\Proiecte\\c2proj\\.venv\\Scripts\\python.exe",
+        "-B",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\audit_updater.py",
+        "--child",
+        "--out",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\evidence\\parser-controls-v1-e\\cases.json"
+      ],
+      "cwd": "D:\\Tudi\\Proiecte\\c2proj",
+      "timeout_seconds": 90,
+      "log": "parser.log",
+      "executable_sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+      "returncode": 0,
+      "elapsed_seconds": 6.392
+    }
+  ]
+}

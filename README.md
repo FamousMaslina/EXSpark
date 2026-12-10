@@ -1,31 +1,69 @@
 <p align="center"><img src="assets/exspark-wordmark.png" alt="EXSpark" width="800"></p>
 
-# EXSpark V0.1 - RAM + NOR Dumper
+# EXSpark - Custom Firmware for Modding old Olympus cameras
 
-An experimental, camera-tested firmware modification for the **Olympus C-2,
-SR973, Global v973u-75**. View one marked JPEG to save a live 512 KiB RAM slice
-and 96 KiB of boot/calibration/settings NOR data to a healthy SmartMedia card.
+EXSpark is an experimental firmware project for older Olympus cameras. The current
+build targets the **Olympus C-2 / SR973 with Global v973u-75**; other models,
+including the D-230, have not been hardware-validated for this build.
 
-Created by **[FamousMaslina](https://github.com/FamousMaslina)**.
-Vibecoded with GPT 6.1 Sol (Xhigh).
+## Current versions
 
-**V0.1 is the exact first working camera build.** It does not contain the later
-8 MiB dumper, a script loader, custom menus, manual exposure or RAW support.
-Those are future research directions. The Olympus D-230 and other models have
-not been hardware-validated for this release.
+| Component | Version |
+| --- | --- |
+| EXSpark Firmware | **V1.3** |
+| EXSpark Core | **V0.1.1** |
 
-## What it saves
+## EXSpark Core V0.1.1
 
-| File in card root | Exact bytes | Contents |
-| --- | ---: | --- |
-| `SDRAM.BIN` | 524,288 | Live CPU-visible RAM at `0x01780000..0x017FFFFF` |
-| `PRESERVE.BIN` | 98,304 | 64 KiB boot window, then 32 KiB NOR tail |
-| `DUMP.LOG` | 512 | Session identifier, status, counts and source/readback CRC32s |
+EXSpark Firmware V1.3 installs a small loader bridge in the camera and loads the
+EXSpark core from the SmartMedia card when you view the marked launcher JPEG.
+The menu, text and display behavior live in `EXSPARK/CORE/CORE.BIN`, so compatible
+core updates can be installed by replacing that file and restarting the camera.
+The loader firmware was originally made for Core V0.1 and also supports V0.1.1.
 
-The NOR tail contains **8 KiB calibration + 8 KiB settings/identity + 16 KiB
-update-marker storage**. This is not a full 1 MiB NOR backup. RAM is collected
-over time and includes changing firmware/dumper state; it is not a frozen
-snapshot.
+Core V0.1.1 aims to keep the panel stable and make repeated UP presses hide and
+show it. The original loader and V0.1 core were reported working on the camera,
+with a blinking panel and a second UP press that did not reopen it. **V0.1.1 has
+passed offline tests but is still awaiting a camera test.** Holding UP may toggle
+the panel repeatedly; physical repeat behavior remains to be checked. Live
+camera-mode activation, exposure controls and RAW are future research.
+
+### Install and test
+
+1. Verify the [loader package](versions/v0.1.1/loader/TESTING.md) and the
+   [Core V0.1.1 package](versions/v0.1.1/core/README.md).
+2. If the loader is not installed, install the new
+   [`firmware.bin`](versions/v0.1.1/loader/Firmware/firmware.bin) using the
+   original Olympus update procedure for the exact supported camera and base.
+3. Copy the [V0.1.1 core](versions/v0.1.1/core/card/EXSPARK/CORE/CORE.BIN) to
+   `EXSPARK/CORE/CORE.BIN` on the SmartMedia card, and the matching
+   [launcher JPEG](versions/v0.1.1/loader/trigger/P7100009.JPG) into a camera
+   photo folder. Restart in playback and select the launcher.
+4. Check the panel, repeated UP taps, holding UP, ordinary photo navigation and
+   Quick View. Existing loader users only need to replace the core and restart.
+
+Firmware updates are experimental and a failed update can leave the camera
+unusable. The stock update path is preserved and restoration was modeled offline,
+but physical restoration and forced recovery have not been demonstrated. DPOF
+print-order saving is disabled to make room for the loader. See the
+[loader engineering notes](versions/v0.1.1/loader/ENGINEERING.md) and
+[core test instructions](versions/v0.1.1/core/README.md).
+
+Firmware V1.3 is the image identified in its original package as
+`C2-EXSPARK-LOADER-V1`; its displayed Olympus version remains v973u-75.
+The firmware SHA-256 is
+`ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974`;
+the V0.1.1 core SHA-256 is
+`eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29`.
+The exact patch map and offline evidence are included in the loader package.
+
+## Earlier V0.1 dumper
+
+The [V0.1 release](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1)
+was the first camera-tested EXSpark build. Its source, documentation and
+firmware remain in this repository; see [installation](docs/INSTALL.md) and
+[validation](docs/VALIDATION.md). The loader is a separate successor and does
+not include the dumper.
 
 ## What the first 96 KiB NOR capture revealed
 
@@ -75,66 +113,6 @@ not establish a full physical NOR decode, a complete firmware backup or a
 restoration guarantee. Unit serial numbers and raw RAM/calibration dumps are
 omitted from this public repository.
 
-## Start here
-
-1. Read [installation and dumping instructions](docs/INSTALL.md).
-2. Verify the supplied files with `python -B tools/verify_release.py`.
-3. Use only [`release/Firmware/firmware.bin`](release/Firmware/firmware.bin) for
-   this release. Generate fresh output placeholders and a session before each
-   attempt, then verify the returned files with `src/session.py`.
-
-Firmware installation is experimental and can leave a camera unusable if it
-fails. Boot recovery has not been demonstrated. Use the exact supported camera
-and base image, reliable power and a working card. Print-order **DPOF saving is
-disabled** to provide code space.
-
-The custom dumper reads NOR. Inherited stock firmware can still write settings
-when logging errors, and its card driver can perform NAND recovery. This is a
-preservation experiment, not a guarantee of zero persistent side effects.
-
-## What has been verified
-
-On 9 December 2026, the project owner reported successful installation and
-execution on the owned C-2. Returned files passed the completion verifier,
-including the session identifier, byte counts and CRC32s. The owner also
-confirmed normal photography with this firmware installed and no extra files
-on the card. Quick View triggering and stock restoration have not been
-hardware-validated.
-
-The original offline validation covered 32 native integration cases and 22 host
-protocol/filesystem cases, playback paths, updater preservation and repeated
-builds. See [validation and limitations](docs/VALIDATION.md).
-
-## Source and build
-
-The six files in `src/` ending in `.c`, `.h`, `.S` or `.ld`, plus `src/build.py`,
-are byte-identical copies of the camera-tested payload sources. The standalone
-host packaging tools use a small copied support library; they do not depend on
-the private research workspace or a complete EXS-Harness installation.
-
-See [BUILD.md](docs/BUILD.md) for the SPARClite compiler setup and exact rebuild.
-No compiler, Python environment, camera RAM dumps, unit calibration dumps or
-unrelated camera research is bundled.
-
-| Path | Purpose |
-| --- | --- |
-| `src/` | Payload source, original build logic, packager and card/session tools |
-| `support/c2re/` | Pinned stock-image parser and read-only FAT helper |
-| `release/` | Camera-tested modified firmware, marked JPEG, patch map and payload build artifacts |
-| `fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin` | Exact original Global update package |
-| `samples/P7100009.JPG` | Original camera JPEG used to make the trigger |
-| `assets/` | EXSpark wordmark |
-| `provenance.json` | Origin and hashes of copied inputs |
-| `MANIFEST.json` | Release-tree file inventory and SHA-256 values |
-
-The modified package retains the stock version strings. Its SHA-256 identifies
-it, not the displayed version:
-
-| Image | SHA-256 |
-| --- | --- |
-| EXSpark V0.1 | `b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2` |
-| Original Global | `9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8` |
-
 ## License and attribution
 
 EXSpark-authored source and tools are **GPL-2.0-only**, with the narrowly scoped
@@ -149,3 +127,6 @@ owners. No Olympus source code or permission to redistribute Olympus material
 is supplied or implied. See [NOTICE](NOTICE), [COPYRIGHT](COPYRIGHT),
 [LICENSE](LICENSE) and [credits](CREDITS.md). The complete flash image is therefore
 not an entirely open-source firmware replacement.
+
+Created by **[FamousMaslina](https://github.com/FamousMaslina)**.  
+Vibecoded with GPT 6.1 Sol (Xhigh).
