@@ -4,7 +4,7 @@
 
 - Add the C-2 loader firmware, matching launcher JPEG and SmartMedia Core V0.1.1.
 - The loader firmware was developed for Core V0.1 and supports the ABI-compatible V0.1.1 core.
-- Improve panel redraw and repeated UP handling; V0.1.1 camera validation is pending.
+- Camera test: the panel is stable and opens automatically; UP hides it, but reopening requires holding UP.
 - Preserve the stock updater path; DPOF print-order saving remains disabled.
 - Keep the V0.1 dumper and its camera evidence as a separate historical release.
 

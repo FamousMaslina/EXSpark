@@ -21,33 +21,22 @@ The menu, text and display behavior live in `EXSPARK/CORE/CORE.BIN`, so compatib
 core updates can be installed by replacing that file and restarting the camera.
 The loader firmware was originally made for Core V0.1 and also supports V0.1.1.
 
-Core V0.1.1 aims to keep the panel stable and make repeated UP presses hide and
-show it. The original loader and V0.1 core were reported working on the camera,
-with a blinking panel and a second UP press that did not reopen it. **V0.1.1 has
-passed offline tests but is still awaiting a camera test.** Holding UP may toggle
-the panel repeatedly; physical repeat behavior remains to be checked. Live
-camera-mode activation, exposure controls and RAW are future research.
+**Core V0.1.1 has been tested on the owner's C-2.** The panel appears
+automatically on the launcher photo and stays steady without any button held.
+Pressing UP hides it; bringing it back currently requires holding UP. Moving to
+another photo and back to the launcher resets this sequence. The behavior after
+releasing a held UP was not separately reported.
 
-### Install and test
-
-1. Verify the [loader package](versions/v0.1.1/loader/TESTING.md) and the
-   [Core V0.1.1 package](versions/v0.1.1/core/README.md).
-2. If the loader is not installed, install the new
-   [`firmware.bin`](versions/v0.1.1/loader/Firmware/firmware.bin) using the
-   original Olympus update procedure for the exact supported camera and base.
-3. Copy the [V0.1.1 core](versions/v0.1.1/core/card/EXSPARK/CORE/CORE.BIN) to
-   `EXSPARK/CORE/CORE.BIN` on the SmartMedia card, and the matching
-   [launcher JPEG](versions/v0.1.1/loader/trigger/P7100009.JPG) into a camera
-   photo folder. Restart in playback and select the launcher.
-4. Check the panel, repeated UP taps, holding UP, ordinary photo navigation and
-   Quick View. Existing loader users only need to replace the core and restart.
+This improves the unstable panel observed with Core V0.1, though UP does not yet
+behave as the intended press-to-toggle control. Live camera-mode activation,
+exposure controls and RAW are future research. The packaged test documents were
+written before the V0.1.1 camera observation.
 
 Firmware updates are experimental and a failed update can leave the camera
 unusable. The stock update path is preserved and restoration was modeled offline,
 but physical restoration and forced recovery have not been demonstrated. DPOF
 print-order saving is disabled to make room for the loader. See the
-[loader engineering notes](versions/v0.1.1/loader/ENGINEERING.md) and
-[core test instructions](versions/v0.1.1/core/README.md).
+[loader engineering notes](versions/v0.1.1/loader/ENGINEERING.md).
 
 Firmware V1.3 is the image identified in its original package as
 `C2-EXSPARK-LOADER-V1`; its displayed Olympus version remains v973u-75.
