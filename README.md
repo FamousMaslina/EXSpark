@@ -85,6 +85,47 @@ explored.
 | 10 Dec 2026 | [Firmware V1.3 / Core V0.1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1.1) |
 | 9 Dec 2026 | [RAM + NOR Dumper V0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1) |
 
+## Other potential EXSpark candidates
+
+EXSpark's next target is the **Minolta DiMAGE X (model 2776)**. Its SPARC-based
+architecture, AD9848 imaging front end, similar update screens and DscCalDi
+service-tool family make it a promising relative of the C-2. Photographs from
+both cameras also share the same layout for 43 standard EXIF entries and other
+distinctive metadata and thumbnail conventions. These findings support a
+shared software lineage, but DiMAGE X executable firmware has not yet been
+compared and EXSpark has not been tested on it.
+
+The **Nikon COOLPIX 2500 and 4500** are also strong candidates. Their examined
+firmware shares the C-2's SPARC architecture and update-container conventions,
+related GUI routines, and a 536-byte metadata writer that matches after
+address normalization. Native display routines have been exercised offline.
+This is direct evidence of shared code in the examined firmware revisions,
+although it does not establish that the complete firmware is the same.
+
+Other leads need more investigation:
+
+- **Minolta DiMAGE Xi:** its repair guide calls for an adaptation of the
+  original X adjustment program; shared firmware remains unconfirmed.
+- **Nikon COOLPIX 995 and 4300:** diagnostic RAW and service similarities are
+  promising; the 995 also has a documented SPARC-based architecture.
+- **Nikon COOLPIX 2100, 700, 800, 880, 900, 950, 990, 3200, 3500, 3700,
+  4100 and S6:** diagnostic RAW listings or service-protocol similarities
+  provide early leads, with different evidence for each model.
+- **Agfa ePhoto 780, 1280 and 1680; Epson PhotoPC, 500, 550 and 600;
+  Olympus C-400L, C-400Z, C-410L, C-820L, C-840L, C-900 Zoom, C-1000L,
+  C-1400L, C-700 Ultra Zoom, C-2100 Ultra Zoom, D-220L, D-320L, D-340L,
+  D-400 Zoom, D-500L, D-600L, D-600 Zoom and E-100RS; Sanyo DSC-X300,
+  VPC-G200, VPC-G200EX, VPC-G210 and IDC-1000ZE/ZEX/ZU; and Toshiba
+  PDR-2:** early service-tool or serial-protocol leads that need individual
+  hardware and firmware comparisons.
+
+Together, the matching code, image output, service tools and hardware make a
+shared codebase with model-specific branches a useful research hypothesis.
+Each camera still needs its own display, input, storage and hardware bindings,
+as well as independent validation. **These models are research candidates, not
+confirmed EXSpark installations; the C-2 firmware is not interchangeable with
+their firmware.**
+
 ## License and credits
 
 EXSpark-authored code and tools use **GPL-2.0-only** with the
