@@ -1,0 +1,8 @@
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\hooks.c:35:10:c2_metadata	104	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\hooks.c:42:10:c2_playback_open	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\hooks.c:53:10:c2_playback_close	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\hooks.c:60:10:c2_idle	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\hooks.c:78:10:c2_display	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\hooks.c:83:10:c2_receive	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\hooks.c:95:10:c2_button	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\hooks.c:106:10:c2_key	96	static

@@ -1,0 +1,63 @@
+2026-12-10 22:17:21 INFO  (LoggingInitialization) Using log config file: jar:file:/D:/Tudi/Proiecte/c2proj/tools/ghidra_12.2_PUBLIC_20261016/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-10 22:17:21 INFO  (LoggingInitialization) Using log file: D:\Tudi\Proiecte\c2proj\c2-exspark-loader\work-v0.2.1\palette\application.log  
+2026-12-10 22:17:21 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-10 22:17:21 INFO  (Preferences) Loading user preferences: D:\Tudi\Proiecte\c2proj\tmp\exsharness-full\ghidra-cache\global-0e56c527840de39f\user\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-12-10 22:17:21 INFO  (ClassSearcher) Searching for classes...  
+2026-12-10 22:17:22 INFO  (ClassSearcher) Class search complete (689 ms)  
+2026-12-10 22:17:22 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-10 22:17:22 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-10 22:17:23 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-10 22:17:23 WARN  (DefaultTrustManagerFactory) OS Truststore load failed: Windows-ROOT not found  
+2026-12-10 22:17:23 INFO  (DefaultTrustManagerFactory) Loaded 109 trusted CA certificates from the Java default trust store.  
+2026-12-10 22:17:23 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: C:\Users\Tudi\AppData\Local\ghidra\fscache2  
+2026-12-10 22:17:23 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-12-10 22:17:23 ERROR (FileCacheMaintenanceDaemon) Unable to write file cache maintenance file: C:\Users\Tudi\AppData\Local\ghidra\fscache2\.lastmaint java.io.FileNotFoundException: C:\Users\Tudi\AppData\Local\ghidra\fscache2\.lastmaint (Access is denied)
+	at java.base/java.io.IoOverNioFileSystem.convertNioToIoExceptionInStreams(Unknown Source)
+	at java.base/java.io.IoOverNioFileSystem.initializeStreamsUsingNio0(Unknown Source)
+	at java.base/java.io.IoOverNioFileSystem.initializeStreamUsingNio(Unknown Source)
+	at java.base/java.io.FileOutputStream.<init>(Unknown Source)
+	at java.base/java.io.FileOutputStream.<init>(Unknown Source)
+	at java.base/java.io.FileWriter.<init>(Unknown Source)
+	at utilities.util.FileUtilities.writeStringToFile(FileUtilities.java:857)
+	at ghidra.formats.gfilesystem.FileCache$FileCacheMaintenanceDaemon.run(FileCache.java:328)
+Caused by: java.nio.file.AccessDeniedException: C:\Users\Tudi\AppData\Local\ghidra\fscache2\.lastmaint
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(Unknown Source)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(Unknown Source)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(Unknown Source)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newFileChannel(Unknown Source)
+	... 7 more
+ 
+2026-12-10 22:17:23 INFO  (AnalyzeHeadless) Headless startup complete (1580 ms)  
+2026-12-10 22:17:23 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-12-10 22:17:23 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\exsharness-full\ghidra
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts  
+2026-12-10 22:17:23 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-10 22:17:23 INFO  (HeadlessAnalyzer) Opening existing project: D:\Tudi\Proiecte\c2proj\tmp\exsharness-full\ghidra-cache\global-0e56c527840de39f\project\C2RE  
+2026-12-10 22:17:23 INFO  (HeadlessProject) Opening project: D:\Tudi\Proiecte\c2proj\tmp\exsharness-full\ghidra-cache\global-0e56c527840de39f\project\C2RE  
+2026-12-10 22:17:24 DEBUG (SleighLanguage) Took 121ms (17ms inside lock) to initialize language D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Processors\Sparc\data\languages\SparcV9_32.slaspec -> D:\Tudi\Proiecte\c2proj\tools\ghidra_12.2_PUBLIC_20261016\ghidra_12.2_PUBLIC\Ghidra\Processors\Sparc\data\languages\SparcV9_32.sla  
+2026-12-10 22:17:24 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /payload.bin  
+2026-12-10 22:17:24 INFO  (HeadlessAnalyzer) REPORT: Execute script: C2ReExport.java 'D:\Tudi\Proiecte\c2proj\c2-exspark-loader\work-v0.2.1\palette' '0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c' '950060' '0x13264' '0x6cdd0' '0x9d1f4'   
+2026-12-10 22:17:24 INFO  (HeadlessAnalyzer) SCRIPT: D:\Tudi\Proiecte\c2proj\exsharness-full\ghidra\C2ReExport.java  
+2026-12-10 22:17:24 INFO  (HeadlessAnalyzer) REPORT: Discarding changes to the following read-only file: /payload.bin  

@@ -1,0 +1,87 @@
+
+Discarded input sections
+
+ .comment       0x00000000       0x23 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\hooks.o
+ .comment       0x00000000       0x23 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\loader.o
+ .comment       0x00000000       0x23 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\fat.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00086d94                        . = 0x86d94
+
+.text           0x00086d94     0x1c30
+ *(.text*)
+ .text          0x00086d94      0x704 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\hooks.o
+                0x00086d94                c2_metadata
+                0x0008700c                c2_playback_open
+                0x000870d4                c2_playback_close
+                0x00087150                c2_idle
+                0x00087220                c2_display
+                0x0008725c                c2_receive
+                0x000872bc                c2_button
+                0x0008734c                c2_key
+ .text          0x00087498      0x9f4 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\loader.o
+                0x0008765c                c2_crc
+                0x00087858                c2_context
+                0x00087934                c2_core
+                0x0008799c                c2_load_tick
+ .text          0x00087e8c      0xae4 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\fat.o
+                0x000882c8                c2_locate
+ .text          0x00088970        0xc D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\repaint.o
+                0x00088970                c2_repaint_tail
+ .text          0x0008897c       0x48 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\sector.o
+                0x0008897c                c2_sector_tail
+
+.rodata         0x000889c8       0x94
+ *(.rodata*)
+ .rodata        0x000889c8        0x8 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\hooks.o
+ .rodata        0x000889d0       0x60 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\loader.o
+ .rodata.str1.8
+                0x00088a30       0x2c D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\fat.o
+
+.rela.dyn       0x00088a5c        0x0
+ .rela.iplt     0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\hooks.o
+
+.data           0x00088a5c        0x0
+ *(.data*)
+ .data          0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\hooks.o
+ .data          0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\loader.o
+ .data          0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\fat.o
+ .data          0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\repaint.o
+ .data          0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\sector.o
+
+.iplt           0x00088a5c        0x0
+ .iplt          0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\hooks.o
+
+.bss            0x00088a5c        0x0
+ *(.bss*)
+ .bss           0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\hooks.o
+ .bss           0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\loader.o
+ .bss           0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\fat.o
+ .bss           0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\repaint.o
+ .bss           0x00088a5c        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\sector.o
+ *(COMMON)
+                0x00088a5c                        c2_payload_end = .
+                0x00000001                        ASSERT (((SIZEOF (.data) == 0x0) && (SIZEOF (.bss) == 0x0)), unexpected bridge writable data)
+                0x00000001                        ASSERT ((c2_payload_end <= 0x88f20), bridge exceeds audited DPOF formatter)
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\hooks.o
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\loader.o
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\fat.o
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\repaint.o
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\sector.o
+OUTPUT(D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\bridge.elf elf32-sparc)
+
+.gnu.attributes
+                0x00000000       0x10
+ .gnu.attributes
+                0x00000000       0x10 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\build\final\fat.o

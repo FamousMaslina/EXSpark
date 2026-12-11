@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "processes": [
+    {
+      "argv": [
+        "D:\\Tudi\\Proiecte\\c2proj\\.venv\\Scripts\\python.exe",
+        "-B",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\work-core-v0.2.2\\verify_responsive.py",
+        "--child",
+        "--build",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\work-core-v0.2.2\\integration",
+        "--core-build",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\core-v0.2.2\\build\\final",
+        "--firmware",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\fw-v1.4.2\\candidates\\final\\candidate.bin",
+        "--out",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\work-core-v0.2.2\\evidence\\responsive-final\\checks.json"
+      ],
+      "cwd": "D:\\Tudi\\Proiecte\\c2proj",
+      "timeout_seconds": 90,
+      "log": "responsive.log",
+      "executable_sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+      "returncode": 0,
+      "elapsed_seconds": 1.79
+    }
+  ]
+}

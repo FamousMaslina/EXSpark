@@ -1,0 +1,10 @@
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\catalog.c:16:17:le32	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\catalog.c:17:12:valid	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\catalog.c:19:12:equal	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\catalog.c:23:13:directory	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\catalog.c:27:13:finish	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\catalog.c:45:13:mount	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\catalog.c:80:13:next_value	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\catalog.c:89:6:catalog_init	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\catalog.c:98:5:catalog_busy	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\catalog.c:99:6:catalog_tick	96	static

@@ -1,0 +1,77 @@
+{
+  "firmware_sha256": "7cdbc0ab708cac6a0ab1fa12371111a1953cdfbaaa7ac8b357ee755108589942",
+  "core_sha256": "d27a528d9e2bcf471dd9a7f6ea12c5df634a42fe762a57c059f3bfa2546f84cb",
+  "scope": "Measure native GUI work and exercise the real NAND driver under the core.\n\nBlock observations count translated block instructions approximately. Execution\nremains uncounted, without instruction hooks. No physical timing claim.\n",
+  "work": [
+    {
+      "label": "MENU",
+      "blocks": 159243,
+      "approx_instructions": 733266,
+      "host_seconds": 0.14123490000019956
+    },
+    {
+      "label": "idle-0",
+      "blocks": 73260,
+      "approx_instructions": 458679,
+      "host_seconds": 0.07921179999902961
+    },
+    {
+      "label": "idle-1",
+      "blocks": 73281,
+      "approx_instructions": 458669,
+      "host_seconds": 0.0797922000001563
+    },
+    {
+      "label": "idle-2",
+      "blocks": 73295,
+      "approx_instructions": 458726,
+      "host_seconds": 0.07960220000131812
+    },
+    {
+      "label": "idle-3",
+      "blocks": 73757,
+      "approx_instructions": 460768,
+      "host_seconds": 0.08055240000066988
+    },
+    {
+      "label": "idle-4",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.0804387999996834
+    },
+    {
+      "label": "idle-5",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.08169289999932516
+    },
+    {
+      "label": "idle-6",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.08285430000069027
+    },
+    {
+      "label": "idle-7",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.08051810000142723
+    },
+    {
+      "label": "idle-8",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.08076530000107596
+    },
+    {
+      "label": "idle-9",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.07967029999963415
+    }
+  ],
+  "status": "failed",
+  "error": "Native block run fault from 0x1b1b8: Unhandled CPU exception (UC_ERR_EXCEPTION); {'pc': '0x20170', 'sp': '0x17fee30', 'o0': '0x1', 'o1': '0xf', 'o7': '0x20130', 'i0': '0x1', 'i7': '0x1'}",
+  "board_fault": null,
+  "native_NAND_bytes": 530
+}

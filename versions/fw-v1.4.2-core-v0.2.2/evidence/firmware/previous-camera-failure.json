@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-10",
+  "firmware_version": "1.4",
+  "firmware_sha256": "7cdbc0ab708cac6a0ab1fa12371111a1953cdfbaaa7ac8b357ee755108589942",
+  "core_version": "0.2",
+  "core_sha256": "d27a528d9e2bcf471dd9a7f6ea12c5df634a42fe762a57c059f3bfa2546f84cb",
+  "identity_basis": "Pair delivered immediately before this report; no camera binary readback supplied.",
+  "status": "failed camera GUI test; UP/message activation works",
+  "user_reports_verbatim": [
+    "behaviour: the window boots. albeit its WHITE. id pefer it black. up behavior is sound and working",
+    "when i open the full GUI it says reading directory on SCRIPTS and it says 'No Scripts found' or something similar then it hamngs. nothing works. camera turns off on its own. repetead three times",
+    "it was stock EXPSARK folder that you providede with CORE.BIN oly. ill ssoon report the time to closing",
+    "1m30s dead. same as every failed attempt on here. classic hang. this camera has something with that 1m30s"
+  ],
+  "observations": {
+    "message_opens": true,
+    "message_UP_behavior_reported_working": true,
+    "background_reported_white": true,
+    "requested_background": "black",
+    "GUI_opens": true,
+    "GUI_last_text_approximate": "reading directory / no scripts found",
+    "input_stops_responding": true,
+    "automatic_power_off_approximately_seconds": 90,
+    "attempts_reported": 3,
+    "card_contents": "Supplied EXSPARK folder, CORE.BIN only; no user scripts or feature files reported. Exact extracted empty-directory presence is unverified."
+  },
+  "limits": [
+    "No returned card image, RAM dump, video, input trace or precise timestamped sequence supplied.",
+    "The text and time are the user's observations, not instrumented captures.",
+    "The roughly 90-second cutoff resembles earlier failed dump runs; cause, watchdog identity and clean playback return remain unestablished."
+  ]
+}

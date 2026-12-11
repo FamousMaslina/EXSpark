@@ -1,0 +1,14 @@
+# EXSpark version packages
+
+Firmware and Core versions are independent. Existing packages retain their
+original artifacts and labels; canonical mappings appear in current documentation.
+
+| Package | Firmware / Core | Status |
+| --- | --- | --- |
+| [Navigator](fw-v1.4.2-core-v0.2.2/README.md) | V1.4.2 / V0.2.2 | Offline checked; Core direction-fix camera retest pending |
+| [UP routing correction](fw-v1.3.1/README.md) | V1.3.1 / V0.1.1 | Owner accepted on camera |
+| [First card Core](v0.1.1/loader/README.md) | V1.3 / V0.1.1 | Historical stable panel; UP reopening required a hold |
+
+The original V0.1 RAM/NOR dumper remains under the repository's `release/`
+folder and [its installation guide](../docs/INSTALL.md). It is separate from
+the card-loaded navigator.

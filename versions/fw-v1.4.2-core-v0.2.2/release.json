@@ -1,0 +1,28 @@
+{
+  "name": "EXSpark Firmware V1.4.2 + Core V0.2.2",
+  "publication_date": "2026-12-11",
+  "firmware_version": "1.4.2",
+  "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "core_version": "0.2.2",
+  "core_sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d",
+  "interface_ABI": 1,
+  "tag": "fw-v1.4.2-core-v0.2.2",
+  "status": "prerelease; offline validated; Core V0.2.2 camera retest pending",
+  "camera_observation": "Firmware V1.4.2 / Core V0.2.1 reported working with GUI LEFT/RIGHT inverted",
+  "core_only_upgrade_from": "Firmware V1.4.2 with Core V0.2.1",
+  "core_only_upgrade_requires_firmware_flash": false,
+  "source_reproduction": {
+    "status": "passed",
+    "firmware_version": "1.4.2",
+    "core_version": "0.2.2",
+    "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+    "core_sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d",
+    "byte_identical_to_published_pair": true,
+    "scope": "Compiler/source reproduction; no emulator or hardware execution"
+  },
+  "component_archives": {
+    "EXSPARK-CORE-V0.2.2.zip": "9ad5bc15a9844ac72f166c720c9a31412f926df20d372370c87fd6bd11830c91",
+    "original_firmware_package_manifest": "7c1c7b748b517284031244c43550536c81d0472144d981c6212c86b1a02f96bb"
+  },
+  "limits": "No new camera measurement or physical restoration proof; original offline evidence used Standard V1.3 and Full V3.3."
+}

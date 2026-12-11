@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "firmware_version": "1.4.1",
+  "firmware_sha256": "629a1535ae5cd47a59e15d13cc741447ab723c97058e2a4cdae8f3ef7998691a",
+  "core_version": "0.2.1",
+  "core_sha256": "3f7cf662e6a09bd89bd4c80ac751a7ed3d717b4844ad5c2b79d4d5eff32a7bcd",
+  "identity_basis": "Delivered pair; user confirms the startup message displays Core V0.2.1. No firmware or core binary readback supplied.",
+  "status": "failed camera GUI test with one regular file",
+  "test_package": "card-tests/ONE-SCRIPT-V1.4.1-CORE-V0.2.1",
+  "script_sha256": "51d2693342000ac090e8817796032592050e0f0b88d4d3a7ab1112058a169673",
+  "reports_verbatim": [
+    "still with the file. same as before. the file lists then hangs. cant even select it",
+    "yes. it shows. nothing works. onLY Once i managed to get something working. but the original trigger image appeared back on screen over it, looking rather... weird and hang. but still three attempts later to do the same thing returned to original v1.4/0.2 behavoiour"
+  ],
+  "observations": {
+    "HELLO_LUA_listed": true,
+    "selection_or_toggle_possible": false,
+    "LEFT_RIGHT_or_single_DISPLAY_works": false,
+    "startup_Core_V0_2_1_confirmed": true,
+    "one_exceptional_run": "Some response, followed by the trigger image appearing over the GUI, visually corrupted, then a hang; exact input sequence unknown.",
+    "subsequent_attempts_reported": 3,
+    "subsequent_behavior": "Original V1.4/V0.2 GUI hang behavior",
+    "new_measured_shutdown_seconds": null,
+    "background_color_confirmed": null
+  },
+  "limits": [
+    "Listing a file rules out an empty-directory-only explanation; it does not prove every card operation or GUI paint completed.",
+    "The earlier approximately 90-second cutoff is not a new measured time for these attempts and does not establish a watchdog.",
+    "No returned card image, RAM dump, video or binary input capture was supplied."
+  ]
+}

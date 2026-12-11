@@ -1,0 +1,153 @@
+{
+  "firmware_version": "1.4.2",
+  "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "core_version": "0.2.1",
+  "core_sha256": "3f7cf662e6a09bd89bd4c80ac751a7ed3d717b4844ad5c2b79d4d5eff32a7bcd",
+  "validation": "offline only; no camera observations for this pair",
+  "interface_ABI": 1,
+  "name": "EXSPARK-FW-V1.4.2-CORE-V0.2.1",
+  "date": "2026-12-10",
+  "status": "offline-validated camera test build; camera test pending",
+  "firmware_bytes": 950156,
+  "core_file_bytes": 9168,
+  "core_image_bytes": 7352,
+  "core_memory_bytes": 19800,
+  "bridge_bytes": 7368,
+  "DPOF_capacity_bytes": 8588,
+  "DPOF_remaining_bytes": 1220,
+  "bridge_growth_from_V1_3_1_bytes": 872,
+  "bridge_growth_from_V1_4_bytes": 376,
+  "bridge_growth_from_V1_4_1_bytes": 32,
+  "bridge_state_bytes": 808,
+  "persistent_bridge_RAM_growth_bytes": 0,
+  "core_allocation_request_bytes": 20719,
+  "repeat_build_identical": true,
+  "new_hook_sites": [
+    {
+      "address": "0x9afd4",
+      "package_offset": "0x8b034",
+      "bytes": 4,
+      "original_target": "0xb6bc8",
+      "target": "c2_button",
+      "original_delay_slot_unchanged": true
+    }
+  ],
+  "changed_bytes_from_V1_3_1": 5938,
+  "changed_bytes_from_V1_4_1": 5597,
+  "changes_from_V1_3_1_only_in_DPOF_declared_hooks_SUM": true,
+  "existing_hook_retargeted": [
+    {
+      "address": "0x9b364",
+      "bytes": 4,
+      "reason": "c2_key moved by 32 bytes; behavior unchanged"
+    }
+  ],
+  "changes_from_V1_4_1_only_in_DPOF_new_CALL_retargeted_CALL_SUM": true,
+  "core_binary_unchanged_from_V1_4_1": true,
+  "native_input_completion_and_old_binary_negative_control": true,
+  "loader_cases": 34,
+  "GUI_playback_paths": 3,
+  "catalogue_cases": 7,
+  "catalogue_capacity_per_category": 32,
+  "catalogue_reads_per_idle_max": 1,
+  "render_rows_per_idle_max": 16,
+  "physical_read_context": "after core callback returns, leaf tail continuation",
+  "steady_idle_ticks_tested": 600,
+  "scripts_or_features_executed": false,
+  "enabled_choices": "RAM only; survive GUI reopen; reset at power cycle",
+  "camera_observations": null,
+  "reports": {
+    "patch": {
+      "path": "evidence/patch-final.json",
+      "sha256": "f96f1e01b0cf34b2753c7c6df3a1ad5c662d9d75128088ce929dd893682ad160"
+    },
+    "loader": {
+      "path": "evidence/native-final-b/report.json",
+      "sha256": "c385130791dc3e9419ca3b98c558935f9982f571edc67cddd7fb1705236254d8"
+    },
+    "GUI": {
+      "path": "evidence/gui-final/checks.json",
+      "sha256": "23e8a6ffe3f504f75fe40d95e23f769a29a343e6188e0f0caafcd91b1c58a111"
+    },
+    "repaint": {
+      "path": "evidence/repaint-final/checks.json",
+      "sha256": "81b0a55896f84d743a7d30ce3d9e35c5d7085d7cdbf5ec73d419ca1017ef84c4"
+    },
+    "updater": {
+      "path": "evidence/updater-final/checks.json",
+      "sha256": "d20724933465f6491e3715323afbb8aecc8e590a80e9d8f3dd71ce13892c69c9"
+    },
+    "JPEG": {
+      "path": "evidence/jpeg-final.json",
+      "sha256": "920de4d811b49fc422f7ff557cb2568cd2e3cc1a2eeaf9676edd8457ab8cc91b"
+    },
+    "responsive": {
+      "path": "evidence/responsive-final/checks.json",
+      "sha256": "94735b2754ce4b2d4375400224ae1f8b3e516172dca85c9f1b1681c60a95588f"
+    },
+    "input": {
+      "path": "evidence/input-final/checks.json",
+      "sha256": "03583b936fa8d1720d50217c5bc9d72dfbaff958f7fc3afc9e0a4c5419cc0e29"
+    }
+  },
+  "preservation_before_and_after": {
+    "v141_failed_baseline": {
+      "status": "passed",
+      "files": 482,
+      "handoff_sha256": "b3be162df041390e81cc324bce72ccc71acd4c0d3a2b69bd3827ae9ea110be50",
+      "archive_sha256": "88f44bf17ca0846e30c7493cbe5f3521c4c6cf049861623cad84e109f1fe34ec"
+    },
+    "v14_failed_baseline": {
+      "status": "passed",
+      "files": 965,
+      "handoff_sha256": "6ebca0113872d0c1c334fca40ed1dd1bf39c89d6ca111f15c206510791fbdec1",
+      "archive_sha256": "f9014285dcb3f8858ceb7a1e915361607fc07597a0c345bd4cf505cd3ee74e84"
+    },
+    "firmware_v131": {
+      "status": "passed",
+      "files": 288,
+      "handoff_sha256": "307edfe77dd372291fda1b6db254c195b58c20a213a452fd5314a6a36afdf004",
+      "archive_sha256": "87516386a034a22d3954b6d7cf4ba145f95022992c2536e4afc49d87aac214c7"
+    },
+    "core_v011": {
+      "status": "passed",
+      "files": 127,
+      "handoff_sha256": "07ef834af42bd806334992c13f579ca9f50d7b0f49d77282ca92a2eab9c34feb",
+      "archive_sha256": "d975e7085934cd2203ce435f3db9f513cf8e164baee281cdb31e224ae1a57369"
+    },
+    "chunked": {
+      "status": "passed",
+      "original_files": 506,
+      "manifest_sha256": "c3476e602c6c3b5fbb92af2fb734cf3696201dc692a9ef0f59144ee228f62013",
+      "handoff_sha256": "d30a702afc51fc2dca9fc2d71653083bdaed3baf3050cad9415255b29038c15f",
+      "archive_sha256": "8b3fad37c0914b760e6b83d006c91d3147eb91fdf88e0dd865f749ec302751a1"
+    },
+    "earlier": {
+      "status": "passed",
+      "second_original_files": 261,
+      "second_handoff_sha256": "47548940d66f4a68f7cbd948028ad32a9e1e774caa42475434fb2d0eb47345e6",
+      "second_manifest_sha256": "1d7d79ddefe1cb0ec0618c2a4cb588ede7f87ea19d0ee0ffc5bd398dc5c06f0b",
+      "original_files": 695,
+      "snapshots": {
+        "first fw-exspark revision": {
+          "manifest_sha256": "1ceb168bc9c499a25e67626452fed18cce6564951742892e9566e470f00deb2c"
+        },
+        "the first test": {
+          "manifest_sha256": "fe1f4b052ba128e74fbee66508457e90c3929613f13fab3a689da4abce74789f"
+        }
+      },
+      "handoff_sha256": "4e0794cfccfcbb101f25411e7098272b3009bcee0200e8e80aff1f2e7c9bab70"
+    },
+    "harnesses": {
+      "exsharness": {
+        "manifest_sha256": "c603831decd9e5e37697812263568a4ed7c747d69b56a2b2b76431c6c8ab73e2",
+        "files": 18
+      },
+      "exsharness-full": {
+        "manifest_sha256": "a00ba6c640a83f171d0ac105c81de503d0ab5a1f0b65f3c6abc3b37edbebe667",
+        "files": 38
+      }
+    }
+  },
+  "limits": "Synthetic MCU/card fixtures and scoped stock drawing substitutes; physical keys, scanout, NAND timing and power-loss behavior require camera testing. No forced recovery proof."
+}

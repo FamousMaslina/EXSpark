@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "firmware_version": "1.4.2",
+  "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "core_version": "0.2.2",
+  "core_sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d",
+  "previous_core_version": "0.2.1",
+  "previous_core_sha256": "3f7cf662e6a09bd89bd4c80ac751a7ed3d717b4844ad5c2b79d4d5eff32a7bcd",
+  "changed_file_bytes": 10,
+  "repeat_build_identical": true,
+  "relocations_and_memory_layout_unchanged": true,
+  "firmware_unchanged": true,
+  "patches": [
+    {
+      "file_offset": "0x44",
+      "bytes": 8,
+      "image_offset": null,
+      "old_hex": "be8229f2fc596193",
+      "new_hex": "fa8c5722d5de055f",
+      "old_sha256": "124781545959096fca4c6b6c9c7420a99def7becf1a3f75afb7ddc21daad3cec",
+      "new_sha256": "997bcd06cfce4386fb6ab240b341c16e1155011a701b40f9b13fbb6d829208dd",
+      "reason": "Required body/header CRC bookkeeping"
+    },
+    {
+      "file_offset": "0x7bc",
+      "bytes": 4,
+      "image_offset": "0x76c",
+      "old_hex": "80a6600b",
+      "new_hex": "80a6600c",
+      "old_sha256": "c51bba2598cbf31e86068a6c7796f5fb47edd09271fa4fd8f169d1084667c5b6",
+      "new_sha256": "5a77c2684e9c18773385a24687bd2f2ecf6b9ccaab2ced21041134777a7eadbf",
+      "reason": "Category comparison EXS_LEFT -> EXS_RIGHT"
+    },
+    {
+      "file_offset": "0x1ad0",
+      "bytes": 20,
+      "image_offset": "0x1a80",
+      "old_hex": "4558535041524b20434f52452056302e322e3100",
+      "new_hex": "4558535041524b20434f52452056302e322e3200",
+      "old_sha256": "6b6b48579c9b37589b9dfb8abd27a2ef25211b815885dae4440dd4e2af6a6f2c",
+      "new_sha256": "31e2a34d2bf93ee6b96252fa9c77ac8d67b911c5ec2c6aed689757e1b8129e57",
+      "reason": "Core version label"
+    }
+  ],
+  "everything_outside_listed_spans_identical": true,
+  "verifier_sha256": "8ac8957243cb919e0b79486ac473ec0278e4d67c5939b281289235494eec324d"
+}

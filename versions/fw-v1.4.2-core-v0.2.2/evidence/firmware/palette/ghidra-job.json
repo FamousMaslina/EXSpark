@@ -1,0 +1,32 @@
+{
+  "launcher": "D:\\Tudi\\Proiecte\\c2proj\\tools\\ghidra_12.2_PUBLIC_20261016\\ghidra_12.2_PUBLIC\\support\\analyzeHeadless.bat",
+  "arguments": [
+    "D:\\Tudi\\Proiecte\\c2proj\\tmp\\exsharness-full\\ghidra-cache\\global-0e56c527840de39f\\project",
+    "C2RE",
+    "-process",
+    "payload.bin",
+    "-readOnly",
+    "-noanalysis",
+    "-scriptPath",
+    "D:\\Tudi\\Proiecte\\c2proj\\exsharness-full\\ghidra",
+    "-log",
+    "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\work-v0.2.1\\palette\\application.log",
+    "-scriptlog",
+    "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\work-v0.2.1\\palette\\script.log",
+    "-postScript",
+    "C2ReExport.java",
+    "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\work-v0.2.1\\palette",
+    "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+    "950060",
+    "0x13264",
+    "0x6cdd0",
+    "0x9d1f4"
+  ],
+  "environment": {
+    "JAVA_HOME": "C:\\Program Files\\Android\\Android Studio\\jbr",
+    "PATH": "C:\\Program Files\\Android\\Android Studio\\jbr\\bin;C:\\Users\\Tudi\\.sbx-denybin;C:\\Users\\Tudi\\.codex\\tmp\\arg0-windows\\codex-arg0ukbNk7;C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.8\\bin;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.8\\libnvvp;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.3\\bin\\x64;C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.3\\bin;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\dotnet\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Git\\cmd;C:\\Users\\Tudi\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts;C:\\msys64\\usr\\bin;C:\\msys64\\mingw64\\bin;C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.1.0\\;C:\\Program Files\\usbipd-win\\;D:\\Tudi\\Tools\\platform-tools-latest-windows\\platform-tools;D:\\Tudi\\Tools\\ffmpeg-master-latest-win64-gpl-shared\\bin;C:\\Users\\Tudi\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Tudi\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\Tudi\\AppData\\Local\\Python\\bin;C:\\Users\\Tudi\\AppData\\Roaming\\npm;C:\\Users\\Tudi\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe;D:\\Tudi\\Tools\\Flutter-SDK\\flutter\\bin;C:\\Users\\Tudi\\AppData\\Local\\Strata\\terminal\\current\\bin;C:\\Users\\Tudi\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe;c:\\Users\\Tudi\\.vscode\\extensions\\openai.chatgpt-26.1204.51411-win32-x64\\bin\\windows-x86_64",
+    "APPDATA": "D:\\Tudi\\Proiecte\\c2proj\\tmp\\exsharness-full\\ghidra-cache\\global-0e56c527840de39f\\user",
+    "USERPROFILE": "D:\\Tudi\\Proiecte\\c2proj\\tmp\\exsharness-full\\ghidra-cache\\global-0e56c527840de39f\\user",
+    "GHIDRA_JAVA_OPTIONS": "-Duser.home=\"D:\\Tudi\\Proiecte\\c2proj\\tmp\\exsharness-full\\ghidra-cache\\global-0e56c527840de39f\\user\" -Djava.io.tmpdir=\"D:\\Tudi\\Proiecte\\c2proj\\tmp\\exsharness-full\\ghidra-cache\\global-0e56c527840de39f\\user\""
+  }
+}

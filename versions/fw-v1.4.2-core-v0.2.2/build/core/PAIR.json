@@ -1,0 +1,8 @@
+{
+  "firmware_version": "1.4.2",
+  "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "core_version": "0.2.2",
+  "core_sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d",
+  "interface_ABI": 1,
+  "validation": "offline checked; Core V0.2.2 camera retest pending"
+}

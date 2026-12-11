@@ -10,20 +10,36 @@ v973u-75**.
 
 | Component | Version |
 | --- | --- |
-| EXSpark Firmware | **V1.3.1** |
-| EXSpark Core | **V0.1.1** |
+| EXSpark Firmware | **V1.4.2** |
+| EXSpark Core | **V0.2.2** |
 
-**[Download the latest release](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.3.1)**
+**[Download Firmware V1.4.2 + Core V0.2.2](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.4.2-core-v0.2.2)**
+
+Firmware V1.4.2 with Core V0.2.1 is camera-confirmed working, with reversed
+LEFT/RIGHT inside the GUI. Core V0.2.2 corrects those directions and passes
+offline checks; its camera retest is pending. Firmware and Core are versioned
+independently. See [exact hashes and validation](versions/fw-v1.4.2-core-v0.2.2/README.md).
 
 ## How it works
 
 A small firmware bridge connects the camera to EXSpark on the card. Open the
 launcher JPEG in playback: after the image finishes loading, the bridge loads
-`EXSPARK/CORE/CORE.BIN` into RAM and opens the EXSpark panel.
+`EXSPARK/CORE/CORE.BIN` into RAM and opens the black EXSpark message.
 
-Tap **UP** to hide or reopen the panel. Holding the button produces one toggle.
-The core stays resident until power-off while ordinary playback remains
-available.
+Tap **UP** to hide or reopen the message. **OK/MENU** opens the full-screen
+navigator when the message is visible.
+
+| Button | Navigator action |
+| --- | --- |
+| RIGHT / LEFT | Move between SCRIPTS, FEATURES and EXIT, with wrapping |
+| UP / DOWN | Select a file in the current category |
+| OK/MENU | Toggle a checkmark; close when EXIT is selected |
+| DISPLAY | Close the GUI with one press |
+
+SCRIPTS lists regular files under `EXSPARK/SCRIPTS`; FEATURES lists regular
+files under `EXSPARK/CORE`, excluding CORE.BIN. Up to 32 short-name entries per
+category are supported. Checkmarks stay in RAM until power-off. **Scripts and
+features are listed only; they are not executed.**
 
 The menu's text, layout and display behavior live in the card core. Compatible
 core updates need only a replacement `CORE.BIN` and a restart. Firmware and core
@@ -32,17 +48,22 @@ versions are tracked independently.
 ## Get started
 
 > [!WARNING]
-> **Installing EXSpark requires a full firmware update.**
+> **First installation or upgrading older firmware requires Firmware V1.4.2.**
 > Reversibility (restoring the original firmware) **has not been tested on real hardware**.
 
-Install the firmware using the [release instructions](versions/fw-v1.3.1/README.md).
+If Firmware V1.4.2 is already installed, switch the camera off, replace only
+`EXSPARK/CORE/CORE.BIN` and restart. **No firmware flash is needed for this Core update.**
+
+For a new installation, use the [current install guide](docs/NAVIGATOR.md).
 For everyday use, the card needs:
 
 - `EXSPARK/CORE/CORE.BIN`
 - The supplied launcher JPEG in a normal camera photo directory
+- `EXSPARK/SCRIPTS/` when adding files for the SCRIPTS list
 
-The current core provides a basic EXSpark panel with its version, load status
-and UP-button control.
+The menu, rendering and directory policy live on SmartMedia. The firmware
+supplies loading and stock services. The original Olympus updater is preserved;
+DPOF print-order saving remains disabled.
 
 ## Research roadmap
 
@@ -59,6 +80,7 @@ explored.
 
 | Date | Release |
 | --- | --- |
+| 11 Dec 2026 | [Firmware V1.4.2 / Core V0.2.2](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.4.2-core-v0.2.2) - navigator and Core-only direction correction |
 | 10 Dec 2026 | [Firmware V1.3.1 / Core V0.1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.3.1) |
 | 10 Dec 2026 | [Firmware V1.3 / Core V0.1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1.1) |
 | 9 Dec 2026 | [RAM + NOR Dumper V0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1) |
@@ -74,7 +96,7 @@ Created by **[FamousMaslina](https://github.com/FamousMaslina)**.
 Vibecoded with GPT 6.1 Sol (Xhigh). See [credits](CREDITS.md).
 
 > **Technical note:** Checksums, patch maps and validation reports are in the
-> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.3.1)
-> and [technical package](versions/fw-v1.3.1/loader/). Earlier
+> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.4.2-core-v0.2.2)
+> and [technical package](versions/fw-v1.4.2-core-v0.2.2/). Earlier
 > [NOR research](docs/NOR_FINDINGS.md) is documented separately. Firmware is
 > experimental; DPOF saving is disabled and forced recovery is not established.

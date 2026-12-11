@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\verify_input.py", line 149, in <module>
+    if a.child:child(a.build.resolve(),a.core_build.resolve(),a.firmware.resolve(),a.out.resolve())
+               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\verify_input.py", line 101, in child
+    values,_=finish_scan(m,core_build)
+             ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\verify_gui.py", line 194, in finish_scan
+    m.paint()
+    ^^^^^^^
+AttributeError: 'Machine' object has no attribute 'paint'

@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "processes": [
+    {
+      "argv": [
+        "D:\\Tudi\\Proiecte\\c2proj\\.venv\\Scripts\\python.exe",
+        "-B",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\work-core-v0.2.2\\verify_repaint.py",
+        "--child",
+        "--build",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\work-core-v0.2.2\\integration",
+        "--candidate",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\fw-v1.4.2\\candidates\\final\\candidate.bin",
+        "--out",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\work-core-v0.2.2\\evidence\\repaint-final\\checks.json"
+      ],
+      "cwd": "D:\\Tudi\\Proiecte\\c2proj",
+      "timeout_seconds": 45,
+      "log": "repaint.log",
+      "executable_sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+      "returncode": 0,
+      "elapsed_seconds": 0.349
+    }
+  ]
+}

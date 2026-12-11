@@ -1,0 +1,556 @@
+{
+  "status": "passed",
+  "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "core_sha256": "3f7cf662e6a09bd89bd4c80ac751a7ed3d717b4844ad5c2b79d4d5eff32a7bcd",
+  "verifier_sha256": "ba10442b8579cbebe33f95ea2df1e1a94be8c5272e374119e6106bd318783878",
+  "scope": "Bounded GUI work, queued stock reads and isolated native NAND/ECC checks.\n\nThe caller executes the real raw sector wrappers. Each NAND boundary runs the\nunchanged Full V3.3 NativeCard worker on a separate initialized CPU, then supplies\nits independently checked bytes to the caller. This is not a single-CPU complete\ncamera run. The direct full-wrapper control's emulator fault is retained outside\nthis passing check; it does not establish a hardware stack fault.\n",
+  "opening_approx_instructions": 465062,
+  "catalogue_ticks": [
+    {
+      "tick": 0,
+      "approx_instructions": 53122,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 1,
+      "approx_instructions": 48164,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 2,
+      "approx_instructions": 77752,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 3,
+      "approx_instructions": 62475,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 4,
+      "approx_instructions": 38574,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 5,
+      "approx_instructions": 59966,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 6,
+      "approx_instructions": 33686,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 7,
+      "approx_instructions": 33686,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 8,
+      "approx_instructions": 33686,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 9,
+      "approx_instructions": 33686,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 10,
+      "approx_instructions": 33686,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 11,
+      "approx_instructions": 33685,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 12,
+      "approx_instructions": 74330,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 13,
+      "approx_instructions": 84511,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 14,
+      "approx_instructions": 62048,
+      "painted_rows": 16,
+      "native_reads": 0
+    },
+    {
+      "tick": 15,
+      "approx_instructions": 4239,
+      "painted_rows": 0,
+      "native_reads": 1
+    },
+    {
+      "tick": 16,
+      "approx_instructions": 783,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 17,
+      "approx_instructions": 4248,
+      "painted_rows": 0,
+      "native_reads": 1
+    },
+    {
+      "tick": 18,
+      "approx_instructions": 775,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 19,
+      "approx_instructions": 51650,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 20,
+      "approx_instructions": 46692,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 21,
+      "approx_instructions": 76280,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 22,
+      "approx_instructions": 61003,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 23,
+      "approx_instructions": 37102,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 24,
+      "approx_instructions": 58494,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 25,
+      "approx_instructions": 32214,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 26,
+      "approx_instructions": 32214,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 27,
+      "approx_instructions": 32214,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 28,
+      "approx_instructions": 32214,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 29,
+      "approx_instructions": 32214,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 30,
+      "approx_instructions": 32213,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 31,
+      "approx_instructions": 72858,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 32,
+      "approx_instructions": 83039,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 33,
+      "approx_instructions": 60576,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 34,
+      "approx_instructions": 4277,
+      "painted_rows": 0,
+      "native_reads": 1
+    },
+    {
+      "tick": 35,
+      "approx_instructions": 832,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 36,
+      "approx_instructions": 51650,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 37,
+      "approx_instructions": 46692,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 38,
+      "approx_instructions": 76280,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 39,
+      "approx_instructions": 61003,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 40,
+      "approx_instructions": 37102,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 41,
+      "approx_instructions": 58494,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 42,
+      "approx_instructions": 32214,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 43,
+      "approx_instructions": 32214,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 44,
+      "approx_instructions": 32214,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 45,
+      "approx_instructions": 32214,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 46,
+      "approx_instructions": 32214,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 47,
+      "approx_instructions": 32213,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 48,
+      "approx_instructions": 72858,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 49,
+      "approx_instructions": 83039,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 50,
+      "approx_instructions": 60576,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 51,
+      "approx_instructions": 4277,
+      "painted_rows": 0,
+      "native_reads": 1
+    },
+    {
+      "tick": 52,
+      "approx_instructions": 750,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 53,
+      "approx_instructions": 51778,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 54,
+      "approx_instructions": 46820,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 55,
+      "approx_instructions": 76408,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 56,
+      "approx_instructions": 61131,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 57,
+      "approx_instructions": 37230,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 58,
+      "approx_instructions": 66173,
+      "painted_rows": 7,
+      "native_reads": 0
+    },
+    {
+      "tick": 59,
+      "approx_instructions": 32342,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 60,
+      "approx_instructions": 32342,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 61,
+      "approx_instructions": 32342,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 62,
+      "approx_instructions": 32342,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 63,
+      "approx_instructions": 32342,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 64,
+      "approx_instructions": 32341,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 65,
+      "approx_instructions": 72986,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 66,
+      "approx_instructions": 83167,
+      "painted_rows": 0,
+      "native_reads": 0
+    },
+    {
+      "tick": 67,
+      "approx_instructions": 60704,
+      "painted_rows": 0,
+      "native_reads": 0
+    }
+  ],
+  "max_render_rows_per_idle": 16,
+  "max_idle_approx_instructions": 498,
+  "steady_idle_ticks": 600,
+  "native_sector_worker_reads": [
+    {
+      "lba": 0,
+      "row": 32,
+      "sha256": "ad193858e785228d04f77ba215b87a0eed577e728f1692f97d44565bce155d4e"
+    },
+    {
+      "lba": 17,
+      "row": 49,
+      "sha256": "d45d95e33a7ac9558142f94cbc39c4fff97da959f401d45cf4a90728e5c0c37e"
+    },
+    {
+      "lba": 129,
+      "row": 161,
+      "sha256": "398cf064898006e2be2844a1ae560f8f63de5d0c8fb333f7f7b736868d51a91e"
+    },
+    {
+      "lba": 257,
+      "row": 289,
+      "sha256": "ce3399691d712b3328166593f7e2aff57772a760bcaf5c8ddb455562ae2c54bb"
+    }
+  ],
+  "raw_wrapper_entry_stack": [
+    "0x17ff320",
+    "0x17ff320",
+    "0x17ff320",
+    "0x17ff320"
+  ],
+  "all_core_and_bridge_callback_frames_unwound_before_raw_read": true,
+  "native_sector_worker_summary": {
+    "card": {
+      "raw_sha256": "9b55f67de5baab10ab96371349a7a9e94d60444a1f7f139bd0cd2f9d0d27227e",
+      "raw_bytes": 34603008,
+      "pages": 65536,
+      "data_bytes": 512,
+      "spare_bytes": 16,
+      "id_fixture_hex": "ec75",
+      "read_only": true,
+      "row_cycles": 2,
+      "latency_unit": "status polls",
+      "busy_polls": 2
+    },
+    "mmio_transactions": 2214,
+    "display_enabled_fixture": null,
+    "nand_bytes_read": 2114,
+    "commands": [
+      {
+        "command": "0x90",
+        "address": [
+          0
+        ]
+      },
+      {
+        "command": "0x0",
+        "address": [
+          0,
+          32,
+          0
+        ]
+      },
+      {
+        "command": "0x0",
+        "address": [
+          0,
+          49,
+          0
+        ]
+      },
+      {
+        "command": "0x0",
+        "address": [
+          0,
+          161,
+          0
+        ]
+      },
+      {
+        "command": "0x0",
+        "address": [
+          0,
+          33,
+          1
+        ]
+      }
+    ],
+    "fault": null,
+    "substitutions": [
+      {
+        "entry": "0xdd66c",
+        "operation": "div",
+        "left": 0,
+        "right": 32000,
+        "result": 0,
+        "reason": "unsupported SPARClite divscc"
+      },
+      {
+        "entry": "0xdd66c",
+        "operation": "div",
+        "left": 17,
+        "right": 32000,
+        "result": 0,
+        "reason": "unsupported SPARClite divscc"
+      },
+      {
+        "entry": "0xdd66c",
+        "operation": "div",
+        "left": 129,
+        "right": 32000,
+        "result": 0,
+        "reason": "unsupported SPARClite divscc"
+      },
+      {
+        "entry": "0xdd66c",
+        "operation": "div",
+        "left": 257,
+        "right": 32000,
+        "result": 0,
+        "reason": "unsupported SPARClite divscc"
+      }
+    ],
+    "execution": "native to NOP sentinel or declared block boundary; no instruction hooks/counting",
+    "interrupts": {
+      "ASIC_IRL1": "IC101/118 IRL2/IRQ14",
+      "ASIC_IRL0": "IC101/119 IRL1/IRQ13",
+      "CPU_OVF": "IC101/120 IRL0/IRQ12",
+      "delivery_mode": "unmodeled"
+    },
+    "ram": {
+      "base": "0x1000000",
+      "bytes": 8388608,
+      "confidence": "8 MiB ASIC SDRAM capacity confirmed; CPU aperture inferred"
+    }
+  },
+  "single_DISPLAY_exit": true,
+  "card_unchanged": true
+}

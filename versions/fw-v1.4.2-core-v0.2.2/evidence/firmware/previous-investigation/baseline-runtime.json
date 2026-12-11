@@ -1,0 +1,77 @@
+{
+  "firmware_sha256": "7cdbc0ab708cac6a0ab1fa12371111a1953cdfbaaa7ac8b357ee755108589942",
+  "core_sha256": "d27a528d9e2bcf471dd9a7f6ea12c5df634a42fe762a57c059f3bfa2546f84cb",
+  "scope": "Measure native GUI work and exercise the real NAND driver under the core.\n\nBlock observations count translated block instructions approximately. Execution\nremains uncounted, without instruction hooks. No physical timing claim.\n",
+  "work": [
+    {
+      "label": "MENU",
+      "blocks": 159243,
+      "approx_instructions": 733266,
+      "host_seconds": 0.14114370000061172
+    },
+    {
+      "label": "idle-0",
+      "blocks": 73260,
+      "approx_instructions": 458679,
+      "host_seconds": 0.07883350000156497
+    },
+    {
+      "label": "idle-1",
+      "blocks": 73281,
+      "approx_instructions": 458669,
+      "host_seconds": 0.07896839999921212
+    },
+    {
+      "label": "idle-2",
+      "blocks": 73295,
+      "approx_instructions": 458726,
+      "host_seconds": 0.07793169999968086
+    },
+    {
+      "label": "idle-3",
+      "blocks": 73757,
+      "approx_instructions": 460768,
+      "host_seconds": 0.07929699999840523
+    },
+    {
+      "label": "idle-4",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.07826209999984712
+    },
+    {
+      "label": "idle-5",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.07795480000095267
+    },
+    {
+      "label": "idle-6",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.07862930000010238
+    },
+    {
+      "label": "idle-7",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.07887359999949695
+    },
+    {
+      "label": "idle-8",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.07897769999908633
+    },
+    {
+      "label": "idle-9",
+      "blocks": 73692,
+      "approx_instructions": 460370,
+      "host_seconds": 0.07619899999917834
+    }
+  ],
+  "status": "failed",
+  "error": "Native block execution stopped without a boundary from 0x87184; {'pc': '0xdd66c', 'sp': '0x17fefb0', 'o0': '0x0', 'o1': '0x7d00', 'o7': '0x1b1b0', 'i0': '0x1', 'i7': '0x1d790'}",
+  "board_fault": null,
+  "native_NAND_bytes": 2
+}

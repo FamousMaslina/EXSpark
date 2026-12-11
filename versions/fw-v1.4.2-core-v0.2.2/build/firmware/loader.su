@@ -1,0 +1,9 @@
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\loader.c:26:17:be32	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\loader.c:7:12:service_read	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\loader.c:19:13:service_restore	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\loader.c:57:13:fail	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\loader.c:29:10:c2_crc	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\loader.c:43:12:header	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\loader.c:36:5:c2_context	0	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\loader.c:64:10:c2_core	96	static
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\fw-v1.4.2\loader.c:104:6:c2_load_tick	920	static

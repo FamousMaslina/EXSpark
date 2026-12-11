@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "stock": {
+    "region": "global",
+    "version": "v973u-75",
+    "path": "fw\\OLYMPUS_C-2\\C-2\\Firmware v973u-75\\Firmware.bin",
+    "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+    "payload_sha256": "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+    "package_bytes": 950156,
+    "header_bytes": 96,
+    "load_base": "0x10000",
+    "payload_bytes": 950060,
+    "end_exclusive": "0xf7f2c"
+  },
+  "entry": "0x6cdd0",
+  "mode": 0,
+  "neutral_palette_registers": {
+    "1": [
+      254,
+      0,
+      0
+    ],
+    "2": [
+      0,
+      0,
+      0
+    ],
+    "6": [
+      128,
+      0,
+      0
+    ]
+  },
+  "execution": "Native uncounted to NOP sentinel, original 0x13264 and jump tables; ASIC registers are ordinary mapped test backing, no physical color/scanout claim"
+}

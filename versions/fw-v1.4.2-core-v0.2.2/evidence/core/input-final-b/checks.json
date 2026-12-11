@@ -1,0 +1,728 @@
+{
+  "status": "passed",
+  "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "core_sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d",
+  "verifier_sha256": "80485e215ad50f3563bdf653283d537e4e9ab4c411ee1c521f9e3bdee8b75aa0",
+  "native_receiver": true,
+  "old_binary_negative_control": true,
+  "cases": [
+    {
+      "case": "preserved_V1.4.1_MENU_negative_control",
+      "firmware_sha256": "629a1535ae5cd47a59e15d13cc741447ab723c97058e2a4cdae8f3ef7998691a",
+      "GUI_opened": true,
+      "completion_skipped_reproduced": true,
+      "events": [
+        {
+          "entry": "0x2c5e8",
+          "caller": "0x29380",
+          "args": [
+            0,
+            2,
+            9088,
+            559576
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2c598",
+          "caller": "0x29418",
+          "args": [
+            0,
+            2,
+            9088,
+            1
+          ],
+          "return": 0
+        }
+      ]
+    },
+    {
+      "case": "toggle HELLO",
+      "native_receive_dispatch_completion": true,
+      "events": [
+        {
+          "entry": "0x2c5e8",
+          "caller": "0x29380",
+          "args": [
+            0,
+            25162152,
+            16821192,
+            559608
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2c598",
+          "caller": "0x29418",
+          "args": [
+            0,
+            25162152,
+            16821192,
+            1
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b370",
+          "args": [
+            2,
+            257,
+            14,
+            14
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2bfc4",
+          "caller": "0x9b5d4",
+          "args": [
+            2458469735,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b5f4",
+          "args": [
+            1,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b600",
+          "args": [
+            100,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b63c",
+          "args": [
+            0,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        }
+      ]
+    },
+    {
+      "case": "FEATURES",
+      "native_receive_dispatch_completion": true,
+      "events": [
+        {
+          "entry": "0x2c5e8",
+          "caller": "0x29380",
+          "args": [
+            1,
+            9,
+            14,
+            0
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2c598",
+          "caller": "0x29418",
+          "args": [
+            0,
+            9,
+            14,
+            1
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b370",
+          "args": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2bfc4",
+          "caller": "0x9b5d4",
+          "args": [
+            2458469735,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b5f4",
+          "args": [
+            1,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b600",
+          "args": [
+            100,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b63c",
+          "args": [
+            0,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        }
+      ]
+    },
+    {
+      "case": "SCRIPTS",
+      "native_receive_dispatch_completion": true,
+      "events": [
+        {
+          "entry": "0x2c5e8",
+          "caller": "0x29380",
+          "args": [
+            1,
+            11,
+            14,
+            559608
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2c598",
+          "caller": "0x29418",
+          "args": [
+            0,
+            11,
+            14,
+            1
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b370",
+          "args": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2bfc4",
+          "caller": "0x9b5d4",
+          "args": [
+            2458469735,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b5f4",
+          "args": [
+            1,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b600",
+          "args": [
+            100,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b63c",
+          "args": [
+            0,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        }
+      ]
+    },
+    {
+      "case": "toggle HELLO off",
+      "native_receive_dispatch_completion": true,
+      "events": [
+        {
+          "entry": "0x2c5e8",
+          "caller": "0x29380",
+          "args": [
+            1,
+            12,
+            14,
+            559608
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2c598",
+          "caller": "0x29418",
+          "args": [
+            0,
+            12,
+            14,
+            1
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b370",
+          "args": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2bfc4",
+          "caller": "0x9b5d4",
+          "args": [
+            2458469735,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b5f4",
+          "args": [
+            1,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b600",
+          "args": [
+            100,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b63c",
+          "args": [
+            0,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        }
+      ]
+    },
+    {
+      "case": "EXIT",
+      "native_receive_dispatch_completion": true,
+      "events": [
+        {
+          "entry": "0x2c5e8",
+          "caller": "0x29380",
+          "args": [
+            1,
+            9,
+            14,
+            0
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2c598",
+          "caller": "0x29418",
+          "args": [
+            0,
+            9,
+            14,
+            1
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b370",
+          "args": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2bfc4",
+          "caller": "0x9b5d4",
+          "args": [
+            2458469735,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b5f4",
+          "args": [
+            1,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b600",
+          "args": [
+            100,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b63c",
+          "args": [
+            0,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        }
+      ]
+    },
+    {
+      "case": "EXIT MENU close",
+      "native_receive_dispatch_completion": true,
+      "events": [
+        {
+          "entry": "0x2c5e8",
+          "caller": "0x29380",
+          "args": [
+            1,
+            12,
+            14,
+            559608
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2c598",
+          "caller": "0x29418",
+          "args": [
+            0,
+            12,
+            14,
+            1
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b370",
+          "args": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2bfc4",
+          "caller": "0x9b5d4",
+          "args": [
+            2458469735,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b5f4",
+          "args": [
+            1,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b600",
+          "args": [
+            100,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b63c",
+          "args": [
+            0,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        }
+      ]
+    },
+    {
+      "case": "hidden_unknown_update_mode_and_real_timeout",
+      "stock_forwarded": [
+        1,
+        2,
+        1
+      ],
+      "poisoned_resident_pointer_untouched": true
+    },
+    {
+      "case": "completion branch 1/0",
+      "events": [
+        {
+          "entry": "0x2c5e8",
+          "caller": "0x29380",
+          "args": [
+            0,
+            2,
+            9088,
+            559608
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2c598",
+          "caller": "0x29418",
+          "args": [
+            0,
+            2,
+            9088,
+            1
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b370",
+          "args": [
+            2,
+            0,
+            14,
+            14
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b664",
+          "args": [
+            4,
+            0,
+            0,
+            1
+          ],
+          "return": 0
+        }
+      ]
+    },
+    {
+      "case": "completion branch 2/0",
+      "events": [
+        {
+          "entry": "0x2c5e8",
+          "caller": "0x29380",
+          "args": [
+            0,
+            2,
+            9088,
+            559608
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2c598",
+          "caller": "0x29418",
+          "args": [
+            0,
+            2,
+            9088,
+            1
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b370",
+          "args": [
+            2,
+            0,
+            14,
+            14
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b678",
+          "args": [
+            7,
+            0,
+            0,
+            2
+          ],
+          "return": 0
+        }
+      ]
+    },
+    {
+      "case": "completion branch 1/1",
+      "events": [
+        {
+          "entry": "0x2c5e8",
+          "caller": "0x29380",
+          "args": [
+            0,
+            2,
+            9088,
+            559608
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2c598",
+          "caller": "0x29418",
+          "args": [
+            0,
+            2,
+            9088,
+            1
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b370",
+          "args": [
+            2,
+            0,
+            14,
+            14
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2bfc4",
+          "caller": "0x9b5d4",
+          "args": [
+            2458469735,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b5f4",
+          "args": [
+            1,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x8e62c",
+          "caller": "0x9b600",
+          "args": [
+            100,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        },
+        {
+          "entry": "0x2a51c",
+          "caller": "0x9b63c",
+          "args": [
+            0,
+            2,
+            301989888,
+            18
+          ],
+          "return": 0
+        }
+      ]
+    }
+  ],
+  "scope": "Native foreground receive, dispatch and completion regression.\n\nFull V3.3 NativeBlocks executes the original receiver and foreground branches.\nMCU interrupt masking, ready packet bytes, outgoing MCU services and delay are\nexplicit fixtures. This does not emulate MCU firmware, timers or physical keys.\nThe preserved V1.4.1 negative control must reproduce the missing completion.\n"
+}

@@ -1,0 +1,23 @@
+
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\work-v0.2.1\palette\0006cdd0.bin:     file format binary
+
+
+Disassembly of section .data:
+
+0006cdd0 <.data>:
+   6cdd0:	9d e3 bf a0 	save  %sp, -96, %sp
+   6cdd4:	b1 2e 20 18 	sll  %i0, 0x18, %i0
+   6cdd8:	b1 3e 20 18 	sra  %i0, 0x18, %i0
+   6cddc:	29 00 5f c4 	sethi  %hi(0x17f1000), %l4
+   6cde0:	f0 2d 21 54 	stb  %i0, [ %l4 + 0x154 ]	! 0x17f1154
+   6cde4:	84 10 20 fe 	mov  0xfe, %g2
+   6cde8:	c4 2f bf fd 	stb  %g2, [ %fp + -3 ]
+   6cdec:	c0 2f bf fe 	clrb  [ %fp + -2 ]
+   6cdf0:	c0 2f bf ff 	clrb  [ %fp + -1 ]
+   6cdf4:	90 10 20 01 	mov  1, %o0
+   6cdf8:	92 07 bf fd 	add  %fp, -3, %o1
+   6cdfc:	7f fe 99 1a 	call  0x13264
+   6ce00:	01 00 00 00 	nop 
+   6ce04:	c0 2f bf fd 	clrb  [ %fp + -3 ]
+   6ce08:	c0 2f bf fe 	clrb  [ %fp + -2 ]
+   6ce0c:	c0 2f bf ff 	clrb  [ %fp + -1 ]

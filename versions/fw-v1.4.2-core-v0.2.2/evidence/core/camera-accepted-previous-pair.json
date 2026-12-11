@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "firmware_version": "1.4.2",
+  "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "core_version": "0.2.1",
+  "core_sha256": "3f7cf662e6a09bd89bd4c80ac751a7ed3d717b4844ad5c2b79d4d5eff32a7bcd",
+  "identity_basis": "Pair delivered immediately before this report; no binary readback or input capture supplied.",
+  "status": "camera-confirmed working with GUI LEFT/RIGHT inversion",
+  "user_report_verbatim": "it works perfectly now! altough. a tiny little problem. left and right buttons are inverted inside the GUI.",
+  "observations": {
+    "GUI_working_by_user_report": true,
+    "LEFT_RIGHT_inverted_inside_GUI": true,
+    "new_measured_uptime_seconds": null,
+    "detailed_mode_by_mode_checks": null
+  },
+  "limits": [
+    "Overall success and inverted GUI directions are user observations; no exact key packet capture, detailed timing or mode-by-mode report was supplied.",
+    "Do not infer a measured test beyond 90 seconds or identify the earlier power-off mechanism from this general acceptance report."
+  ]
+}

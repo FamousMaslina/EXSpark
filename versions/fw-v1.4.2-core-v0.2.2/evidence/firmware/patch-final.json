@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "candidate_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "payload_bytes": 7368,
+  "changed_application_bytes": 6887,
+  "everything_outside_listed_spans_identical_to_stock": true,
+  "ELF_allocated_sections_match_raw_export": [
+    {
+      "address": "0x86d94",
+      "bytes": 7216,
+      "flags": 6
+    },
+    {
+      "address": "0x889c8",
+      "bytes": 148,
+      "flags": 2
+    }
+  ],
+  "undefined_symbols": false,
+  "formatter_incoming_references": [
+    {
+      "site": "0x8b020",
+      "target": "0x86d8c",
+      "kind": "direct_call"
+    }
+  ],
+  "writer_incoming_references": [
+    {
+      "site": "0x96bc8",
+      "target": "0x8ab34",
+      "kind": "direct_call"
+    },
+    {
+      "site": "0x96bf4",
+      "target": "0x8ab34",
+      "kind": "direct_call"
+    },
+    {
+      "site": "0x97350",
+      "target": "0x8ab34",
+      "kind": "direct_call"
+    },
+    {
+      "site": "0x9737c",
+      "target": "0x8ab34",
+      "kind": "direct_call"
+    },
+    {
+      "site": "0xae720",
+      "target": "0x8ab34",
+      "kind": "direct_call"
+    },
+    {
+      "site": "0xaebfc",
+      "target": "0x8ab34",
+      "kind": "direct_call"
+    },
+    {
+      "site": "0xaf250",
+      "target": "0x8ab34",
+      "kind": "direct_call"
+    },
+    {
+      "site": "0xaf788",
+      "target": "0x8ab34",
+      "kind": "direct_call"
+    },
+    {
+      "site": "0xafd80",
+      "target": "0x8ab34",
+      "kind": "direct_call"
+    }
+  ],
+  "materialized_formatter_references": [],
+  "reused_flag_original_references": [
+    {
+      "site": "0x8ab38",
+      "access": "0x8ab3c"
+    },
+    {
+      "site": "0x8ac24",
+      "access": "0x8ac28"
+    },
+    {
+      "site": "0x8afc8",
+      "access": "0x8afcc"
+    },
+    {
+      "site": "0x8afd4",
+      "access": "0x8afd8"
+    },
+    {
+      "site": "0x8afdc",
+      "access": "0x8afe0"
+    }
+  ],
+  "startup_record": [
+    "0x17dc000",
+    0,
+    84121
+  ],
+  "native_startup_clear_and_flag_zero": true,
+  "native_DPOF_stubs": [
+    {
+      "entry": "0x86d8c",
+      "return": "0xffffffff",
+      "native_return": true
+    },
+    {
+      "entry": "0x8ab34",
+      "return": "0x1",
+      "native_return": true
+    }
+  ],
+  "native_errno_pointer_helper": "0x17f0608",
+  "scope": "static direct branches, aligned words and adjacent sethi/immediate idioms; not a proof against arbitrary computed pointers or physical boot"
+}

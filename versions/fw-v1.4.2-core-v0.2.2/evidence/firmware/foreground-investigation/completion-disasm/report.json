@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "harness": {
+    "name": "EXS-Harness Full",
+    "version": "3.3",
+    "path": "D:\\Tudi\\Proiecte\\c2proj\\exsharness-full",
+    "baseline": "EXS-Harness 1.3"
+  },
+  "command": "disasm",
+  "started_utc": "20261210T205709Z",
+  "status": "passed",
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "D:\\Tudi\\Proiecte\\c2proj\\.venv\\Scripts\\python.exe",
+  "sources": {
+    "exsharness-full\\exs_cli.py": "a44eb396e47254e8f12617058d7deb42d71d8cf21890ece20207897b05d08332",
+    "exsharness-full\\VERSION": "d59775f679866e284066856999cfa27a8a724523d1adcce1625a3c6bdb356020",
+    "exsharness-full\\ghidra\\C2ReExport.java": "430fddc1e6ef6866a85fe0327da220a7ac8dfcaa99cb4d72790addaf2b0d9ed4",
+    "scripts\\re_tools.py": "dda8be960f95bb50b67d98057a6a528b15575a160bc3d5fd9270b6aae727bc40",
+    "scripts\\c2re\\__init__.py": "808f8181ed83f36a9b26716ccb8c0be95fbc38bb6051a8dc99cede18aafe4514",
+    "scripts\\inspect_c2_firmware.py": "79595098846cad161bf932adbbc0f05fd764cad7151af8e49898658573c3773f",
+    "exsharness-full\\c2re\\__init__.py": "cb283f29649d891e621bb632a24c0ca0aa3ce0a632a63bf9cb4088978d1f3a65",
+    "exsharness-full\\c2re\\actions.py": "7fdf49d17430380b1b7509ceff4f86af76049184077e92855c43b19da427c5fa",
+    "exsharness-full\\c2re\\board.py": "33cc4c9c335520908ce33743ea9554fa6618c64549f31d38d3849943c395db54",
+    "exsharness-full\\c2re\\board_checks.py": "0c9163da7157f54f6e06db1d84f244d979bcd268e92ed714493de8bee3c96b15",
+    "exsharness-full\\c2re\\camera_checks.py": "1935e9ad7932fa7982fdf2daeaa104b09889a6f8551cab510b5c94a56df46134",
+    "exsharness-full\\c2re\\card_checks.py": "6bc678fbd255f71991e6a4d5c8ba0fe5fd0bd3cff697431c7b5283c51c8a9c70",
+    "exsharness-full\\c2re\\fat.py": "214444e042c4bb007aaf73d76f0b9354316f8b124b4042fbd3151ebd161db84e",
+    "exsharness-full\\c2re\\firmware.py": "dfb021522434348249f96c8472455e010fe88f2ae30591fffe4fc5c87ad0a16a",
+    "exsharness-full\\c2re\\hardware.py": "f18027183ebcd9c4eeff171852217bb0b1c8d1f433977e69155f7db0d88bcf7c",
+    "exsharness-full\\c2re\\imaging.py": "039d513d278831e268b8ddc096fcb3955e48d711316adc4ec246102b48d29051",
+    "exsharness-full\\c2re\\integrity.py": "a805f4b934bc2cc08a5bbfe037de894e9316a86866e2be5a81f17eb6e459a0a8",
+    "exsharness-full\\c2re\\jpeg.py": "ec3ce7f34583ecd5c8527edebdb6d5bc0e585329970a3f70a5d470d0fba62b70",
+    "exsharness-full\\c2re\\nand.py": "e11ff2f9181579995c29ffad64bc3da57c5a9c628bbaa5b897af188a53782daa",
+    "exsharness-full\\c2re\\nor.py": "3cbfbb97ff26f8ac9800c4546cae08f6021618a203102dfe2672cf1f888b8bdb",
+    "exsharness-full\\c2re\\probes.py": "c9d6504aac5635831d2a3ea1c2f4eb5aba55684936870acfd12c4311d53d1d91",
+    "exsharness-full\\c2re\\smartmedia.py": "e50e776a2853011b954c635cc5a834a58ff2d3639aa0a324066dbdb19e052444",
+    "exsharness-full\\c2re\\sparc.py": "8981838667eb4932127d8ad4ade292586e2d080103cbae84d61186b018148ecb",
+    "exsharness-full\\c2re\\test_board.py": "5e8c7cf46b91f6dedbebc5e6feb3f46ea5a7983d7e31b66b966ff7002ff788ba",
+    "exsharness-full\\c2re\\test_camera.py": "6c41067df80af85220ce960109201092655e1b63a2654625f3e919dbb434b4c4",
+    "exsharness-full\\c2re\\test_card.py": "e79383fc1b7ea7627075e9f29c3bcc839ff78d09f820b3c8974d4c2631cf17ac",
+    "exsharness-full\\c2re\\test_contract.py": "163bd6a27d6332231b46f9d3634406b1f292f35c6e6a04978742332e09f01c9a",
+    "exsharness-full\\c2re\\test_integrity.py": "fe3097efe51f6bb4c97188969dc66dc2f2a5c1e487ae6ab8cc275266a8694c5a",
+    "exsharness-full\\c2re\\test_process.py": "977de41cf9ae1dc49005e433d770028e73d89625fd4562c385915eb6561307e0",
+    "exsharness-full\\c2re\\update_checks.py": "8e7423255462e793c26929f797fe82e04938034f03f3589e721b8c4e02157919",
+    "exsharness-full\\c2re\\winjob.py": "9126d25bd47c1c4bc09e9c39f4ef00130e65be73a286d7a035e81e280fe56a50",
+    "exsharness-full\\c2re\\wiring.py": "fa1b16d826f4662b68526da63e6e779e94d92ca7633da33472e93edcbc6da7f2",
+    "exsharness-full\\c2re\\run_headless.ps1": "f2fc7625afd4f2956f3b6195c2158d10f5b39d60dd5865fffa94a98f2c3b718b",
+    "scripts\\emulate_c2_bad_block_bits.py": "97610c071139a55f5f262968ae45b0cab9e6e8309f4c3bc2a52d20ecea94844c",
+    "scripts\\emulate_c2_nor.py": "cf4286522ed8b30a39163f9338a530c275ca1ecd6a825312abbec00dae9ccb13",
+    "scripts\\emulate_c2_smartmedia_ecc.py": "fa4fe692e1bee48aa01c4843697df0f92cde33204a2da68b240d98d8ccfbb0c7",
+    "scripts\\emulate_c2_smartmedia_logical_read.py": "90909a37fb61fea08d47ac65f63855daf45c64c7ac9071859fb95a64e8573ace"
+  },
+  "image": {
+    "region": "global",
+    "version": "v973u-75",
+    "path": "fw\\OLYMPUS_C-2\\C-2\\Firmware v973u-75\\Firmware.bin",
+    "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+    "payload_sha256": "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+    "package_bytes": 950156,
+    "header_bytes": 96,
+    "load_base": "0x10000",
+    "payload_bytes": 950060,
+    "end_exclusive": "0xf7f2c"
+  },
+  "range": {
+    "start": "0x9b36c",
+    "end_exclusive": "0x9b5ec",
+    "payload_offset": "0x8b36c",
+    "package_offset": "0x8b3cc"
+  },
+  "processes": [
+    {
+      "argv": [
+        "D:\\Tudi\\Proiecte\\c2proj\\tools\\sparc-bcc-2.3.1-gcc\\bin\\sparc-gaisler-elf-objdump.exe",
+        "-D",
+        "-b",
+        "binary",
+        "-m",
+        "sparc:sparclite",
+        "-EB",
+        "--adjust-vma=0x9b36c",
+        "D:\\Tudi\\Proiecte\\c2proj\\c2-exspark-loader\\work-v0.2.2\\completion-disasm\\range.bin"
+      ],
+      "cwd": "D:\\Tudi\\Proiecte\\c2proj",
+      "timeout_seconds": 30,
+      "log": "objdump.log",
+      "executable_sha256": "6a9b2209c015ce74ce47127bf1f1aa640b5924c6775e815bf42af69859a120d7",
+      "returncode": 0,
+      "elapsed_seconds": 0.043
+    }
+  ],
+  "elapsed_seconds": 0.058
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-10",
+  "firmware_version": "1.4.1",
+  "firmware_sha256": "629a1535ae5cd47a59e15d13cc741447ab723c97058e2a4cdae8f3ef7998691a",
+  "core_version": "0.2.1",
+  "core_sha256": "3f7cf662e6a09bd89bd4c80ac751a7ed3d717b4844ad5c2b79d4d5eff32a7bcd",
+  "identity_basis": "Pair delivered immediately before this report; no camera binary readback supplied.",
+  "status": "failed camera GUI retest; previous hang persists by user report",
+  "user_report_verbatim": "still nope. same as before. shall we attempt to fill the scripts foldet with a tiny hello world script to see if it makes it work?",
+  "observations": {
+    "same_failure_as_previous_build_reported": true,
+    "new_measured_shutdown_time_seconds": null,
+    "new_attempt_count": null,
+    "new_background_color_observation": null,
+    "proposed_next_test": "Add exactly one regular HELLO.LUA file to EXSPARK/SCRIPTS, retain the current firmware/core and restart. This is a directory-listing test, not script execution."
+  },
+  "limits": [
+    "The previous build's approximately 90-second cutoff is referenced by 'same as before'; no separate timestamped measurement was supplied for this pair.",
+    "No returned card image, RAM dump, video or input capture was supplied.",
+    "Offline passing checks did not establish the camera fault was fixed. No watchdog cause is established."
+  ]
+}

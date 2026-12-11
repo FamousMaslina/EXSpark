@@ -1,0 +1,23 @@
+
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\work-v0.2.2\mcu-control\0002bfc4.bin:     file format binary
+
+
+Disassembly of section .data:
+
+0002bfc4 <.data>:
+   2bfc4:	9d e3 bf 98 	save  %sp, -104, %sp
+   2bfc8:	b2 0e 60 ff 	and  %i1, 0xff, %i1
+   2bfcc:	84 10 20 04 	mov  4, %g2
+   2bfd0:	c4 37 bf f8 	sth  %g2, [ %fp + -8 ]
+   2bfd4:	84 10 20 0c 	mov  0xc, %g2
+   2bfd8:	c4 2f bf fa 	stb  %g2, [ %fp + -6 ]
+   2bfdc:	f2 2f bf fb 	stb  %i1, [ %fp + -5 ]
+   2bfe0:	9b 3e 20 18 	sra  %i0, 0x18, %o5
+   2bfe4:	98 0b 60 ff 	and  %o5, 0xff, %o4
+   2bfe8:	d8 2f bf fc 	stb  %o4, [ %fp + -4 ]
+   2bfec:	94 07 bf fc 	add  %fp, -4, %o2
+   2bff0:	96 02 a0 01 	add  %o2, 1, %o3
+   2bff4:	93 3e 20 10 	sra  %i0, 0x10, %o1
+   2bff8:	90 0a 60 ff 	and  %o1, 0xff, %o0
+   2bffc:	d0 2a e0 00 	stb  %o0, [ %o3 ]
+   2c000:	98 07 bf fc 	add  %fp, -4, %o4

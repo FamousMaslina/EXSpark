@@ -1,0 +1,257 @@
+{
+  "firmware_sha256": "629a1535ae5cd47a59e15d13cc741447ab723c97058e2a4cdae8f3ef7998691a",
+  "core_sha256": "3f7cf662e6a09bd89bd4c80ac751a7ed3d717b4844ad5c2b79d4d5eff32a7bcd",
+  "scope": "Measure native GUI work and exercise the real NAND driver under the core.\n\nBlock observations count translated block instructions approximately. Execution\nremains uncounted, without instruction hooks. No physical timing claim.\n",
+  "work": [
+    {
+      "label": "MENU",
+      "blocks": 86041,
+      "approx_instructions": 252778,
+      "host_seconds": 0.052433300001212046
+    },
+    {
+      "label": "idle-0",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.006513800000902847
+    },
+    {
+      "label": "idle-1",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.00601479999932053
+    },
+    {
+      "label": "idle-2",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.007705300000452553
+    },
+    {
+      "label": "idle-3",
+      "blocks": 4903,
+      "approx_instructions": 32075,
+      "host_seconds": 0.006989699999394361
+    },
+    {
+      "label": "idle-4",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.0054686999992554775
+    },
+    {
+      "label": "idle-5",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.006647700000030454
+    },
+    {
+      "label": "idle-6",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.005237500001385342
+    },
+    {
+      "label": "idle-7",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.005176900000151363
+    },
+    {
+      "label": "idle-8",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.005242499999440042
+    },
+    {
+      "label": "idle-9",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.005475800000567688
+    },
+    {
+      "label": "idle-10",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.005224000000453088
+    },
+    {
+      "label": "idle-11",
+      "blocks": 4903,
+      "approx_instructions": 32075,
+      "host_seconds": 0.005160599999726401
+    },
+    {
+      "label": "idle-12",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.0074927999994542915
+    },
+    {
+      "label": "idle-13",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.008057600000029197
+    },
+    {
+      "label": "idle-14",
+      "blocks": 4903,
+      "approx_instructions": 32076,
+      "host_seconds": 0.008897100000467617
+    },
+    {
+      "label": "idle-15",
+      "blocks": 30,
+      "approx_instructions": 125,
+      "host_seconds": 0.0006689999991067452
+    },
+    {
+      "label": "idle-16",
+      "blocks": 74,
+      "approx_instructions": 325,
+      "host_seconds": 0.00033199999961652793
+    },
+    {
+      "label": "idle-17",
+      "blocks": 33,
+      "approx_instructions": 134,
+      "host_seconds": 0.0005169999985810136
+    },
+    {
+      "label": "idle-18",
+      "blocks": 96,
+      "approx_instructions": 317,
+      "host_seconds": 0.0002733999990596203
+    },
+    {
+      "label": "idle-19",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.0055946000011317665
+    },
+    {
+      "label": "idle-20",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.0054734999994252576
+    },
+    {
+      "label": "idle-21",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.007075999999869964
+    },
+    {
+      "label": "idle-22",
+      "blocks": 4903,
+      "approx_instructions": 30603,
+      "host_seconds": 0.006260300000576535
+    },
+    {
+      "label": "idle-23",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.004813300000023446
+    },
+    {
+      "label": "idle-24",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.005954199999905541
+    },
+    {
+      "label": "idle-25",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.004567399999359623
+    },
+    {
+      "label": "idle-26",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.0046070000007603085
+    },
+    {
+      "label": "idle-27",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.004525800000919844
+    },
+    {
+      "label": "idle-28",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.004619700001057936
+    },
+    {
+      "label": "idle-29",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.004546500000287779
+    },
+    {
+      "label": "idle-30",
+      "blocks": 4903,
+      "approx_instructions": 30603,
+      "host_seconds": 0.004625499999747262
+    },
+    {
+      "label": "idle-31",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.006888500000059139
+    },
+    {
+      "label": "idle-32",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.007397599998512305
+    },
+    {
+      "label": "idle-33",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.006083600001147715
+    },
+    {
+      "label": "idle-34",
+      "blocks": 38,
+      "approx_instructions": 163,
+      "host_seconds": 0.0005883000012545381
+    },
+    {
+      "label": "idle-35",
+      "blocks": 110,
+      "approx_instructions": 374,
+      "host_seconds": 0.0002190000013797544
+    },
+    {
+      "label": "idle-36",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.005710399998861249
+    },
+    {
+      "label": "idle-37",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.005324000001564855
+    },
+    {
+      "label": "idle-38",
+      "blocks": 4903,
+      "approx_instructions": 30604,
+      "host_seconds": 0.007049699999697623
+    },
+    {
+      "label": "idle-39",
+      "blocks": 4903,
+      "approx_instructions": 30603,
+      "host_seconds": 0.006186399999933201
+    }
+  ],
+  "status": "failed",
+  "error": "Native block run fault from 0x1b1b8: Unhandled CPU exception (UC_ERR_EXCEPTION); {'pc': '0x20170', 'sp': '0x17fefb0', 'o0': '0x1', 'o1': '0xf', 'o7': '0x20130', 'i0': '0x1', 'i7': '0x1'}",
+  "board_fault": null,
+  "native_NAND_bytes": 530
+}

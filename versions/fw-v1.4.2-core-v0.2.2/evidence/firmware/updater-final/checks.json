@@ -1,0 +1,624 @@
+{
+  "candidate_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "stock": {
+    "region": "global",
+    "version": "v973u-75",
+    "path": "fw\\OLYMPUS_C-2\\C-2\\Firmware v973u-75\\Firmware.bin",
+    "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+    "payload_sha256": "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+    "package_bytes": 950156,
+    "header_bytes": 96,
+    "load_base": "0x10000",
+    "payload_bytes": 950060,
+    "end_exclusive": "0xf7f2c"
+  },
+  "candidate_parser_on_stock": {
+    "version": "v973u-75",
+    "revision": 75,
+    "bad_model": false,
+    "loader_flags": "0x0",
+    "corrupt_payload": false,
+    "accepted_to_updater_preparation": true,
+    "stop": "0x2fa64",
+    "package_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+    "descriptor": [
+      "0xe7f2c",
+      "0x10000",
+      "0x112546c"
+    ],
+    "services": [
+      {
+        "entry": "0x29918",
+        "service": "stock indication/MCU service",
+        "caller": "0x36598",
+        "args": [
+          4,
+          538976256,
+          1463898693
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x72cf4",
+        "service": "update screen",
+        "caller": "0x365a4",
+        "args": [
+          2,
+          538976256,
+          1463898693
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x68c68",
+        "service": "screen draw",
+        "caller": "0x365ac",
+        "args": [
+          0,
+          538976256,
+          1463898693
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x24a70",
+        "service": "raw filesystem open",
+        "caller": "0x48448",
+        "args": [
+          25092380,
+          0,
+          25161720
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x29918",
+        "service": "stock indication/MCU service",
+        "caller": "0x36664",
+        "args": [
+          10,
+          25161708,
+          0
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x25c40",
+        "service": "raw filesystem read",
+        "caller": "0x44b90",
+        "args": [
+          17978380,
+          950156,
+          0
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x26a70",
+        "service": "raw filesystem close",
+        "caller": "0x4915c",
+        "args": [
+          25050068,
+          950156,
+          0
+        ],
+        "result": 0
+      }
+    ],
+    "elapsed_seconds": 1.1707715000011376
+  },
+  "stock_restore_parser_on_candidate": {
+    "version": "v973u-75",
+    "revision": 75,
+    "bad_model": false,
+    "loader_flags": "0x0",
+    "corrupt_payload": false,
+    "accepted_to_updater_preparation": true,
+    "stop": "0x2fa64",
+    "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+    "descriptor": [
+      "0xe7f2c",
+      "0x10000",
+      "0x112546c"
+    ],
+    "services": [
+      {
+        "entry": "0x29918",
+        "service": "stock indication/MCU service",
+        "caller": "0x36598",
+        "args": [
+          4,
+          538976256,
+          1463898693
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x72cf4",
+        "service": "update screen",
+        "caller": "0x365a4",
+        "args": [
+          2,
+          538976256,
+          1463898693
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x68c68",
+        "service": "screen draw",
+        "caller": "0x365ac",
+        "args": [
+          0,
+          538976256,
+          1463898693
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x24a70",
+        "service": "raw filesystem open",
+        "caller": "0x48448",
+        "args": [
+          25092380,
+          0,
+          25161720
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x29918",
+        "service": "stock indication/MCU service",
+        "caller": "0x36664",
+        "args": [
+          10,
+          25161708,
+          0
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x25c40",
+        "service": "raw filesystem read",
+        "caller": "0x44b90",
+        "args": [
+          17978380,
+          950156,
+          0
+        ],
+        "result": 0
+      },
+      {
+        "entry": "0x26a70",
+        "service": "raw filesystem close",
+        "caller": "0x4915c",
+        "args": [
+          25050068,
+          950156,
+          0
+        ],
+        "result": 0
+      }
+    ],
+    "elapsed_seconds": 1.1600094999994326
+  },
+  "stock_restore_parser_with_poisoned_resident_pointer": [
+    {
+      "version": "v973u-75",
+      "revision": 75,
+      "bad_model": false,
+      "loader_flags": "0xdeadbee8",
+      "corrupt_payload": false,
+      "accepted_to_updater_preparation": true,
+      "stop": "0x2fa64",
+      "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+      "descriptor": [
+        "0xe7f2c",
+        "0x10000",
+        "0x112546c"
+      ],
+      "services": [
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36598",
+          "args": [
+            4,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x365a4",
+          "args": [
+            2,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x365ac",
+          "args": [
+            0,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x24a70",
+          "service": "raw filesystem open",
+          "caller": "0x48448",
+          "args": [
+            25092380,
+            0,
+            25161720
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36664",
+          "args": [
+            10,
+            25161708,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x25c40",
+          "service": "raw filesystem read",
+          "caller": "0x44b90",
+          "args": [
+            17978380,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x26a70",
+          "service": "raw filesystem close",
+          "caller": "0x4915c",
+          "args": [
+            25050068,
+            950156,
+            0
+          ],
+          "result": 0
+        }
+      ],
+      "elapsed_seconds": 1.1748248999992938
+    },
+    {
+      "version": "v973u-75",
+      "revision": 75,
+      "bad_model": false,
+      "loader_flags": "0xdeadbeea",
+      "corrupt_payload": false,
+      "accepted_to_updater_preparation": true,
+      "stop": "0x2fa64",
+      "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+      "descriptor": [
+        "0xe7f2c",
+        "0x10000",
+        "0x112546c"
+      ],
+      "services": [
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36598",
+          "args": [
+            4,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x365a4",
+          "args": [
+            2,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x365ac",
+          "args": [
+            0,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x24a70",
+          "service": "raw filesystem open",
+          "caller": "0x48448",
+          "args": [
+            25092380,
+            0,
+            25161720
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36664",
+          "args": [
+            10,
+            25161708,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x25c40",
+          "service": "raw filesystem read",
+          "caller": "0x44b90",
+          "args": [
+            17978380,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x26a70",
+          "service": "raw filesystem close",
+          "caller": "0x4915c",
+          "args": [
+            25050068,
+            950156,
+            0
+          ],
+          "result": 0
+        }
+      ],
+      "elapsed_seconds": 1.1588283000000956
+    },
+    {
+      "version": "v973u-75",
+      "revision": 75,
+      "bad_model": false,
+      "loader_flags": "0x10",
+      "corrupt_payload": false,
+      "accepted_to_updater_preparation": true,
+      "stop": "0x2fa64",
+      "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+      "descriptor": [
+        "0xe7f2c",
+        "0x10000",
+        "0x112546c"
+      ],
+      "services": [
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36598",
+          "args": [
+            4,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x72cf4",
+          "service": "update screen",
+          "caller": "0x365a4",
+          "args": [
+            2,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x68c68",
+          "service": "screen draw",
+          "caller": "0x365ac",
+          "args": [
+            0,
+            538976256,
+            1463898693
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x24a70",
+          "service": "raw filesystem open",
+          "caller": "0x48448",
+          "args": [
+            25092380,
+            0,
+            25161720
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x29918",
+          "service": "stock indication/MCU service",
+          "caller": "0x36664",
+          "args": [
+            10,
+            25161708,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x25c40",
+          "service": "raw filesystem read",
+          "caller": "0x44b90",
+          "args": [
+            17978380,
+            950156,
+            0
+          ],
+          "result": 0
+        },
+        {
+          "entry": "0x26a70",
+          "service": "raw filesystem close",
+          "caller": "0x4915c",
+          "args": [
+            25050068,
+            950156,
+            0
+          ],
+          "result": 0
+        }
+      ],
+      "elapsed_seconds": 1.173087700000906
+    }
+  ],
+  "checksum_controls": [
+    {
+      "entry": "0x369cc",
+      "stop": "0x36ac8",
+      "accepted": true,
+      "corrupt_payload_bit": false,
+      "parsed_sum": 68306446,
+      "computed_sum": 68306446,
+      "execution": "counted boundary; no calls/returns or helper substitutions on this fragment",
+      "scope": "SUM parsing/comparison only; model/length and card filesystem precede entry"
+    },
+    {
+      "entry": "0x369cc",
+      "stop": "0x36a68",
+      "accepted": false,
+      "corrupt_payload_bit": true,
+      "parsed_sum": 68306446,
+      "computed_sum": 68306445,
+      "execution": "counted boundary; no calls/returns or helper substitutions on this fragment",
+      "scope": "SUM parsing/comparison only; model/length and card filesystem precede entry"
+    }
+  ],
+  "native_candidate_programming": {
+    "image": {
+      "region": "global",
+      "version": "v973u-75",
+      "path": "c2-exspark-loader\\fw-v1.4.2\\candidates\\final\\candidate.bin",
+      "package_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+      "payload_sha256": "db7c6bef4a3fc93f45bba92486bd839a07711f1e13f4306588a23abcdb0c0b6c",
+      "package_bytes": 950156,
+      "header_bytes": 96,
+      "load_base": "0x10000",
+      "payload_bytes": 950060,
+      "end_exclusive": "0xf7f2c"
+    },
+    "native_status": 0,
+    "entry": "0x120d998",
+    "stop": "0x120dac4",
+    "copied_code_sha256": "931d60e1811c066c7dd4a0cd209c9a2a794d6b3112562a42e96a3c8894a27cb4",
+    "device": {
+      "input_sha256": "22949be2fea779af2093bb6a37124220057f7bed2e5ee12730304edad3f35a4a",
+      "result_sha256": "1d0b9b7ddb0bf648b4b097af04f1d1d2cbc938ec38a476af099379838bd4df89",
+      "bytes": 1048576,
+      "erase_addresses": [
+        "0x10000",
+        "0x20000",
+        "0x30000",
+        "0x40000",
+        "0x50000",
+        "0x60000",
+        "0x70000",
+        "0x80000",
+        "0x90000",
+        "0xa0000",
+        "0xb0000",
+        "0xc0000",
+        "0xd0000",
+        "0xe0000",
+        "0xf0000"
+      ],
+      "halfwords_programmed": 475033,
+      "program_transactions_sha256": "3ca75f9764ae2d58d98dfabe5672059697e3f751f9c95f10cc7ad64f1186539b",
+      "reads": 1900135,
+      "writes": 2375186,
+      "reset_commands": 475034,
+      "latency": "immediate program; first erase poll closes selection, then bounded poll latency",
+      "state": "read",
+      "host_input_mutated": false
+    },
+    "whole_array_oracle": "passed",
+    "boot_calibration_settings_preserved": true,
+    "marker_was_erased": true,
+    "execution": "native RAM worker, calls/returns/delay slots; block stop before final status/transfer",
+    "substitutions": [],
+    "scope": "host-applied relocation; no cache/ASI setup, card/USB transport or application reboot"
+  },
+  "native_stock_restoration": {
+    "image": {
+      "region": "global",
+      "version": "v973u-75",
+      "path": "fw\\OLYMPUS_C-2\\C-2\\Firmware v973u-75\\Firmware.bin",
+      "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+      "payload_sha256": "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+      "package_bytes": 950156,
+      "header_bytes": 96,
+      "load_base": "0x10000",
+      "payload_bytes": 950060,
+      "end_exclusive": "0xf7f2c"
+    },
+    "native_status": 0,
+    "entry": "0x120d998",
+    "stop": "0x120dac4",
+    "copied_code_sha256": "931d60e1811c066c7dd4a0cd209c9a2a794d6b3112562a42e96a3c8894a27cb4",
+    "device": {
+      "input_sha256": "1d0b9b7ddb0bf648b4b097af04f1d1d2cbc938ec38a476af099379838bd4df89",
+      "result_sha256": "3d896b6023044a8872ebc8f2e9e2004c5970c38848b8d94559967162ccdc6fda",
+      "bytes": 1048576,
+      "erase_addresses": [
+        "0x10000",
+        "0x20000",
+        "0x30000",
+        "0x40000",
+        "0x50000",
+        "0x60000",
+        "0x70000",
+        "0x80000",
+        "0x90000",
+        "0xa0000",
+        "0xb0000",
+        "0xc0000",
+        "0xd0000",
+        "0xe0000",
+        "0xf0000"
+      ],
+      "halfwords_programmed": 475032,
+      "program_transactions_sha256": "fa46ef3e365e0dfadaa87e7823ded984a953eda6770a73280f790cab8d151d05",
+      "reads": 1900132,
+      "writes": 2375181,
+      "reset_commands": 475033,
+      "latency": "immediate program; first erase poll closes selection, then bounded poll latency",
+      "state": "read",
+      "host_input_mutated": false
+    },
+    "whole_array_oracle": "passed",
+    "boot_calibration_settings_preserved": true,
+    "marker_was_erased": false,
+    "execution": "native RAM worker, calls/returns/delay slots; block stop before final status/transfer",
+    "substitutions": [],
+    "scope": "host-applied relocation; no cache/ASI setup, card/USB transport or application reboot"
+  },
+  "status": "passed",
+  "scope": "stock parser with UI/file substitutions; original RAM worker on modeled NOR; no cold boot, physical programming or recovery guarantee"
+}

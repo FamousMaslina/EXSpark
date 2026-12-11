@@ -1,0 +1,74 @@
+
+Discarded input sections
+
+ .comment       0x00000000       0x23 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.o
+ .comment       0x00000000       0x23 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\catalog.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00000000                        . = 0x0
+
+.text           0x00000000     0x19bc
+ *(.text*)
+ .text          0x00000000      0xd60 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.o
+                0x00000464                exspark_main
+ .text          0x00000d60      0xc5c D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\catalog.o
+                0x0000128c                catalog_init
+                0x000012f0                catalog_busy
+                0x00001314                catalog_tick
+
+.rodata         0x000019c0      0x2f7
+ *(.rodata*)
+ .rodata.str1.8
+                0x000019c0      0x1d4 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.o
+                                0x1a8 (size before relaxing)
+ *fill*         0x00001b94        0x4 
+ .rodata        0x00001b98      0x11f D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.o
+ .rodata.str1.8
+                0x00001cb7       0x3c D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\catalog.o
+ .rodata        0x00001cb7        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\catalog.o
+
+.rela.dyn       0x00001cb8        0x0
+ .rela.iplt     0x00001cb8        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.o
+
+.data           0x00001cb7        0x0
+ *(.data*)
+ .data          0x00001cb7        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.o
+ .data          0x00001cb7        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\catalog.o
+
+.iplt           0x00001cb8        0x0
+ .iplt          0x00001cb8        0x0 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.o
+                0x00001cb8                        . = ALIGN (0x8)
+                0x00001cb8                        exs_image_end = .
+
+.bss            0x00001cb8     0x30a0
+ *(.bss*)
+ .bss           0x00001cb8     0x2a1c D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.o
+ .bss           0x000046d4      0x684 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\catalog.o
+                0x000049bc                catalog_revision
+                0x000049c0                lists
+ *(COMMON)
+                0x00004d58                        . = ALIGN (0x8)
+                0x00004d58                        exs_memory_end = .
+                0x00000001                        ASSERT ((exs_image_end <= 0x2000), core image too large)
+                0x00000001                        ASSERT ((exs_memory_end <= 0x5000), core memory too large)
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.o
+LOAD D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\catalog.o
+OUTPUT(D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.elf elf32-sparc)
+
+.gnu.attributes
+                0x00000000       0x10
+ .gnu.attributes
+                0x00000000       0x10 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\core.o
+ .gnu.attributes
+                0x00000010       0x10 D:\Tudi\Proiecte\c2proj\c2-exspark-loader\core-v0.2.2\build\final\catalog.o

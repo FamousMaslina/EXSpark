@@ -1,6 +1,6 @@
 {
   "project": "EXSpark",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "creator": "FamousMaslina",
   "license": "GPL-2.0-only with the additional permission in LICENSE-EXCEPTION; Olympus material excluded",
   "files": {
@@ -12,13 +12,9 @@
       "bytes": 74,
       "sha256": "7da08ccebcb8ce66ca42fb2d530906a9900bcf33111038740e233c2d622bd593"
     },
-    "assets/exspark-wordmark.png": {
-      "bytes": 433646,
-      "sha256": "a8bcd5ee149330df5a87bcf28bce1f455f45351429634b87ab2f71e728910ad8"
-    },
     "CHANGELOG.md": {
-      "bytes": 1984,
-      "sha256": "bdff68a563e014c443af9c870a407d13daee40b10fe296cbab6f199783a7e48b"
+      "bytes": 3030,
+      "sha256": "1edcce2712f29d95c242f8a9aa6d234f35dcc824ebdbacc23ca0e36d0526bb5d"
     },
     "CONTRIBUTING.md": {
       "bytes": 884,
@@ -32,6 +28,26 @@
       "bytes": 673,
       "sha256": "3ee9048a0d0fd44deec49624bc93cf124f42c6455236c20e3fbb1477a3ac4e65"
     },
+    "LICENSE": {
+      "bytes": 17984,
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+    },
+    "LICENSE-EXCEPTION": {
+      "bytes": 1443,
+      "sha256": "6651c71007d024cbc662e9d9e01ffba3c2012ace93f88e18cd49380581879c3a"
+    },
+    "NOTICE": {
+      "bytes": 2076,
+      "sha256": "fbf1e96da3223c2f1224afa79c2cd217193759828352d16c55ef843a1ae7fb7e"
+    },
+    "README.md": {
+      "bytes": 4549,
+      "sha256": "794f19ff87c4173fceb4347832d24ab3b164236a6d0b15c97a4c24ff75b7d40d"
+    },
+    "assets/exspark-wordmark.png": {
+      "bytes": 433646,
+      "sha256": "a8bcd5ee149330df5a87bcf28bce1f455f45351429634b87ab2f71e728910ad8"
+    },
     "docs/BUILD.md": {
       "bytes": 3452,
       "sha256": "ed406d08f49bc374825ea36de839a946c5ff68018bb3761c18163994831400c3"
@@ -39,6 +55,14 @@
     "docs/INSTALL.md": {
       "bytes": 6303,
       "sha256": "3cff215c48e5e3fc9bca8f21c0b71763f7f265bb981f023b933a6285b2e72658"
+    },
+    "docs/NAVIGATOR.md": {
+      "bytes": 2997,
+      "sha256": "6bd7122ec3372f94615375c97974ace119b7a9987f2f869934c6b17aec1e4a28"
+    },
+    "docs/NOR_FINDINGS.md": {
+      "bytes": 2755,
+      "sha256": "bd50a3ec6a6b88958778044de16e9feb4b90d1e4ed6f73cc8636440efbfe9a94"
     },
     "docs/VALIDATION.md": {
       "bytes": 3809,
@@ -60,25 +84,13 @@
       "bytes": 950156,
       "sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8"
     },
-    "LICENSE": {
-      "bytes": 17984,
-      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
-    },
-    "LICENSE-EXCEPTION": {
-      "bytes": 1443,
-      "sha256": "6651c71007d024cbc662e9d9e01ffba3c2012ace93f88e18cd49380581879c3a"
-    },
-    "NOTICE": {
-      "bytes": 2076,
-      "sha256": "fbf1e96da3223c2f1224afa79c2cd217193759828352d16c55ef843a1ae7fb7e"
-    },
     "provenance.json": {
       "bytes": 11160,
       "sha256": "f569bd84568bd86e1e89a5a8b784f8ae175880ca659de9744f12c92145422064"
     },
-    "README.md": {
-      "bytes": 3152,
-      "sha256": "ce4bdd7b29b769a544e71be6f65f30250272b4d92ca827b1702c45e1484237ef"
+    "release/Firmware/firmware.bin": {
+      "bytes": 950156,
+      "sha256": "b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2"
     },
     "release/build/build.json": {
       "bytes": 970,
@@ -103,10 +115,6 @@
     "release/build/symbols.txt": {
       "bytes": 320,
       "sha256": "906cc5ed2d4459da9dda901b2f9df8515f4ee836ffb587bd0d085d0464d05a29"
-    },
-    "release/Firmware/firmware.bin": {
-      "bytes": 950156,
-      "sha256": "b50ab05a49c8beab48726b5d76e915703b2faa181e2129c800c102dabc79c9b2"
     },
     "release/patch-map.json": {
       "bytes": 7191,
@@ -196,9 +204,9 @@
       "bytes": 3940,
       "sha256": "8dade8625644dd1eeb1bd3806da3b24b7f689bcb84e363489b8e7c8e3d87a1f5"
     },
-    "versions/fw-v1.3.1/camera-observation.json": {
-      "bytes": 744,
-      "sha256": "945e3fb67b4dd84fcc10569782f262cab9f651176ab8b46218dab6d0b285a42b"
+    "versions/README.md": {
+      "bytes": 766,
+      "sha256": "285f7e15459e024cd3250656d4f7a530bb3e69902163baaa26adc6430a93ef82"
     },
     "versions/fw-v1.3.1/COPYRIGHT": {
       "bytes": 719,
@@ -211,6 +219,46 @@
     "versions/fw-v1.3.1/LICENSE-EXCEPTION": {
       "bytes": 1443,
       "sha256": "6651c71007d024cbc662e9d9e01ffba3c2012ace93f88e18cd49380581879c3a"
+    },
+    "versions/fw-v1.3.1/MANIFEST.json": {
+      "bytes": 23917,
+      "sha256": "fb6d83429ab5d3f216fd5f02330197a7fbbac43ccfe263c985c9cc9a1fe4d930"
+    },
+    "versions/fw-v1.3.1/NOTICE": {
+      "bytes": 1438,
+      "sha256": "61cd9610f9f0fd7b263c028ce907a0e0b4f47a48e312fb963bc63206db485e1c"
+    },
+    "versions/fw-v1.3.1/README.md": {
+      "bytes": 3153,
+      "sha256": "8220774dfa58dff996b5e722daef4af674e920ac95e2b3891af7b0ca96664a75"
+    },
+    "versions/fw-v1.3.1/camera-observation.json": {
+      "bytes": 744,
+      "sha256": "945e3fb67b4dd84fcc10569782f262cab9f651176ab8b46218dab6d0b285a42b"
+    },
+    "versions/fw-v1.3.1/loader/Firmware/firmware.bin": {
+      "bytes": 950156,
+      "sha256": "c43604364ed73779f7e7a4f0d00491ef797e554652930e34798b0010afa280bb"
+    },
+    "versions/fw-v1.3.1/loader/MANIFEST.json": {
+      "bytes": 22411,
+      "sha256": "d5e006a8cc7b9ca473c15ecb0c200bf5e6a674f4cb9d95136692e8cf849238ad"
+    },
+    "versions/fw-v1.3.1/loader/README.md": {
+      "bytes": 3995,
+      "sha256": "5805bf55ea2e922aefdaa038ed6ac298644eb0b63cbf515a984ccb85b933e808"
+    },
+    "versions/fw-v1.3.1/loader/TESTING.md": {
+      "bytes": 3008,
+      "sha256": "2ce885b3fe2ea856033b0657515a00cde36c599825bcebc78fc08011fd9d9b5d"
+    },
+    "versions/fw-v1.3.1/loader/V1-ENGINEERING.md": {
+      "bytes": 9580,
+      "sha256": "eabc3207b07862cdab8316591ec072af7e3be5257fe5923792cf2c86bce92e67"
+    },
+    "versions/fw-v1.3.1/loader/build/CORE.BIN": {
+      "bytes": 3808,
+      "sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29"
     },
     "versions/fw-v1.3.1/loader/build/bridge.asm": {
       "bytes": 70807,
@@ -240,10 +288,6 @@
       "bytes": 5477,
       "sha256": "c7f69d46fa3991072fb2ecb1e6a90ac33b1b1449540ac0769f3006bddab03ddd"
     },
-    "versions/fw-v1.3.1/loader/build/CORE.BIN": {
-      "bytes": 3808,
-      "sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29"
-    },
     "versions/fw-v1.3.1/loader/build/fat.o": {
       "bytes": 3772,
       "sha256": "6f5d416f8cef6dbd8b29307024946a989567772cbea051256f3287d6815ba02d"
@@ -272,6 +316,10 @@
       "bytes": 3808,
       "sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29"
     },
+    "versions/fw-v1.3.1/loader/evidence/INPUT-FINDINGS.md": {
+      "bytes": 2967,
+      "sha256": "c33ecb73c6f32d8c45988d7d81d9434e22cd18cba65ee4dad7e42084ed6beb37"
+    },
     "versions/fw-v1.3.1/loader/evidence/delta-from-V1.json": {
       "bytes": 354,
       "sha256": "cc9f5fc39a82c5579f3ee2052672a46e3db062a80774719ee3a1e807e5446e75"
@@ -291,10 +339,6 @@
     "versions/fw-v1.3.1/loader/evidence/input-final/report.json": {
       "bytes": 886,
       "sha256": "02b895f775fefa5b776971a0282767bd8c88f84af8e43514b9b8556212847a7c"
-    },
-    "versions/fw-v1.3.1/loader/evidence/INPUT-FINDINGS.md": {
-      "bytes": 2967,
-      "sha256": "c33ecb73c6f32d8c45988d7d81d9434e22cd18cba65ee4dad7e42084ed6beb37"
     },
     "versions/fw-v1.3.1/loader/evidence/jpeg-continuation.json": {
       "bytes": 343,
@@ -632,21 +676,9 @@
       "bytes": 137,
       "sha256": "adae3e8f67274cb44efb0dbad55436f460e1f19ff2621f1e5965c5c7a4845480"
     },
-    "versions/fw-v1.3.1/loader/Firmware/firmware.bin": {
-      "bytes": 950156,
-      "sha256": "c43604364ed73779f7e7a4f0d00491ef797e554652930e34798b0010afa280bb"
-    },
-    "versions/fw-v1.3.1/loader/MANIFEST.json": {
-      "bytes": 22411,
-      "sha256": "d5e006a8cc7b9ca473c15ecb0c200bf5e6a674f4cb9d95136692e8cf849238ad"
-    },
     "versions/fw-v1.3.1/loader/patch-map.json": {
       "bytes": 9071,
       "sha256": "7055773ef6948c8238555da8a900946b90320878b8c682fae161ccef3a681e23"
-    },
-    "versions/fw-v1.3.1/loader/README.md": {
-      "bytes": 3995,
-      "sha256": "5805bf55ea2e922aefdaa038ed6ac298644eb0b63cbf515a984ccb85b933e808"
     },
     "versions/fw-v1.3.1/loader/release.json": {
       "bytes": 3615,
@@ -724,9 +756,9 @@
       "bytes": 5084,
       "sha256": "a4b08443155d6403dcfa87882f394cac7a87c377d825a9f6bdcfb24151edb855"
     },
-    "versions/fw-v1.3.1/loader/source/core/core.ld": {
-      "bytes": 475,
-      "sha256": "efd8cc294711dca3370095296a482108ae97574f8c19114f2a37e2597f8d10df"
+    "versions/fw-v1.3.1/loader/source/core-v0.1.1/README.md": {
+      "bytes": 4629,
+      "sha256": "368319a42520ec8a21933d2976ff59fee9f7eb05a99b875c6a9567c3ff40bfe7"
     },
     "versions/fw-v1.3.1/loader/source/core-v0.1.1/build_core.py": {
       "bytes": 2452,
@@ -740,9 +772,9 @@
       "bytes": 3235,
       "sha256": "265acf67ac502c1d33dfcbb8cc8ffd4bad94adec88e6b42f5c5b9f8201b464b4"
     },
-    "versions/fw-v1.3.1/loader/source/core-v0.1.1/README.md": {
-      "bytes": 4629,
-      "sha256": "368319a42520ec8a21933d2976ff59fee9f7eb05a99b875c6a9567c3ff40bfe7"
+    "versions/fw-v1.3.1/loader/source/core/core.ld": {
+      "bytes": 475,
+      "sha256": "efd8cc294711dca3370095296a482108ae97574f8c19114f2a37e2597f8d10df"
     },
     "versions/fw-v1.3.1/loader/source/preserve.py": {
       "bytes": 3340,
@@ -764,10 +796,6 @@
       "bytes": 950156,
       "sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8"
     },
-    "versions/fw-v1.3.1/loader/TESTING.md": {
-      "bytes": 3008,
-      "sha256": "2ce885b3fe2ea856033b0657515a00cde36c599825bcebc78fc08011fd9d9b5d"
-    },
     "versions/fw-v1.3.1/loader/tools/verify_release.py": {
       "bytes": 1704,
       "sha256": "0cafdd6d48b8746fe8ffec8925eca0441b1f1ed41bec9952c55bf0496d8fea22"
@@ -776,25 +804,1217 @@
       "bytes": 372037,
       "sha256": "f63e594584d5327bd8c2ddf24d901fea4486071201d5f08edaa865d733c1c85b"
     },
-    "versions/fw-v1.3.1/loader/V1-ENGINEERING.md": {
-      "bytes": 9580,
-      "sha256": "eabc3207b07862cdab8316591ec072af7e3be5257fe5923792cf2c86bce92e67"
-    },
-    "versions/fw-v1.3.1/MANIFEST.json": {
-      "bytes": 23917,
-      "sha256": "fb6d83429ab5d3f216fd5f02330197a7fbbac43ccfe263c985c9cc9a1fe4d930"
-    },
-    "versions/fw-v1.3.1/NOTICE": {
-      "bytes": 1438,
-      "sha256": "61cd9610f9f0fd7b263c028ce907a0e0b4f47a48e312fb963bc63206db485e1c"
-    },
-    "versions/fw-v1.3.1/README.md": {
-      "bytes": 3153,
-      "sha256": "8220774dfa58dff996b5e722daef4af674e920ac95e2b3891af7b0ca96664a75"
-    },
     "versions/fw-v1.3.1/release.json": {
       "bytes": 830,
       "sha256": "f0c99391d1434db4cac42b0529af8e985ff8fb3139a6157e2fdb94702cc69331"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/COPYRIGHT": {
+      "bytes": 719,
+      "sha256": "94d8b99eea2583fa2bdc82ba3b9dc4419b37623be8a7d95f6b4f4cc5067308ef"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/Firmware/firmware.bin": {
+      "bytes": 950156,
+      "sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/LICENSE": {
+      "bytes": 17984,
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/LICENSE-EXCEPTION": {
+      "bytes": 1443,
+      "sha256": "6651c71007d024cbc662e9d9e01ffba3c2012ace93f88e18cd49380581879c3a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/MANIFEST.json": {
+      "bytes": 51373,
+      "sha256": "da39e85b0bc1786d5394518bbfbda59edda8cae86b915e68c7513b5788548539"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/NOTICE": {
+      "bytes": 2076,
+      "sha256": "fbf1e96da3223c2f1224afa79c2cd217193759828352d16c55ef843a1ae7fb7e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/README.md": {
+      "bytes": 4394,
+      "sha256": "6a68e0ebf5c73cd6e56f2931afa0ac38953d4be8dc350205ba2f6d1b548c58ab"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/PAIR.json": {
+      "bytes": 335,
+      "sha256": "c6472439e1e9167bef32d7ead0c1ef421ea0d67b1149f6240fd4757bdbe64a3d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/build.json": {
+      "bytes": 18143,
+      "sha256": "9c4244fc9c5a736ecdf95fc010f7df99e3c7b650364fe8eb40a796c2d31b224a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/catalog.o": {
+      "bytes": 5120,
+      "sha256": "fba29171573f15b94662d474bc247d4f26ac917dc1a7f96443f1a3929dd99566"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/catalog.su": {
+      "bytes": 890,
+      "sha256": "54531f2837a6a809d04d967bdbe7c59c56ac48702c71b2483dbb663317425582"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/core.asm": {
+      "bytes": 80214,
+      "sha256": "dd10e012c2b0a42f9da393f1f72fda6200a8ba5ba36394ad86bab6b749ee1f79"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/core.bin": {
+      "bytes": 9168,
+      "sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/core.elf": {
+      "bytes": 76972,
+      "sha256": "18363509b66c9330038ef25808741f0f2bbbd913fe5a4028729a3ffef961b26e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/core.elf.txt": {
+      "bytes": 16010,
+      "sha256": "877322cedf45f044f4c18bfb3dbd51c0debcba90f7df3bc326907199db9b01ea"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/core.map": {
+      "bytes": 3750,
+      "sha256": "b41ea9a163eeb2d5bff1d75a046af5fa2212ce31f4d6e85b412191988051f655"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/core.o": {
+      "bytes": 7448,
+      "sha256": "fcf518469cd935eefb4ef607291befd47b716e30e1900cc5efcf38b84d2bbb2f"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/core.su": {
+      "bytes": 514,
+      "sha256": "c675e5d05da4b2b070ed03fc37107d6d8b63bb58793a23bb4ec41e0f5184c7ba"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/core.symbols.txt": {
+      "bytes": 668,
+      "sha256": "6d884cf20a94db59d529215222823595648deba2fea2366e6cc58587a8cdca2f"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/core/font.h": {
+      "bytes": 1139,
+      "sha256": "49114830363072690fd0e5d1281191d6335d7a56dca873df1ae4d4f498156284"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/CORE.BIN": {
+      "bytes": 9168,
+      "sha256": "3f7cf662e6a09bd89bd4c80ac751a7ed3d717b4844ad5c2b79d4d5eff32a7bcd"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/PAIR.json": {
+      "bytes": 335,
+      "sha256": "83f71aba729eff1f42b5c70166678695d8d04cd69c1915e9ab4e9c494c168eb9"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/bridge.asm": {
+      "bytes": 80163,
+      "sha256": "fd1446d29defac25e792c2a80394a0df374927f36ab3f3db7a139125e13bd4f6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/bridge.bin": {
+      "bytes": 7368,
+      "sha256": "497074ae973667b74b39dd57f098e5ee6a811d1586f0d0ca094133df4e9a14c1"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/bridge.elf": {
+      "bytes": 36664,
+      "sha256": "12c1b5b9c842a3ee0da6624c3adb8feb3681c28ba34712de5ebfc98499dc70b4"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/bridge.elf.txt": {
+      "bytes": 2180,
+      "sha256": "4f29c9ea0c746ce40d8eff6bfbce3b61a0fbd636ec4f6e6598355f739d27690c"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/bridge.map": {
+      "bytes": 5038,
+      "sha256": "8ce2c2bf7fd7d6ab6635dd062166283f924f656a04442f11961b247bfa776558"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/bridge.symbols.txt": {
+      "bytes": 644,
+      "sha256": "76e2831efb917ec5a5b2c4acde6fc083d2620cb46ba98b0d25bf3c4da8772de7"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/build.json": {
+      "bytes": 7352,
+      "sha256": "e480b38a8d59e2d5652a20126d1cedae8398b4c6d5251efede5aaf8f0b645de1"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/fat.o": {
+      "bytes": 3772,
+      "sha256": "6f5d416f8cef6dbd8b29307024946a989567772cbea051256f3287d6815ba02d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/fat.su": {
+      "bytes": 329,
+      "sha256": "67bb5bb18f132d3cbd19050c4e128269fec51f419fb5efdf64d620aa66a8a1ab"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/hooks.o": {
+      "bytes": 3136,
+      "sha256": "116b808f2c01f71718fb5ed026be44d1dcd0bb6635a8f718a571185ab9a18fdc"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/hooks.su": {
+      "bytes": 712,
+      "sha256": "e1749ccb5307ae819a2c048958b21eb9d2ccfe3c83421693bf7eeb35a9e70ee4"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/loader.o": {
+      "bytes": 3936,
+      "sha256": "afd9a091a6394aeacbf4bae3c675ae0bc2ad4bd4f37bff3d9f83d217e409cded"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/loader.su": {
+      "bytes": 781,
+      "sha256": "cbb28505a18a0dc66602e5b50e325abee57ec18d9ebec63db616c715c0d3aca3"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/repaint.o": {
+      "bytes": 488,
+      "sha256": "2eeee8532a2548751047f99f9907c64cf03eb062d04599cad4a5073314fda97b"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/build/firmware/sector.o": {
+      "bytes": 544,
+      "sha256": "c678efec5f3aabc55149df52b188cd136753ee0940f1985f0293c1e537cee04e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/camera-observations/fw-v1.4.1-core-v0.2.1-one-script-observation-2026-12-10.json": {
+      "bytes": 1908,
+      "sha256": "4215483ffcb365072e90679ef8ce87ab6f8fa35f86fecc1ad6ee7096c7d17380"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/camera-observations/fw-v1.4.2-core-v0.2.1-observation-2026-12-10.json": {
+      "bytes": 1082,
+      "sha256": "90f8e3e4fff795c3800ab7c5b63d1a31d3236381e6a290cf03140ff309c5896a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/card/EXSPARK/CORE/CORE.BIN": {
+      "bytes": 9168,
+      "sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/core-delta.json": {
+      "bytes": 1947,
+      "sha256": "7561fa517dd5bd3fe8efdd8a60093f99b6b8813737e5c40ccd589c26f80b0bd7"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/EXS-HARNESS-ISSUES-AND-LIMITATIONS.md": {
+      "bytes": 6785,
+      "sha256": "bed272dcf496c593ddb38e7a2919d99ae07793bfe85637c6655bf3786cb55943"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/camera-accepted-previous-pair.json": {
+      "bytes": 1082,
+      "sha256": "90f8e3e4fff795c3800ab7c5b63d1a31d3236381e6a290cf03140ff309c5896a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/core-delta.json": {
+      "bytes": 1947,
+      "sha256": "7561fa517dd5bd3fe8efdd8a60093f99b6b8813737e5c40ccd589c26f80b0bd7"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/gui-final/checks.json": {
+      "bytes": 6911,
+      "sha256": "eb35a3be82d470b9f85fde36be2c613647202c0deb692b2b710453bb908081e8"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/gui-final/exit.png": {
+      "bytes": 2047,
+      "sha256": "2ca099f197c63e9662823a0e8b55f8e79db929d38c2ea4f5a419082819e214c6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/gui-final/features.png": {
+      "bytes": 2271,
+      "sha256": "9def117a5f6196278adc0a5299d1b7be35a4df1ec7670ba5b2f4e410cb22e8b3"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/gui-final/gui.log": {
+      "bytes": 82,
+      "sha256": "55fdad406bc4cfbc2a5250575eb595078aaaab2cb3e29a317420d9cae5e7da0c"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/gui-final/report.json": {
+      "bytes": 1012,
+      "sha256": "0c7345e54879280497cc8348d3a0b8b746b96ff379b369010e6f69d5da8d64dd"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/gui-final/scripts-scrolled.png": {
+      "bytes": 2392,
+      "sha256": "b72478b637b7ffee4ae80eec7ca811101b3805ed2a536162ceb01d3d4db87f89"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/gui-final/scripts.png": {
+      "bytes": 2734,
+      "sha256": "81d79c0465be833c8581f755704fd40125c0046131c8b532aa9b4b969b596329"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/input-final-b/checks.json": {
+      "bytes": 14899,
+      "sha256": "8c808ed1ba81e4bf803d261b67676d2f0eef04f3b9a152b68a2e5bac4a32ecce"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/input-final-b/input.log": {
+      "bytes": 89,
+      "sha256": "be956a36252adb27d211ae4f51ad9ea463f9cc31d3f815d68f892e815d680c4a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/input-final-b/report.json": {
+      "bytes": 1017,
+      "sha256": "5235ed124304b23414c09fd8a7fd190d8c2ae5578463529381ae0795cebf5ff7"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/repaint-final/checks.json": {
+      "bytes": 62417,
+      "sha256": "6d9ddb74b4947534704127f98ad56208dad7d5acef700e2f604523ec657e5114"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/repaint-final/repaint.log": {
+      "bytes": 61,
+      "sha256": "971f672be3107d5545f26e753df724b6019cd8343c04447d7464b6e716236434"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/repaint-final/report.json": {
+      "bytes": 912,
+      "sha256": "302d083911c46b52c3c2846706adc4ce39890bff23767f6ac4a97c452f32496a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/responsive-final/checks.json": {
+      "bytes": 12462,
+      "sha256": "29b793dffaa44e4de685615b4a7172ef2c0be0f1a78c4473040a05c5c7975cb4"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/responsive-final/report.json": {
+      "bytes": 1029,
+      "sha256": "c8b6ca7490c6ec7968f7d32c26613a327ab16acf5e16f305dda487c79ae1b739"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/core/responsive-final/responsive.log": {
+      "bytes": 66,
+      "sha256": "e60594534ac619cc2974d2c09d263cbbe7fc43e316cdc88956e73133f0cfc4f9"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/camera-returns/fw-v1.4.1-core-v0.2.1-observation-2026-12-10.json": {
+      "bytes": 1360,
+      "sha256": "cf8a4fc046bbd39c01cf757649fdc1432b5a78bfe6b9a5f6ca3f1ddf958dd8c3"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/camera-returns/fw-v1.4.1-core-v0.2.1-one-script-observation-2026-12-10.json": {
+      "bytes": 1908,
+      "sha256": "4215483ffcb365072e90679ef8ce87ab6f8fa35f86fecc1ad6ee7096c7d17380"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/button-call-disasm/objdump.log": {
+      "bytes": 1264,
+      "sha256": "0c753b636788ec9375aafbbd6bd84850af418e22bfa5cf4ebc925f41af013f7d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/button-call-disasm/range.asm": {
+      "bytes": 1264,
+      "sha256": "0c753b636788ec9375aafbbd6bd84850af418e22bfa5cf4ebc925f41af013f7d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/button-call-disasm/range.bin": {
+      "bytes": 112,
+      "sha256": "122442d5343edd74ac0481cb3cba6706cda0f1cf74f45bf411a9085f002f2ac7"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/button-call-disasm/report.json": {
+      "bytes": 5879,
+      "sha256": "b641ee1373735f84bc08a58a84b8aef81bc83c950d688e2ba6f856eb171183ff"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/completion-disasm/objdump.log": {
+      "bytes": 7212,
+      "sha256": "75117e271a4044abc592b24f95153e25ba8217bc13e300e8f398ac54c50fc16c"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/completion-disasm/range.asm": {
+      "bytes": 7212,
+      "sha256": "75117e271a4044abc592b24f95153e25ba8217bc13e300e8f398ac54c50fc16c"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/completion-disasm/range.bin": {
+      "bytes": 640,
+      "sha256": "6741b170389a19d7f04de324be8ffeda65b5f526c1ec6867fcb8353750508f94"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/completion-disasm/report.json": {
+      "bytes": 5878,
+      "sha256": "a43225d6787fd654a1a38afa03021cafce5e80739b47d384cfa3f1038019f899"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/completion-tail-disasm/objdump.log": {
+      "bytes": 1850,
+      "sha256": "8839674f7fb40cd050fa026731617d74b2ade7d7dc5680522c1a19778ff565ae"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/completion-tail-disasm/range.asm": {
+      "bytes": 1850,
+      "sha256": "8839674f7fb40cd050fa026731617d74b2ade7d7dc5680522c1a19778ff565ae"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/completion-tail-disasm/range.bin": {
+      "bytes": 176,
+      "sha256": "76351cb38a48dc64924f9d457987377dbba9fecb77a8cc64c9824198900c0cba"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/completion-tail-disasm/report.json": {
+      "bytes": 5883,
+      "sha256": "130a3d10c0694604a42a5de10da707cca60bf0fb50ec15f8de3e073abecee10b"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0002b95c.asm": {
+      "bytes": 7444,
+      "sha256": "57194e749f151f9b4c59474345ad49ac5946c4e5461bc06856cb47909dd513f1"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0002b95c.bin": {
+      "bytes": 64,
+      "sha256": "69ab08c818e3615c16d2214bec7c8ade774a903baa797f4a82b2d8a06b16ccb8"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0002b95c.c": {
+      "bytes": 2233,
+      "sha256": "c7b4f7a744ec52433bfa0d9d9e11277edeefe68ccb80d3896486d7853963100c"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0002b95c.objdump.log": {
+      "bytes": 821,
+      "sha256": "63e5e3ecd725c107e23ff537e5df21253b01fc49ecca67ae006de928ef8f1c68"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0008d410.asm": {
+      "bytes": 107,
+      "sha256": "6f2d8e254c2c6d6159206a4749dd87265c412d9c1029910d268d1efdbe216f42"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0008d410.bin": {
+      "bytes": 64,
+      "sha256": "a441dcd2e59956acf161193227337867d716bce7b2e666fac6804d079356b415"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0008d410.c": {
+      "bytes": 235,
+      "sha256": "3c8843355f50d3f4073e13c7f82e6d62b03339a75b52bd9e994cf8401160f89e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0008d410.objdump.log": {
+      "bytes": 793,
+      "sha256": "6fb5353982ceac0c598b03a1fe9ba438c1a41218957fd4f54ad5ed57663c27ae"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0009a8f8.asm": {
+      "bytes": 31740,
+      "sha256": "9fbd9d1df190d9708644144e86e9680fcb32573908a2d8b188467b6571be0be2"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0009a8f8.bin": {
+      "bytes": 64,
+      "sha256": "0a2e8bca10585ccd848c45a1a19cd51ade3d4509e3ac5b66185803174e2de230"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0009a8f8.c": {
+      "bytes": 12596,
+      "sha256": "ec1898d06e128c4004d0d69ecf98bc6c7cc79a3e177cd9de679da4ffab0e1c67"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0009a8f8.objdump.log": {
+      "bytes": 871,
+      "sha256": "0326f98dc4751b9a59c7be15598dcd31eb9a0144c5c772272c83095f7704522f"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0009d1f4.asm": {
+      "bytes": 439,
+      "sha256": "b58c27412e6438673373f5a99d8811340fb75667d0e3c0cae1f34ec984f3fc97"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0009d1f4.bin": {
+      "bytes": 64,
+      "sha256": "ad7cdfe2d5cd9e5a11ece69a82dbf4953bdac96036fb6ad15c79d8be77a0c741"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0009d1f4.c": {
+      "bytes": 315,
+      "sha256": "ed8e7bab0c5429cd63fe215cc5b39c965a73eaf151057ed0565a97d89d5249cc"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/0009d1f4.objdump.log": {
+      "bytes": 831,
+      "sha256": "fc255d2faafa2d5c0ce4a93872b58e6bd704ea212a7639d53658c5e7022c3af6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/000a3cc8.asm": {
+      "bytes": 12885,
+      "sha256": "979bd7ca9aa2f50166c9f8968405504176138b3f3b2e240d01e1f137aa6b5363"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/000a3cc8.bin": {
+      "bytes": 64,
+      "sha256": "5811880aaaa8ba5d3492b783620d39b688f8cf8f7f0409dbb6fb8db272a50676"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/000a3cc8.c": {
+      "bytes": 3321,
+      "sha256": "293206193aad7fdf1b044c12f0cfcc654e6a043bde753a9e07af5b9d969f327e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/000a3cc8.objdump.log": {
+      "bytes": 863,
+      "sha256": "3aebcf073027d71a64bf8808044fc65c9c82df0b87e0d31ca93c41ebfcf8a46e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/application.log": {
+      "bytes": 7323,
+      "sha256": "3c103984ff98ed829dbffc78617b276af53d3cda64ca9c9e5072c229ea5a816c"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/export.json": {
+      "bytes": 977,
+      "sha256": "dafee676eed83d4fe7f906a5eedcf75eb70a06b221bd71965c54e1f3e3751ef1"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/ghidra-job.json": {
+      "bytes": 3343,
+      "sha256": "a93b7f30bf7c9878bf0b28c1d27fb4e92f715c4b3299c7712c86f03b8d3552a6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/headless.log": {
+      "bytes": 6368,
+      "sha256": "6a9facdd00cd81366743ccb083a13cdc7e9766bc90e74bae8c9ac2609b5bd191"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/report.json": {
+      "bytes": 9884,
+      "sha256": "c76bc8d0d00b799928e65f8a61b758799f2412d077682ab2ef502fe012b0a0c7"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/foreground/script.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/0002a51c.asm": {
+      "bytes": 2063,
+      "sha256": "f1fbb2b5ca0986eab7342b4de592dacd214b64f0def95b9f5e8feb9005034281"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/0002a51c.bin": {
+      "bytes": 64,
+      "sha256": "942445a4a28827c4ba735261f5938f63608233341cdd0048818b0fafc49dc878"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/0002a51c.c": {
+      "bytes": 3813,
+      "sha256": "c8302501e3147367b303246c7d0aee9850a90c0b297a4b9f3de1d8d2e3eb33cd"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/0002a51c.objdump.log": {
+      "bytes": 826,
+      "sha256": "8df7db440c103063fb10356d95bf3d8e66cbe192a79ce52f0c1a1ca51316923f"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/0002bfc4.asm": {
+      "bytes": 1422,
+      "sha256": "15a9508a627d1baaf4e1657aea8f2d920b276103bdd6cb02485621612a0cf588"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/0002bfc4.bin": {
+      "bytes": 64,
+      "sha256": "2be959dad33f37b010b0a59d4e0987e5ff4daf6a14cc6ce6d7fac6aae79331e0"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/0002bfc4.c": {
+      "bytes": 955,
+      "sha256": "bf439b9256c37a8aff797e0b924129aaa8f673d1015bc800512656866ce08f88"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/0002bfc4.objdump.log": {
+      "bytes": 856,
+      "sha256": "cd256b669c1da26023321fa6054a1e7a7a0e9e5102f84d425e33497542e3e762"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/application.log": {
+      "bytes": 7295,
+      "sha256": "1bb8e8bb368ac4fe23b86dd2d63a94547814614cf8d2cc1d95d2c488ea6879b7"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/export.json": {
+      "bytes": 572,
+      "sha256": "1bdb97c4d15b0893330312cd18cc89f3d8c7b6907ed91af8ec00faf6d631768c"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/ghidra-job.json": {
+      "bytes": 3298,
+      "sha256": "80e96a6ac6ff95eb67eec574a01104186eec9cb6a3f819d47a5ee233cab58570"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/headless.log": {
+      "bytes": 6340,
+      "sha256": "34a13ad4d8a778716aa701d69a5007383d1c166f008b461e6731c89372fe70db"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/report.json": {
+      "bytes": 7899,
+      "sha256": "3466c03ed9ccdbdbc32ac1861af7a98e1f85a61de84e6b7dd208871858dc58c9"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/foreground-investigation/mcu-control/script.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/gui-final/checks.json": {
+      "bytes": 6911,
+      "sha256": "23e8a6ffe3f504f75fe40d95e23f769a29a343e6188e0f0caafcd91b1c58a111"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/gui-final/exit.png": {
+      "bytes": 2048,
+      "sha256": "fc4f917221be7a2a8bc1693072c32795693e81e12e9ea0839138b4551cb7ad5e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/gui-final/features.png": {
+      "bytes": 2272,
+      "sha256": "e6c385a3e85481e0e0476d9c34e9b803c5e447c863347fcedbed963766978dad"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/gui-final/gui.log": {
+      "bytes": 82,
+      "sha256": "55fdad406bc4cfbc2a5250575eb595078aaaab2cb3e29a317420d9cae5e7da0c"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/gui-final/report.json": {
+      "bytes": 994,
+      "sha256": "493e8e4659246b0b75c2d1b74904e9dd39dd612d3bdb6be24072c8b77f929e86"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/gui-final/scripts-scrolled.png": {
+      "bytes": 2394,
+      "sha256": "21c7f6a7115b227addb11acbf7b164db009f520885d75050202295121ef80c29"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/gui-final/scripts.png": {
+      "bytes": 2736,
+      "sha256": "5c9efbe31835276e38fb554c59816ffdc5fea81493b802272e99b59823faa709"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/input-final/checks.json": {
+      "bytes": 14899,
+      "sha256": "03583b936fa8d1720d50217c5bc9d72dfbaff958f7fc3afc9e0a4c5419cc0e29"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/input-final/input.log": {
+      "bytes": 89,
+      "sha256": "be956a36252adb27d211ae4f51ad9ea463f9cc31d3f815d68f892e815d680c4a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/input-final/report.json": {
+      "bytes": 997,
+      "sha256": "0f913e5202a2a4f23010fa0964b63135958c0703dd1d960ee032a3e5f9250ab8"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/jpeg-final.json": {
+      "bytes": 343,
+      "sha256": "920de4d811b49fc422f7ff557cb2568cd2e3cc1a2eeaf9676edd8457ab8cc91b"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/local-test-corrections/input-a/input.log": {
+      "bytes": 706,
+      "sha256": "ef24dcbd79cacaf4eb879b22487b2a878667d578d41f773d1d976484564bc7c8"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/local-test-corrections/input-a/report.json": {
+      "bytes": 994,
+      "sha256": "c3b63ba0877b9429ee6820e11e3476667edb4db9b730fcbcefa141e0058a69f7"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/local-test-corrections/native-final/clean-initial.log": {
+      "bytes": 1066,
+      "sha256": "99cf79e6cfaeec81be92824a30cfe747a50434c5fd74209fd73736fdeccb51c1"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/local-test-corrections/native-final/report.json": {
+      "bytes": 1663,
+      "sha256": "189e1f1e962e5ceffa0fe3252e9ed59eaf8c04c543bcd14fcc6827aacd0aabe0"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/main-loop/objdump.log": {
+      "bytes": 2872,
+      "sha256": "65c685943125f126270c42e023fe2bda6d612396260b6135872f5d78e1715505"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/main-loop/range.asm": {
+      "bytes": 2872,
+      "sha256": "65c685943125f126270c42e023fe2bda6d612396260b6135872f5d78e1715505"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/main-loop/range.bin": {
+      "bytes": 276,
+      "sha256": "3d0e5469b9d9d67aeb99da80b3d2a139d8114ec59a6c417a4b2c4205d53ce010"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/main-loop/report.json": {
+      "bytes": 5870,
+      "sha256": "6120780b6f32fb10f4fa293731fa8a7a0a592d4ba519dfbd3f8c2b80ec77a4b5"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-body-crc-initial.json": {
+      "bytes": 129449,
+      "sha256": "098b379386d8c68147b93fcac298701b2f4e5126442b667119b5c968dd3ff902"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-body-crc-initial.log": {
+      "bytes": 27,
+      "sha256": "6af116f9613be144afbb8774f4be95de1814d00e3b353cae0da9872df1e301ba"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-entry-initial.json": {
+      "bytes": 119889,
+      "sha256": "d483a55f53932a3a86cde0cbd492ea33a0294b79a584627cee1565dfef17a3a2"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-entry-initial.log": {
+      "bytes": 24,
+      "sha256": "a2eaacc3d53cc147e6f5118587459e682e9b441749641b80a18749baf34078a1"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-header-crc-initial.json": {
+      "bytes": 119896,
+      "sha256": "0fce59b2405e64ab9b6c299d4b7e9b89fe0c6c59c1802d5d8248c39cd02d038e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-header-crc-initial.log": {
+      "bytes": 29,
+      "sha256": "d655be7752c5d6ba311a41663b537081b97bdef7bc2db3330ddd0258f95cbb6f"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-image-initial.json": {
+      "bytes": 119890,
+      "sha256": "216661cf21169f62b7c1da80caa03e6b5f035db9ed202eeff9cea50badc3f723"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-image-initial.log": {
+      "bytes": 24,
+      "sha256": "221ee55bf828b68dbea319a8075bf20b70d87fcf339dee1b38124dd3bda8982e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-magic-initial.json": {
+      "bytes": 119891,
+      "sha256": "d81fc7e2f89173d458cdc71cfca613e225a75ff0925959ebfe7ec0c5416d54e6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-magic-initial.log": {
+      "bytes": 24,
+      "sha256": "b1bf62cd6ec9015755bd1037c455edae5a77bdda43dbb0f8cf3753660df55061"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-memory-initial.json": {
+      "bytes": 119891,
+      "sha256": "ed8f9b1ab8d86c54ce52e0be4bd38250d4a9b6767109bbbe388a7a506e8a79ab"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-memory-initial.log": {
+      "bytes": 25,
+      "sha256": "794ab3585ec0c33dfc9a72ea75eb32d534eb5d744b59b07650e269e289d7e9af"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-reloc-target-initial.json": {
+      "bytes": 129545,
+      "sha256": "4847dddb990ad23a780c5d32fc4712a105e79414b534729dad30537be83b9c2d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-reloc-target-initial.log": {
+      "bytes": 31,
+      "sha256": "a7ce036dfb924de16775819ceb29d24e57a85b289ed89c7608aa2e3e1ab32447"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-reloc-type-initial.json": {
+      "bytes": 129542,
+      "sha256": "cf59a791319366161a97171cf3e2f7da9dabd1c009e75ebb37b33fe40c1449dc"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-reloc-type-initial.log": {
+      "bytes": 29,
+      "sha256": "606c75d87a4fa83f831cceb198596e5fe968980d7929a9fb6f495c8d6074fdb6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-volume-initial.json": {
+      "bytes": 118432,
+      "sha256": "6f66664b0bfd2df176acc1d62da39e90f0d82f1200b13ab4a6a465d66f8ac368"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/bad-volume-initial.log": {
+      "bytes": 25,
+      "sha256": "d16aae457adeb7470e1e36ee0089415d1db45aa893fae2f7f359e1eef144d12a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/busy-initial.json": {
+      "bytes": 249724,
+      "sha256": "8c21ef82d9fdb4353478a8fdbb976c42e6989fd7962f3a6e34dcd1284d4e2774"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/busy-initial.log": {
+      "bytes": 19,
+      "sha256": "82912ceaeec3714b39b2895e45bffb74fc9a222a3a34097c6328b460fa7c224a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/chain-loop-initial.json": {
+      "bytes": 119706,
+      "sha256": "3892020e677d401fccf7dd1ec244cba44e0828def457f8117a69b77dd01c3809"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/chain-loop-initial.log": {
+      "bytes": 25,
+      "sha256": "f884de588b0673520ed49e075a6bde10daab03c50b34d95a7790a4ba1db5e5c3"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/clean-initial.json": {
+      "bytes": 248746,
+      "sha256": "0811ade0324b80deee40a0cb7910a57b313034e824caf85cb4b21f8f27633839"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/clean-initial.log": {
+      "bytes": 20,
+      "sha256": "2901c58fbeb075c6caad4a8d7987c0a7e2a8546e56afee5dac169fb833066990"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/clean-initial.panel.bin": {
+      "bytes": 44160,
+      "sha256": "70e1540b7763bc1a790035dc99208329bbbabcc3a0d32a69b9fc34f2a5751cce"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/clean-mode.json": {
+      "bytes": 248743,
+      "sha256": "bb3fed4365696dee57de04945f2cec5218b6da810f031d66afb619d689c11617"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/clean-mode.log": {
+      "bytes": 17,
+      "sha256": "c8127f79458e353f4ec458744b9dd564bea822b7735825b5ee6ef6720035ca63"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/clean-mode.panel.bin": {
+      "bytes": 44160,
+      "sha256": "70e1540b7763bc1a790035dc99208329bbbabcc3a0d32a69b9fc34f2a5751cce"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/clean-step.json": {
+      "bytes": 248744,
+      "sha256": "6a08362ee9e27ef821a04a2fd924a19663e53ea185833a6ab864a36996f19c0d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/clean-step.log": {
+      "bytes": 17,
+      "sha256": "b6aa17aa585c0dcc7da33afc4ec267931d5dbd44399d9604f7c1a0662091d748"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/clean-step.panel.bin": {
+      "bytes": 44160,
+      "sha256": "70e1540b7763bc1a790035dc99208329bbbabcc3a0d32a69b9fc34f2a5751cce"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/directory-loop-initial.json": {
+      "bytes": 124809,
+      "sha256": "e226e239df6fd7fd78db123a0db836164960daecd53a4e9b8a3970b99383094a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/directory-loop-initial.log": {
+      "bytes": 29,
+      "sha256": "ee9b1bfba0b97100f9f85a47b468c03c722664a4f95512e871cc2ec695eaeeea"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/duplicate-reloc-initial.json": {
+      "bytes": 129544,
+      "sha256": "ce02cbb585051f15ea377fb4eee7bb93c40b21ca14f269c17a0c388109b84c8e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/duplicate-reloc-initial.log": {
+      "bytes": 30,
+      "sha256": "a36f24c2250df59fb3aa8afee0b7f3846aa04e937001e108b41e12ce44308107"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/fat-conflict-initial.json": {
+      "bytes": 119707,
+      "sha256": "b1366d0ca4dc163eb1e9da0947a96acaad1d6a1271e574a9a05213ed593debb5"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/fat-conflict-initial.log": {
+      "bytes": 27,
+      "sha256": "7ded16527b1bf8321375629932d2824bfa5e7454343e880762b03ff2d03c5aa2"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/fat16-fragmented-initial.json": {
+      "bytes": 254511,
+      "sha256": "9b31142752b85c23c8ff04cf94a22464edda1d3737189b885ff5c0790615d3d1"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/fat16-fragmented-initial.log": {
+      "bytes": 31,
+      "sha256": "0cecba63c580a6bb4d8be5204d5cddf8d4ee5a9e1fd83dd73128994f59132260"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/fat16-mbr-initial.json": {
+      "bytes": 254709,
+      "sha256": "c1adb091e3eb1c5a31f5a02870525b8ab6a966227c10e1034a0124b814b41adc"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/fat16-mbr-initial.log": {
+      "bytes": 24,
+      "sha256": "96356c5c178903df7751a39361b5783d9ef17623bc7eeeb0ce32efc51d5b9e55"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/header-change-initial.json": {
+      "bytes": 129465,
+      "sha256": "2a60f6c72bf2ff13095d71aecc9b2299215304367b9fcb5175ae200680dcc248"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/header-change-initial.log": {
+      "bytes": 28,
+      "sha256": "af5f47a46946104f47a777d6085d62c81f7a5d7a36ceb24a38e459e6bbe5798f"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/heap-exhausted-initial.json": {
+      "bytes": 120074,
+      "sha256": "06a8369b84204c6846eced01da4e689cf829a95397917033d1f416e8b86def98"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/heap-exhausted-initial.log": {
+      "bytes": 29,
+      "sha256": "90cae05dbefea785bd2992a9fe90fec74c6b9651c5a72099553ebca3a216fcce"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/late-reject-initial.json": {
+      "bytes": 127659,
+      "sha256": "d2ac632827f45381a0965b83574f44976c79060def641abf7a3fe70d76cadeab"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/late-reject-initial.log": {
+      "bytes": 26,
+      "sha256": "b173983dbd76695246facbacd009c44352dfd0c07606e56cfae7efcc574dcd1b"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/long-chain-initial.json": {
+      "bytes": 119707,
+      "sha256": "6cdc009a40e14a237c00d95ac31108249c5f44ab835edb2f5d833cbf60a31112"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/long-chain-initial.log": {
+      "bytes": 25,
+      "sha256": "e981ab9f9032db687efc995dcadb1574637d6367b222ad25b4e6d6959e57389d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/missing-directory-initial.json": {
+      "bytes": 118807,
+      "sha256": "45b546ea8f5a39194c2d7dc64619af38d10ea8cd51c070574f5019d790e40939"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/missing-directory-initial.log": {
+      "bytes": 32,
+      "sha256": "d728e2b9505bf0156d5a99f710a0448aec63ac4235d24a691befd3cd9566f19e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/missing-initial.json": {
+      "bytes": 118979,
+      "sha256": "1a097d45cffc3f6a636d9e0247770d414d6519394b498f97a1f54abbe3c3e165"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/missing-initial.log": {
+      "bytes": 22,
+      "sha256": "2f2cd3a4f6b6c4df823604215827eadd9dd048b9ef179b7021ce4c72c3f74472"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/old-dumper-marker-initial.json": {
+      "bytes": 128840,
+      "sha256": "6ad47b700566a7b2c91ee1edcaec3e3b09dfa508bc5ed8ec24a4842be197240f"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/old-dumper-marker-initial.log": {
+      "bytes": 32,
+      "sha256": "0830933ca61e7bd9d00a9eece3bd7baf8dd73a01c2c40feb57cd9b29c4687b5b"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/ordinary-initial.json": {
+      "bytes": 127464,
+      "sha256": "0fe9bee60685ec03e768895adbe41138d9af244f13a06425ed6b125e0a332247"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/ordinary-initial.log": {
+      "bytes": 23,
+      "sha256": "d5927a2c8fc1cd50309b03dbb91e8989dc57e99af889883a9f90e64ce96230eb"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/payload-read-error-initial.json": {
+      "bytes": 120632,
+      "sha256": "e75345cc64a2ec7200301ececcd05c7ee388d594f13f4471deb0cbd7bf8ce13e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/payload-read-error-initial.log": {
+      "bytes": 33,
+      "sha256": "9d181ca358fcec3dcad93e9df6e2083cb892479652f5ceccf167a471161dc69e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/prior-allocation-initial.json": {
+      "bytes": 248831,
+      "sha256": "282904504fa4932bb4934f770736206dffbada0a881dc5c079faf536bfcebd9b"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/prior-allocation-initial.log": {
+      "bytes": 31,
+      "sha256": "ec9d53a51a005d769f425e939dfcd9b98e30f3f88d23bfe003b27ef7b54f2f1f"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/read-error-initial.json": {
+      "bytes": 118433,
+      "sha256": "54fa46ddf3a9c95e3f82ffca2cb30f36881b087080926ba2fc3f7d60a64c513e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/read-error-initial.log": {
+      "bytes": 25,
+      "sha256": "f9e3d202c7a64591394f96b0d9a31b167b5a1728bb75cef108daaa11ac3aea69"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/report.json": {
+      "bytes": 33052,
+      "sha256": "c385130791dc3e9419ca3b98c558935f9982f571edc67cddd7fb1705236254d8"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/truncated-initial.json": {
+      "bytes": 119890,
+      "sha256": "64b83a0838cec8242eef3ef77131388da82bc1cfe812418cc3ec483ecedc3330"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/truncated-initial.log": {
+      "bytes": 24,
+      "sha256": "758b7092314d78cabc4467d9703418930d5f5dc7b0b3634904b0bc68e0f66424"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/wrong-abi-initial.json": {
+      "bytes": 119890,
+      "sha256": "88d19f89f3128c15682018281a526e9c892bc92febed99a6ca2515ec9115ab8e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/wrong-abi-initial.log": {
+      "bytes": 24,
+      "sha256": "cc6f667ebffc7f2669d7e856ef8d7464836d40a32beea29e5029d7bd238e6928"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/wrong-firmware-initial.json": {
+      "bytes": 119895,
+      "sha256": "5923648bbdbd6e7202812ed7c0e5ce1cdd380ecc910433759d26aedcf2d7fe97"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/wrong-firmware-initial.log": {
+      "bytes": 29,
+      "sha256": "008c9a37158e830c8ab8dfc92a329c4166252698b376193c9c97903586d9cbbf"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/wrong-marker-initial.json": {
+      "bytes": 128834,
+      "sha256": "6acc19d119b58306cd78cc915bc4035f7cab46e062ce1574cb51f9de2bcbaa69"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/native-final-b/wrong-marker-initial.log": {
+      "bytes": 27,
+      "sha256": "d234d1efbe2b01c0364e252eb7bbba021ed4d24228247a8b61985591207983c4"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette-disasm/objdump.log": {
+      "bytes": 4339,
+      "sha256": "b33ed267387e36509873752d45c9c362dfe3da084edf9dda55d21a0c1f925bc8"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette-disasm/range.asm": {
+      "bytes": 4339,
+      "sha256": "b33ed267387e36509873752d45c9c362dfe3da084edf9dda55d21a0c1f925bc8"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette-disasm/range.bin": {
+      "bytes": 372,
+      "sha256": "3c15eb4ca543252db78d643915cc1adc835db8422356db1708b95837a1759e85"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette-disasm/report.json": {
+      "bytes": 5873,
+      "sha256": "fc84110c7b3dfe4c437b265379d69cfc14ec5cd29a258706cee9716a3c01cf68"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette-native.json": {
+      "bytes": 894,
+      "sha256": "db2dfcb900126caba41218275c185ab653ffa491539494b0fbcc31535406af8b"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/00013264.asm": {
+      "bytes": 1057,
+      "sha256": "e97200be71c930aaa9fbe8c84ab838b17c676eb6d4f86ca9595f96df17fb6fd5"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/00013264.bin": {
+      "bytes": 64,
+      "sha256": "8edbcd69a7eb80de72989f638ddb23eda4cdf94cbbe6879b1796bdacd1e6dad2"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/00013264.c": {
+      "bytes": 1308,
+      "sha256": "4b164a2116c075a0966b3c02bc06de556c41bdb1a3ee2101a5edbcde3f950d71"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/00013264.objdump.log": {
+      "bytes": 776,
+      "sha256": "8529c977ce59ecfda33ff4ba1febd31806fbfb9e79ea3a72fc3b4d77d1cab2ae"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/0006cdd0.asm": {
+      "bytes": 1540,
+      "sha256": "c2186aa0cf5429ffc3c3cb6b07908cf3b5e9aa70a67ca7bad27881fc21a02074"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/0006cdd0.bin": {
+      "bytes": 64,
+      "sha256": "da00177f46ea7d8b8ef47e185ff25263bae41ffb6d2e700433e2123efa70f5f1"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/0006cdd0.c": {
+      "bytes": 4631,
+      "sha256": "23fe4aeefe653dc69741b533d98a772a1056322ddfebe8c29aa0b3f7f437b4f9"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/0006cdd0.objdump.log": {
+      "bytes": 849,
+      "sha256": "13c276fb299b72ba5eff20b1c3e0f47bc7afe68ac3394f5750a098885f07b7bb"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/0009d1f4.asm": {
+      "bytes": 439,
+      "sha256": "b58c27412e6438673373f5a99d8811340fb75667d0e3c0cae1f34ec984f3fc97"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/0009d1f4.bin": {
+      "bytes": 64,
+      "sha256": "ad7cdfe2d5cd9e5a11ece69a82dbf4953bdac96036fb6ad15c79d8be77a0c741"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/0009d1f4.c": {
+      "bytes": 315,
+      "sha256": "ed8e7bab0c5429cd63fe215cc5b39c965a73eaf151057ed0565a97d89d5249cc"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/0009d1f4.objdump.log": {
+      "bytes": 828,
+      "sha256": "e8ee1e0e07e6ddcbbf5085efdb33d7c4544a3e2f7dbd1b7d4c4c03744c9bebc6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/application.log": {
+      "bytes": 7297,
+      "sha256": "f2ca465f2c406f840794b2521a09ec783729c711e260eaa21ae37008aed3612c"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/export.json": {
+      "bytes": 707,
+      "sha256": "ead181a12371bcd6cc39e8552f09de0298c46dfd50ef1b31048da2595ef7a29b"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/ghidra-job.json": {
+      "bytes": 3302,
+      "sha256": "ef62f4c9980c8c4f5829bedf5213987ffffb0591436d2d63a05edb818a24bee4"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/headless.log": {
+      "bytes": 6342,
+      "sha256": "20c6b42877d09ddd41875585f983ba054dea441a4dfc3315bdc0bfe33289012d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/report.json": {
+      "bytes": 8548,
+      "sha256": "cec431f7439c524bace355ab40a54f941bc9fdf6ba95f17f6e3c013a99c9f87a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/palette/script.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/patch-final.json": {
+      "bytes": 2532,
+      "sha256": "f96f1e01b0cf34b2753c7c6df3a1ad5c662d9d75128088ce929dd893682ad160"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/previous-camera-failure.json": {
+      "bytes": 1891,
+      "sha256": "cac634206401acb3e840489d8b7e30ee364c2da7f21bb6989a9f4af52e6591d5"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/previous-investigation/EXS-HARNESS-ISSUES-AND-LIMITATIONS.md": {
+      "bytes": 10663,
+      "sha256": "1ff4589b6d4829851c0dee7b936ef0d72fba2d388455a0146ba5d139fd57d8ab"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/previous-investigation/baseline-runtime-v2.json": {
+      "bytes": 2327,
+      "sha256": "cf941f6f3470a7f2a27e017e4e334483ff4eda1d7715c2120a2822053c596fd8"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/previous-investigation/baseline-runtime.json": {
+      "bytes": 2317,
+      "sha256": "5aadd5745f54e23a9946721e0b86a2a7c036b591be44ecf2c878c4724c04359a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/previous-investigation/block-observer-after-translation.log": {
+      "bytes": 6303,
+      "sha256": "27a5c8530536f331f1322a2bc69571b988ff815e1a21cacd813f624f6aa50b78"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/previous-investigation/failure-runtime-probe.json": {
+      "bytes": 142765,
+      "sha256": "70bfec4f66d4bf76868a9908fcfdf819e066dce90ab34ce63d06d4695393d9c4"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/previous-investigation/probe_runtime.py": {
+      "bytes": 5635,
+      "sha256": "23a63bc8357fcaebd009c5787ae15102504da2f287d5233ecd92247fa7717057"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/previous-investigation/successor-runtime-a.json": {
+      "bytes": 6687,
+      "sha256": "8e8016cd46f7b4c6e03a722a487fa4ebf379e017bd0c330e6db270babe4d05f4"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/repaint-final/checks.json": {
+      "bytes": 62417,
+      "sha256": "81b0a55896f84d743a7d30ce3d9e35c5d7085d7cdbf5ec73d419ca1017ef84c4"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/repaint-final/repaint.log": {
+      "bytes": 61,
+      "sha256": "971f672be3107d5545f26e753df724b6019cd8343c04447d7464b6e716236434"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/repaint-final/report.json": {
+      "bytes": 894,
+      "sha256": "f66595959f14ba5e093fdabcec3eedfd5a4095a9f2f9b0b89d0adaff0f50a252"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/responsive-final/checks.json": {
+      "bytes": 12462,
+      "sha256": "94735b2754ce4b2d4375400224ae1f8b3e516172dca85c9f1b1681c60a95588f"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/responsive-final/report.json": {
+      "bytes": 1012,
+      "sha256": "02eb4e46415e7a7c3ca3477967f1e16f5e0d26f4027665781b370fbc0b9f4e00"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/responsive-final/responsive.log": {
+      "bytes": 66,
+      "sha256": "e60594534ac619cc2974d2c09d263cbbe7fc43e316cdc88956e73133f0cfc4f9"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/updater-final/checks.json": {
+      "bytes": 16603,
+      "sha256": "d20724933465f6491e3715323afbb8aecc8e590a80e9d8f3dd71ce13892c69c9"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/updater-final/report.json": {
+      "bytes": 884,
+      "sha256": "a8b77165daeb0534851e522cee3fc0d5a96259b512233b43c87a09e460ece797"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/firmware/updater-final/updater.log": {
+      "bytes": 141,
+      "sha256": "87292a83ad2b34af171475d9a48a7de0cd8de013cad4f0cac9674940c2750663"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/evidence/public-source-reproduction.json": {
+      "bytes": 388,
+      "sha256": "176668f79a3bfa80070d8077ea1a8f15d99553fa0c63054dcacfa3a275fc1777"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/patch-map.json": {
+      "bytes": 9603,
+      "sha256": "5ed50d150d97230655fd89f9794b903eccdc56db46bc760662b036693f28b158"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/provenance/copied-inputs.json": {
+      "bytes": 84751,
+      "sha256": "08256125e57381f340e8978e3b2c03f8e0689cdc241c6fd4d4a6d36fd0007ff0"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/provenance/core-MANIFEST.json": {
+      "bytes": 9369,
+      "sha256": "72e02529fc9843429cf5099a4f2d9ace8c6e657919ce9f21eb9cc18d0ab216e8"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/provenance/core-release.json": {
+      "bytes": 5307,
+      "sha256": "d8dbb931657c2339b8237357fb97602ddb72b3f96fb64e9b3ad855e0b610e28d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/provenance/firmware-MANIFEST.json": {
+      "bytes": 44796,
+      "sha256": "7c1c7b748b517284031244c43550536c81d0472144d981c6212c86b1a02f96bb"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/provenance/firmware-release.json": {
+      "bytes": 6178,
+      "sha256": "df8eb1d6f970f779e62ceb706e98ccefd7cd06d084948f16c7eae262e5b49cdc"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/release.json": {
+      "bytes": 1499,
+      "sha256": "1d2e80c5e6e7360857c870840c80ec79e1487f973de60d41f2c351afbd6147d6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/core-v0.2.2/README.md": {
+      "bytes": 2762,
+      "sha256": "7216ba744db6502bb715bef51ac6d4a4ae0252b68bd5091153fd39c06b09a3e1"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/core-v0.2.2/build_core.py": {
+      "bytes": 2414,
+      "sha256": "48f3939ea200a1de3ecd762bebcd670691cf2c4d93442e3aea6ca80c1652e0e6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/core-v0.2.2/catalog.c": {
+      "bytes": 7054,
+      "sha256": "4cc9ff273e9c99d64cb69fd4aeb853212f8eab71a2159b1fedc3cfa7bf8ece57"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/core-v0.2.2/catalog.h": {
+      "bytes": 410,
+      "sha256": "9f48939872ad1a3de6b91f3db324044c20231270555be8c6ed23359c922ef7ae"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/core-v0.2.2/core.c": {
+      "bytes": 8765,
+      "sha256": "7257e0d8fa37f7b2cd0601cb8158e8f0c2f872ea933815a371a7e50d6d06e849"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/core-v0.2.2/core.ld": {
+      "bytes": 492,
+      "sha256": "de18bd7f9d8cec3f3d6890df63401a5189f3028e0f101a1d21c695a513cb5a5e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/core-v0.2.2/make_font.py": {
+      "bytes": 1414,
+      "sha256": "613ea0e11cb4d1005a3aa6da1789a3ef6921cc6482961877caece67009abf281"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/README.md": {
+      "bytes": 5803,
+      "sha256": "da108d05e60a5467291e38805e250131c02e303b22e7ffc0e1dde970126db8e8"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/TESTING.md": {
+      "bytes": 1993,
+      "sha256": "5185ca6ae625213b5e6aa8bf17a017819fcc6d1032edbd2f9289dddc6428b2a0"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/abi.h": {
+      "bytes": 1085,
+      "sha256": "d167dd5482f467698f72aaf4506abce7aba9a76a7feaaec0634ca9aebe4db989"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/audit_patch.py": {
+      "bytes": 9947,
+      "sha256": "33cddc15cb0478ad5898bb49e1155f22985bbe93bb377586a079a6f8eab4aaf6"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/audit_updater.py": {
+      "bytes": 6042,
+      "sha256": "13010e385cf486d9e84d209ea028bdfc5d3397ca0ddd0498fdcee65b5115c9ec"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/bridge.h": {
+      "bytes": 2580,
+      "sha256": "7edb3f713c78964bf22929b04dc2b9211887132ba2079814a0cc08f56f19e474"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/bridge.ld": {
+      "bytes": 487,
+      "sha256": "41605d887261ca9052bf87affa94a1672f57bc4d044ed661a7eb8ad0b867711e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/build.py": {
+      "bytes": 5730,
+      "sha256": "2e63ac5776b92b4f60a5fb4a796ec7545af087d6bba3a4a8a9971c61bbc713cd"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/candidate.py": {
+      "bytes": 6923,
+      "sha256": "dfb287a1e1dea486c3fe2cddf91732bdad69a2bd93c7a39a5bae32820600a985"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/fat.c": {
+      "bytes": 5411,
+      "sha256": "9e205a06e1d31de0af66e921e9221f6fa0073e459f64d67319d15b1ccd468b54"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/hooks.c": {
+      "bytes": 5909,
+      "sha256": "0a4d40abda34e81c64ab4e1215941c5412dc35abe27d206065e176f7e2bfd5fc"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/loader.c": {
+      "bytes": 7154,
+      "sha256": "d8254bd4e77f4877ee6bb3969412cd1986cc75a7cf5e80a4d158737192fe6003"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/package_release.py": {
+      "bytes": 14345,
+      "sha256": "59b99bd056b5806835d0f2af844faaddaec79156cb22a16de7c135a13aa2cd45"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/preview.py": {
+      "bytes": 1008,
+      "sha256": "19ab0538f91e65699f0744b4c98d0e5cfa8b136ca89d28216874c278ca0a30ab"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/repaint.S": {
+      "bytes": 465,
+      "sha256": "6af79844c479e1d6b7a3e3789593285f08f9372f339748d6cfad6c644d76071e"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/sector.S": {
+      "bytes": 759,
+      "sha256": "25fd8d71be5e9f4f7d324a6142c13e35477b28096bd4b8e06b45285b0978a926"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/trigger.py": {
+      "bytes": 1641,
+      "sha256": "43f3dfcbb0243c8ccf444b80de756d374d1e409c72bd823135c15688be87da37"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/verify_flow.py": {
+      "bytes": 1651,
+      "sha256": "1f49d8e0c0b6d807631f2cb24940a5e486e905f780afe0ac4c56abe346d08acf"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/verify_gui.py": {
+      "bytes": 18190,
+      "sha256": "99d8d06a7738e921112b83a700f7295e637f2932449fc05971abd84467dc9d27"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/verify_input.py": {
+      "bytes": 8070,
+      "sha256": "e61a91227c3ee4c6ec5f7b3e1adb472d2c7fb77933739b3afe61dc3b4a6e8a6a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/verify_native.py": {
+      "bytes": 18605,
+      "sha256": "0a792155e64ae3675410e0cc309ca1240b2d801e02b55cd2032013b5c774f11d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/verify_package.py": {
+      "bytes": 2204,
+      "sha256": "f4dcfc257c7e2f0523fd9b50d7f764b4a63ce1e53d02c3f1dbd0fcba09e44a69"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/verify_repaint.py": {
+      "bytes": 3038,
+      "sha256": "9c1c3800ec5cffdb8d4fbfa4a34c49dc071d571d263ab2f76ba7a1881b5dfe09"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/verify_responsive.py": {
+      "bytes": 7022,
+      "sha256": "ba10442b8579cbebe33f95ea2df1e1a94be8c5272e374119e6106bd318783878"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/fw-v1.4.2/verify_updater.py": {
+      "bytes": 3120,
+      "sha256": "3c792e469b503bb87a1851f12d30e77f76126dbba01e22313dd83fa77af5edfd"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/candidate.py": {
+      "bytes": 6923,
+      "sha256": "dfb287a1e1dea486c3fe2cddf91732bdad69a2bd93c7a39a5bae32820600a985"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/package_core.py": {
+      "bytes": 6397,
+      "sha256": "9d77d80bc56e157808adbcc0401000393884481bf7cb4421e946c1a655d5e6dc"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/preview.py": {
+      "bytes": 1008,
+      "sha256": "19ab0538f91e65699f0744b4c98d0e5cfa8b136ca89d28216874c278ca0a30ab"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/trigger.py": {
+      "bytes": 1641,
+      "sha256": "43f3dfcbb0243c8ccf444b80de756d374d1e409c72bd823135c15688be87da37"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/verify_delta.py": {
+      "bytes": 3418,
+      "sha256": "8ac8957243cb919e0b79486ac473ec0278e4d67c5939b281289235494eec324d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/verify_gui.py": {
+      "bytes": 18284,
+      "sha256": "1ba07cecc1a688527fca5d7748223110870bf7c5539da2b4131128983aac725a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/verify_input.py": {
+      "bytes": 8591,
+      "sha256": "80485e215ad50f3563bdf653283d537e4e9ab4c411ee1c521f9e3bdee8b75aa0"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/verify_native.py": {
+      "bytes": 18605,
+      "sha256": "0a792155e64ae3675410e0cc309ca1240b2d801e02b55cd2032013b5c774f11d"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/verify_package.py": {
+      "bytes": 2204,
+      "sha256": "f4dcfc257c7e2f0523fd9b50d7f764b4a63ce1e53d02c3f1dbd0fcba09e44a69"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/verify_repaint.py": {
+      "bytes": 3038,
+      "sha256": "9c1c3800ec5cffdb8d4fbfa4a34c49dc071d571d263ab2f76ba7a1881b5dfe09"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/source/validation/verify_responsive.py": {
+      "bytes": 7022,
+      "sha256": "8cde0242adef781033ce4941e93231cb2730d3fd95c19ea8828300465a50e3a9"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/tools/rebuild.py": {
+      "bytes": 3163,
+      "sha256": "1cd79cddfb9ef166fc054419857a26843ff9a322022844d97ba620aee434ff63"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/tools/verify_package.py": {
+      "bytes": 2204,
+      "sha256": "f4dcfc257c7e2f0523fd9b50d7f764b4a63ce1e53d02c3f1dbd0fcba09e44a69"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/trigger/P7100009.JPG": {
+      "bytes": 372037,
+      "sha256": "f63e594584d5327bd8c2ddf24d901fea4486071201d5f08edaa865d733c1c85b"
+    },
+    "versions/v0.1.1/core/MANIFEST.json": {
+      "bytes": 5361,
+      "sha256": "fa911b3a0dc161e982bf39e9cda2c3a06d19c4557077d02c3967e28becc761cc"
+    },
+    "versions/v0.1.1/core/README.md": {
+      "bytes": 4629,
+      "sha256": "368319a42520ec8a21933d2976ff59fee9f7eb05a99b875c6a9567c3ff40bfe7"
     },
     "versions/v0.1.1/core/build/build.json": {
       "bytes": 6472,
@@ -844,6 +2064,10 @@
       "bytes": 3808,
       "sha256": "eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29"
     },
+    "versions/v0.1.1/core/evidence/V1-camera-observation.json": {
+      "bytes": 2543,
+      "sha256": "c28411aaf76159e4a948256cff788fdf7589c9479943f5ea3a448b716b1ea990"
+    },
     "versions/v0.1.1/core/evidence/core-audit.json": {
       "bytes": 1355,
       "sha256": "3e7d52a6bd4cd3ce5cae48fcc618ccfb89b8035f14def3a52bcaa9c8a135ca85"
@@ -876,18 +2100,6 @@
       "bytes": 380,
       "sha256": "5a7d8589f155bdbcf2be48582c6852e548471678b957348927261dc62724f022"
     },
-    "versions/v0.1.1/core/evidence/V1-camera-observation.json": {
-      "bytes": 2543,
-      "sha256": "c28411aaf76159e4a948256cff788fdf7589c9479943f5ea3a448b716b1ea990"
-    },
-    "versions/v0.1.1/core/MANIFEST.json": {
-      "bytes": 5361,
-      "sha256": "fa911b3a0dc161e982bf39e9cda2c3a06d19c4557077d02c3967e28becc761cc"
-    },
-    "versions/v0.1.1/core/README.md": {
-      "bytes": 4629,
-      "sha256": "368319a42520ec8a21933d2976ff59fee9f7eb05a99b875c6a9567c3ff40bfe7"
-    },
     "versions/v0.1.1/core/release.json": {
       "bytes": 1535,
       "sha256": "54d22a82eacec2fe659c4e8b6db5d2d610302239f5620de6ab49658b662c4d76"
@@ -903,10 +2115,6 @@
     "versions/v0.1.1/core/source/candidate.py": {
       "bytes": 6615,
       "sha256": "8598e9d4b8dbaf700e200e4d8e1dd0f94cf71370868fd6790e47fbc4263a113a"
-    },
-    "versions/v0.1.1/core/source/core/core.ld": {
-      "bytes": 475,
-      "sha256": "efd8cc294711dca3370095296a482108ae97574f8c19114f2a37e2597f8d10df"
     },
     "versions/v0.1.1/core/source/core-v0.1.1/audit_core.py": {
       "bytes": 3809,
@@ -932,6 +2140,10 @@
       "bytes": 10471,
       "sha256": "a2fd67c297938a8d3e157a527d650c036b74c55503a0e8f95caed75605266e16"
     },
+    "versions/v0.1.1/core/source/core/core.ld": {
+      "bytes": 475,
+      "sha256": "efd8cc294711dca3370095296a482108ae97574f8c19114f2a37e2597f8d10df"
+    },
     "versions/v0.1.1/core/source/trigger.py": {
       "bytes": 1605,
       "sha256": "26a34c0411d3baa56b98644976d6e2e3b1623801cb8e206d3ee933bc1e9f4689"
@@ -943,6 +2155,26 @@
     "versions/v0.1.1/core/tools/verify_release.py": {
       "bytes": 1704,
       "sha256": "0cafdd6d48b8746fe8ffec8925eca0441b1f1ed41bec9952c55bf0496d8fea22"
+    },
+    "versions/v0.1.1/loader/ENGINEERING.md": {
+      "bytes": 9580,
+      "sha256": "eabc3207b07862cdab8316591ec072af7e3be5257fe5923792cf2c86bce92e67"
+    },
+    "versions/v0.1.1/loader/Firmware/firmware.bin": {
+      "bytes": 950156,
+      "sha256": "ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974"
+    },
+    "versions/v0.1.1/loader/MANIFEST.json": {
+      "bytes": 21331,
+      "sha256": "7a30dba08d3e10a34952f2809fe07f72bea7e26f80303404d0c67395a5a75514"
+    },
+    "versions/v0.1.1/loader/README.md": {
+      "bytes": 2644,
+      "sha256": "73f9a62ccde3966adf3359899e224c0275e51027e9f148ce74e38f5aadba6550"
+    },
+    "versions/v0.1.1/loader/TESTING.md": {
+      "bytes": 3831,
+      "sha256": "cae0e1cdfa9dd43c1b75eddf1b2cb506d48cf6b8d3828ea8d7025f4cef6975a2"
     },
     "versions/v0.1.1/loader/build/bridge.asm": {
       "bytes": 70116,
@@ -1031,10 +2263,6 @@
     "versions/v0.1.1/loader/card/EXSPARK/CORE/CORE.BIN": {
       "bytes": 1768,
       "sha256": "2420af4f0e0c640bbea7e8054dd08cf54105c8ffae02f03b80ab18ba14f7ffe1"
-    },
-    "versions/v0.1.1/loader/ENGINEERING.md": {
-      "bytes": 9580,
-      "sha256": "eabc3207b07862cdab8316591ec072af7e3be5257fe5923792cf2c86bce92e67"
     },
     "versions/v0.1.1/loader/evidence/native-v1-final/bad-body-crc-initial.json": {
       "bytes": 121984,
@@ -1352,21 +2580,9 @@
       "bytes": 133088,
       "sha256": "efffa9620e2ca0663538f4abe85a7b6f5b4aafafd04eabab63d9238c96101f02"
     },
-    "versions/v0.1.1/loader/Firmware/firmware.bin": {
-      "bytes": 950156,
-      "sha256": "ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974"
-    },
-    "versions/v0.1.1/loader/MANIFEST.json": {
-      "bytes": 21331,
-      "sha256": "7a30dba08d3e10a34952f2809fe07f72bea7e26f80303404d0c67395a5a75514"
-    },
     "versions/v0.1.1/loader/patch-map.json": {
       "bytes": 9061,
       "sha256": "8f2f3d2247f749e8d9fec3f910f6df3b44019e12aaab10534fa5b8fbe07ef952"
-    },
-    "versions/v0.1.1/loader/README.md": {
-      "bytes": 2644,
-      "sha256": "73f9a62ccde3966adf3359899e224c0275e51027e9f148ce74e38f5aadba6550"
     },
     "versions/v0.1.1/loader/release.json": {
       "bytes": 3236,
@@ -1468,10 +2684,6 @@
       "bytes": 950156,
       "sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8"
     },
-    "versions/v0.1.1/loader/TESTING.md": {
-      "bytes": 3831,
-      "sha256": "cae0e1cdfa9dd43c1b75eddf1b2cb506d48cf6b8d3828ea8d7025f4cef6975a2"
-    },
     "versions/v0.1.1/loader/tools/verify_release.py": {
       "bytes": 1704,
       "sha256": "0cafdd6d48b8746fe8ffec8925eca0441b1f1ed41bec9952c55bf0496d8fea22"
@@ -1479,13 +2691,11 @@
     "versions/v0.1.1/loader/trigger/P7100009.JPG": {
       "bytes": 372037,
       "sha256": "f63e594584d5327bd8c2ddf24d901fea4486071201d5f08edaa865d733c1c85b"
-    },
-    "docs/NOR_FINDINGS.md": {
-      "bytes": 2755,
-      "sha256": "bd50a3ec6a6b88958778044de16e9feb4b90d1e4ed6f73cc8636440efbfe9a94"
     }
   },
-  "firmware_version": "1.3.1",
-  "core_version": "0.1.1",
-  "legacy_dumper_version": "0.1"
+  "firmware_version": "1.4.2",
+  "core_version": "0.2.2",
+  "legacy_dumper_version": "0.1",
+  "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "core_sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d"
 }

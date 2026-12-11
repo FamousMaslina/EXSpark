@@ -1,0 +1,23 @@
+
+D:\Tudi\Proiecte\c2proj\c2-exspark-loader\work-v0.2.2\foreground\000a3cc8.bin:     file format binary
+
+
+Disassembly of section .data:
+
+000a3cc8 <.data>:
+   a3cc8:	9d e3 bf a0 	save  %sp, -96, %sp
+   a3ccc:	05 00 5f c1 	sethi  %hi(0x17f0400), %g2
+   a3cd0:	da 08 a3 8c 	ldub  [ %g2 + 0x38c ], %o5	! 0x17f078c
+   a3cd4:	80 a3 40 00 	cmp  %o5, %g0
+   a3cd8:	12 80 00 06 	bne  0xa3cf0
+   a3cdc:	01 00 00 00 	nop 
+   a3ce0:	29 00 5f c1 	sethi  %hi(0x17f0400), %l4
+   a3ce4:	c0 2d 23 c9 	clrb  [ %l4 + 0x3c9 ]	! 0x17f07c9
+   a3ce8:	10 80 01 4d 	b  0xa421c
+   a3cec:	01 00 00 00 	nop 
+   a3cf0:	05 00 5f c1 	sethi  %hi(0x17f0400), %g2
+   a3cf4:	d8 08 a3 c9 	ldub  [ %g2 + 0x3c9 ], %o4	! 0x17f07c9
+   a3cf8:	80 a3 20 01 	cmp  %o4, 1
+   a3cfc:	12 80 00 63 	bne  0xa3e88
+   a3d00:	01 00 00 00 	nop 
+   a3d04:	05 00 5f 76 	sethi  %hi(0x17dd800), %g2

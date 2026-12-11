@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "events": [
+    "0x68f14",
+    "0x6f390",
+    "0x9f8c0"
+  ],
+  "stock_name_restored": true,
+  "loader_did_not_run_before_JPEG_launch": true,
+  "scope": "Native unchanged caller, rejection branches and name copy. Stock display setup substituted; stops before ASIC JPEG launch. No camera rendering claim."
+}

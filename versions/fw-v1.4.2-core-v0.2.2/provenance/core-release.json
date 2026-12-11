@@ -1,0 +1,132 @@
+{
+  "firmware_version": "1.4.2",
+  "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "core_version": "0.2.2",
+  "core_sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d",
+  "interface_ABI": 1,
+  "validation": "offline checked; Core V0.2.2 camera retest pending",
+  "name": "EXSPARK-CORE-V0.2.2",
+  "date": "2026-12-10",
+  "status": "offline-validated Core-only direction correction; camera retest pending",
+  "firmware_distributed": false,
+  "firmware_change": false,
+  "firmware_flash_required": false,
+  "install": "With camera off replace EXSPARK/CORE/CORE.BIN, then power cycle",
+  "physical_MCU_keys": {
+    "LEFT": 4,
+    "RIGHT": 3
+  },
+  "mapping_basis": "Existing firmware translates E3 to EXS_LEFT and E4 to EXS_RIGHT; camera reports GUI directions inverted. Core reverses category comparison.",
+  "right_categories": [
+    "SCRIPTS",
+    "FEATURES",
+    "EXIT",
+    "SCRIPTS"
+  ],
+  "left_categories": [
+    "SCRIPTS",
+    "EXIT",
+    "FEATURES",
+    "SCRIPTS"
+  ],
+  "core_file_bytes": 9168,
+  "core_image_bytes": 7352,
+  "core_memory_bytes": 19800,
+  "core_changed_file_bytes": 10,
+  "repeat_build_identical": true,
+  "reports": {
+    "GUI": {
+      "path": "evidence/gui-final/checks.json",
+      "sha256": "eb35a3be82d470b9f85fde36be2c613647202c0deb692b2b710453bb908081e8"
+    },
+    "input": {
+      "path": "evidence/input-final-b/checks.json",
+      "sha256": "8c808ed1ba81e4bf803d261b67676d2f0eef04f3b9a152b68a2e5bac4a32ecce"
+    },
+    "responsive": {
+      "path": "evidence/responsive-final/checks.json",
+      "sha256": "29b793dffaa44e4de685615b4a7172ef2c0be0f1a78c4473040a05c5c7975cb4"
+    },
+    "repaint": {
+      "path": "evidence/repaint-final/checks.json",
+      "sha256": "6d9ddb74b4947534704127f98ad56208dad7d5acef700e2f604523ec657e5114"
+    },
+    "delta": {
+      "path": "evidence/core-delta.json",
+      "sha256": "7561fa517dd5bd3fe8efdd8a60093f99b6b8813737e5c40ccd589c26f80b0bd7"
+    }
+  },
+  "preservation_before_and_after": {
+    "earlier": {
+      "v141_failed_baseline": {
+        "status": "passed",
+        "files": 482,
+        "handoff_sha256": "b3be162df041390e81cc324bce72ccc71acd4c0d3a2b69bd3827ae9ea110be50",
+        "archive_sha256": "88f44bf17ca0846e30c7493cbe5f3521c4c6cf049861623cad84e109f1fe34ec"
+      },
+      "v14_failed_baseline": {
+        "status": "passed",
+        "files": 965,
+        "handoff_sha256": "6ebca0113872d0c1c334fca40ed1dd1bf39c89d6ca111f15c206510791fbdec1",
+        "archive_sha256": "f9014285dcb3f8858ceb7a1e915361607fc07597a0c345bd4cf505cd3ee74e84"
+      },
+      "firmware_v131": {
+        "status": "passed",
+        "files": 288,
+        "handoff_sha256": "307edfe77dd372291fda1b6db254c195b58c20a213a452fd5314a6a36afdf004",
+        "archive_sha256": "87516386a034a22d3954b6d7cf4ba145f95022992c2536e4afc49d87aac214c7"
+      },
+      "core_v011": {
+        "status": "passed",
+        "files": 127,
+        "handoff_sha256": "07ef834af42bd806334992c13f579ca9f50d7b0f49d77282ca92a2eab9c34feb",
+        "archive_sha256": "d975e7085934cd2203ce435f3db9f513cf8e164baee281cdb31e224ae1a57369"
+      },
+      "chunked": {
+        "status": "passed",
+        "original_files": 506,
+        "manifest_sha256": "c3476e602c6c3b5fbb92af2fb734cf3696201dc692a9ef0f59144ee228f62013",
+        "handoff_sha256": "d30a702afc51fc2dca9fc2d71653083bdaed3baf3050cad9415255b29038c15f",
+        "archive_sha256": "8b3fad37c0914b760e6b83d006c91d3147eb91fdf88e0dd865f749ec302751a1"
+      },
+      "earlier": {
+        "status": "passed",
+        "second_original_files": 261,
+        "second_handoff_sha256": "47548940d66f4a68f7cbd948028ad32a9e1e774caa42475434fb2d0eb47345e6",
+        "second_manifest_sha256": "1d7d79ddefe1cb0ec0618c2a4cb588ede7f87ea19d0ee0ffc5bd398dc5c06f0b",
+        "original_files": 695,
+        "snapshots": {
+          "first fw-exspark revision": {
+            "manifest_sha256": "1ceb168bc9c499a25e67626452fed18cce6564951742892e9566e470f00deb2c"
+          },
+          "the first test": {
+            "manifest_sha256": "fe1f4b052ba128e74fbee66508457e90c3929613f13fab3a689da4abce74789f"
+          }
+        },
+        "handoff_sha256": "4e0794cfccfcbb101f25411e7098272b3009bcee0200e8e80aff1f2e7c9bab70"
+      },
+      "harnesses": {
+        "exsharness": {
+          "manifest_sha256": "c603831decd9e5e37697812263568a4ed7c747d69b56a2b2b76431c6c8ab73e2",
+          "files": 18
+        },
+        "exsharness-full": {
+          "manifest_sha256": "a00ba6c640a83f171d0ac105c81de503d0ab5a1f0b65f3c6abc3b37edbebe667",
+          "files": 38
+        }
+      }
+    },
+    "v142": {
+      "status": "passed",
+      "files": 489,
+      "handoff_sha256": "d44df1ecf465bc46afc29d52e47f638e044c710d5638087fc8502d16d0f9c8d1",
+      "archive_sha256": "250c4326442662a8c38cd345f8839a8bbb1af250099e3e038ad693f00f353a25"
+    }
+  },
+  "camera_observation": "Previous Core V0.2.1 accepted with GUI horizontal directions inverted; no Core V0.2.2 camera test yet",
+  "harness_versions": {
+    "Standard": "1.3",
+    "Full": "3.3"
+  },
+  "limits": "Synthetic MCU/card and drawing fixtures; no new timed camera observation or binary physical key capture."
+}
