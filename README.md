@@ -49,7 +49,13 @@ versions are tracked independently.
 
 > [!WARNING]
 > **First installation or upgrading older firmware requires Firmware V1.4.2.**
-> Reversibility (restoring the original firmware) **has not been tested on real hardware**.
+> Returning to the original Olympus Global v973u-75 firmware **has been tested
+> successfully on the owner's physical C-2** (12 December 2026).
+
+To return to stock, use the
+[original Olympus Global v973u-75 firmware](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>)
+with the camera's normal updater. This hardware-tested rollback requires a camera
+that can reach the updater; forced recovery remains unverified.
 
 If Firmware V1.4.2 is already installed, switch the camera off, replace only
 `EXSPARK/CORE/CORE.BIN` and restart. **No firmware flash is needed for this Core update.**
