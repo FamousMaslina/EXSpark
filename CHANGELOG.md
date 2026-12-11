@@ -6,7 +6,7 @@
 - Keep menu layout, rendering and file-list policy in the SmartMedia Core; checkmarks are RAM-only and do not execute scripts or features.
 - Firmware V1.4.2 preserves successful MCU receive status and completes the stock message path after GUI-owned buttons, correcting the earlier GUI input hang.
 - Core V0.2.2 corrects physical LEFT/RIGHT category navigation without another firmware flash. Its compiled delta from V0.2.1 is 10 bytes including the label and CRC fields.
-- Camera observation: Firmware V1.4.2 / Core V0.2.1 works, with GUI horizontal directions inverted. Core V0.2.2 passes offline checks; camera retest pending.
+- Camera observation: on 11 December 2026 the owner confirmed Core V0.2.2 works perfectly and its GUI buttons are correct with Firmware V1.4.2. Exact timing, mode-by-mode traces and physical restoration are not claimed.
 - Preserve stock updater/dependencies, DPOF reader, original header fields and ABI 1. DPOF saving remains disabled.
 - Include exact component hashes, source, patch maps, reproduction tools, offline results and separate camera observations. Historical release folders remain unchanged.
 

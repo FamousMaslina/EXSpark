@@ -129,6 +129,10 @@
       "bytes": 1082,
       "sha256": "90f8e3e4fff795c3800ab7c5b63d1a31d3236381e6a290cf03140ff309c5896a"
     },
+    "camera-observations/fw-v1.4.2-core-v0.2.2-observation-2026-12-11.json": {
+      "bytes": 1014,
+      "sha256": "433991b8648ade26f55d1f287899e79d0f6786443e406c6a50ae7b5f05250a02"
+    },
     "card/EXSPARK/CORE/CORE.BIN": {
       "bytes": 9168,
       "sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d"
@@ -986,8 +990,8 @@
       "sha256": "5ed50d150d97230655fd89f9794b903eccdc56db46bc760662b036693f28b158"
     },
     "provenance/copied-inputs.json": {
-      "bytes": 84751,
-      "sha256": "08256125e57381f340e8978e3b2c03f8e0689cdc241c6fd4d4a6d36fd0007ff0"
+      "bytes": 85048,
+      "sha256": "2a5d0911ebd73a73edea20d36b5b7757af9137c56e968641c05cc051617bf6f4"
     },
     "provenance/core-MANIFEST.json": {
       "bytes": 9369,
@@ -1006,12 +1010,12 @@
       "sha256": "df8eb1d6f970f779e62ceb706e98ccefd7cd06d084948f16c7eae262e5b49cdc"
     },
     "README.md": {
-      "bytes": 4394,
-      "sha256": "6a68e0ebf5c73cd6e56f2931afa0ac38953d4be8dc350205ba2f6d1b548c58ab"
+      "bytes": 4591,
+      "sha256": "ecd261c0740891ef63abf82bccbe87a043bff82baff36850331d0f82802efb27"
     },
     "release.json": {
-      "bytes": 1499,
-      "sha256": "1d2e80c5e6e7360857c870840c80ec79e1487f973de60d41f2c351afbd6147d6"
+      "bytes": 1657,
+      "sha256": "a7cbf962be992e63063038f37fabaad392f3b98faba26f40250d1e636f6035eb"
     },
     "source/core-v0.2.2/build_core.py": {
       "bytes": 2414,

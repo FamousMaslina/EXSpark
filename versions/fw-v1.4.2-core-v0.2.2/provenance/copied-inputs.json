@@ -1474,6 +1474,11 @@
       "source": "exspark/work/publish-fw-v1.4.2-core-v0.2.2/COPYRIGHT",
       "bytes": 719,
       "sha256": "94d8b99eea2583fa2bdc82ba3b9dc4419b37623be8a7d95f6b4f4cc5067308ef"
+    },
+    "camera-observations/fw-v1.4.2-core-v0.2.2-observation-2026-12-11.json": {
+      "source": "c2-exspark-loader/camera-returns/fw-v1.4.2-core-v0.2.2-observation-2026-12-11.json",
+      "bytes": 1014,
+      "sha256": "433991b8648ade26f55d1f287899e79d0f6786443e406c6a50ae7b5f05250a02"
     }
   },
   "policy": "Original release artifacts and source copied byte-for-byte; new public documentation and build adapter stored separately."

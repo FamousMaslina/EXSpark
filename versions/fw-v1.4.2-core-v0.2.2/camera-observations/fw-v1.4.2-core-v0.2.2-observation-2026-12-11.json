@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-11",
+  "firmware_version": "1.4.2",
+  "firmware_sha256": "0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+  "core_version": "0.2.2",
+  "core_sha256": "796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d",
+  "identity_basis": "Delivered pair; user explicitly identifies Core V0.2.2. No binary readback or input capture supplied.",
+  "status": "camera-confirmed working; corrected GUI buttons accepted",
+  "user_report_verbatim": "oh i forgot! the core v0.2.2 works perfectly. buttons are good",
+  "observations": {
+    "Core_V0_2_2_working_by_user_report": true,
+    "GUI_buttons_correct_by_user_report": true,
+    "new_measured_uptime_seconds": null,
+    "detailed_mode_by_mode_checks": null
+  },
+  "limits": [
+    "This is user confirmation of the delivered pair, separate from offline regression and binary reproduction.",
+    "No exact uptime measurement, binary button capture, detailed mode report or physical stock-restoration result was supplied."
+  ]
+}

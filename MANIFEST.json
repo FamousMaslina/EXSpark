@@ -13,8 +13,8 @@
       "sha256": "7da08ccebcb8ce66ca42fb2d530906a9900bcf33111038740e233c2d622bd593"
     },
     "CHANGELOG.md": {
-      "bytes": 3030,
-      "sha256": "1edcce2712f29d95c242f8a9aa6d234f35dcc824ebdbacc23ca0e36d0526bb5d"
+      "bytes": 3092,
+      "sha256": "d824886905cc9c681b0324108d85fcd86cb66c15d9969ae700df6d3bf1e3da23"
     },
     "CONTRIBUTING.md": {
       "bytes": 884,
@@ -41,8 +41,8 @@
       "sha256": "fbf1e96da3223c2f1224afa79c2cd217193759828352d16c55ef843a1ae7fb7e"
     },
     "README.md": {
-      "bytes": 4549,
-      "sha256": "794f19ff87c4173fceb4347832d24ab3b164236a6d0b15c97a4c24ff75b7d40d"
+      "bytes": 4554,
+      "sha256": "b13b985a225af071a0f352d59ee3b011dc788c1a05e2f3113e8528e566576324"
     },
     "assets/exspark-wordmark.png": {
       "bytes": 433646,
@@ -57,8 +57,8 @@
       "sha256": "3cff215c48e5e3fc9bca8f21c0b71763f7f265bb981f023b933a6285b2e72658"
     },
     "docs/NAVIGATOR.md": {
-      "bytes": 2997,
-      "sha256": "6bd7122ec3372f94615375c97974ace119b7a9987f2f869934c6b17aec1e4a28"
+      "bytes": 3013,
+      "sha256": "e01b691074f653094a270a8a358fd1a9f0eaf1824acb3c90303e823ed57901d6"
     },
     "docs/NOR_FINDINGS.md": {
       "bytes": 2755,
@@ -206,7 +206,7 @@
     },
     "versions/README.md": {
       "bytes": 766,
-      "sha256": "285f7e15459e024cd3250656d4f7a530bb3e69902163baaa26adc6430a93ef82"
+      "sha256": "a23c2203a1639311f964b36b9c0510b4c6ca29ab9b0415a775238158420179dc"
     },
     "versions/fw-v1.3.1/COPYRIGHT": {
       "bytes": 719,
@@ -825,16 +825,16 @@
       "sha256": "6651c71007d024cbc662e9d9e01ffba3c2012ace93f88e18cd49380581879c3a"
     },
     "versions/fw-v1.4.2-core-v0.2.2/MANIFEST.json": {
-      "bytes": 51373,
-      "sha256": "da39e85b0bc1786d5394518bbfbda59edda8cae86b915e68c7513b5788548539"
+      "bytes": 51567,
+      "sha256": "1d4dd754d549967e2abf2237dcb3384b3c440a22a44bcc976e4e39bcd266f7e4"
     },
     "versions/fw-v1.4.2-core-v0.2.2/NOTICE": {
       "bytes": 2076,
       "sha256": "fbf1e96da3223c2f1224afa79c2cd217193759828352d16c55ef843a1ae7fb7e"
     },
     "versions/fw-v1.4.2-core-v0.2.2/README.md": {
-      "bytes": 4394,
-      "sha256": "6a68e0ebf5c73cd6e56f2931afa0ac38953d4be8dc350205ba2f6d1b548c58ab"
+      "bytes": 4591,
+      "sha256": "ecd261c0740891ef63abf82bccbe87a043bff82baff36850331d0f82802efb27"
     },
     "versions/fw-v1.4.2-core-v0.2.2/build/core/PAIR.json": {
       "bytes": 335,
@@ -963,6 +963,10 @@
     "versions/fw-v1.4.2-core-v0.2.2/camera-observations/fw-v1.4.2-core-v0.2.1-observation-2026-12-10.json": {
       "bytes": 1082,
       "sha256": "90f8e3e4fff795c3800ab7c5b63d1a31d3236381e6a290cf03140ff309c5896a"
+    },
+    "versions/fw-v1.4.2-core-v0.2.2/camera-observations/fw-v1.4.2-core-v0.2.2-observation-2026-12-11.json": {
+      "bytes": 1014,
+      "sha256": "433991b8648ade26f55d1f287899e79d0f6786443e406c6a50ae7b5f05250a02"
     },
     "versions/fw-v1.4.2-core-v0.2.2/card/EXSPARK/CORE/CORE.BIN": {
       "bytes": 9168,
@@ -1801,8 +1805,8 @@
       "sha256": "5ed50d150d97230655fd89f9794b903eccdc56db46bc760662b036693f28b158"
     },
     "versions/fw-v1.4.2-core-v0.2.2/provenance/copied-inputs.json": {
-      "bytes": 84751,
-      "sha256": "08256125e57381f340e8978e3b2c03f8e0689cdc241c6fd4d4a6d36fd0007ff0"
+      "bytes": 85048,
+      "sha256": "2a5d0911ebd73a73edea20d36b5b7757af9137c56e968641c05cc051617bf6f4"
     },
     "versions/fw-v1.4.2-core-v0.2.2/provenance/core-MANIFEST.json": {
       "bytes": 9369,
@@ -1821,8 +1825,8 @@
       "sha256": "df8eb1d6f970f779e62ceb706e98ccefd7cd06d084948f16c7eae262e5b49cdc"
     },
     "versions/fw-v1.4.2-core-v0.2.2/release.json": {
-      "bytes": 1499,
-      "sha256": "1d2e80c5e6e7360857c870840c80ec79e1487f973de60d41f2c351afbd6147d6"
+      "bytes": 1657,
+      "sha256": "a7cbf962be992e63063038f37fabaad392f3b98faba26f40250d1e636f6035eb"
     },
     "versions/fw-v1.4.2-core-v0.2.2/source/core-v0.2.2/README.md": {
       "bytes": 2762,

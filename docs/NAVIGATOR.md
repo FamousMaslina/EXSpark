@@ -1,8 +1,9 @@
 # Install Firmware V1.4.2 and Core V0.2.2
 
 The supported camera observation is the owner's Olympus C-2 / SR973 with Global
-v973u-75. Firmware V1.4.2 / Core V0.2.1 works on that camera, with GUI LEFT/RIGHT
-inverted. Core V0.2.2 corrects those directions; its camera retest is pending.
+v973u-75. The owner confirmed Firmware V1.4.2 / Core V0.2.2 works, including
+the corrected GUI buttons. The earlier Core V0.2.1 direction issue is resolved
+by this Core update.
 
 ## Update an existing V1.4.2 installation
 

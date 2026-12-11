@@ -26,9 +26,11 @@ Physical restoration and forced recovery remain unproven.
 
 The owner reported Firmware V1.4.2 / Core V0.2.1 "works perfectly now" except
 inverted GUI LEFT/RIGHT. [That camera observation](camera-observations/fw-v1.4.2-core-v0.2.1-observation-2026-12-10.json)
-is separate from offline validation. **Core V0.2.2 has passed offline checks;
-its camera retest is pending.** No new measured uptime, binary key capture or
-mode-by-mode camera report was supplied.
+is separate from offline validation. On 11 December 2026 the owner confirmed
+**Core V0.2.2 works perfectly and the GUI buttons are correct** with the same
+firmware. [The acceptance report](camera-observations/fw-v1.4.2-core-v0.2.2-observation-2026-12-11.json)
+records that result. Offline checks also pass. No new measured uptime, binary
+key capture or mode-by-mode camera report was supplied.
 
 Firmware V1.4.2 fixes the earlier hang by preserving successful MCU receive
 status and consuming GUI buttons at the normal class-E dispatcher. The stock

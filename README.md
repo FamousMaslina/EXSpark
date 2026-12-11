@@ -15,9 +15,9 @@ v973u-75**.
 
 **[Download Firmware V1.4.2 + Core V0.2.2](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.4.2-core-v0.2.2)**
 
-Firmware V1.4.2 with Core V0.2.1 is camera-confirmed working, with reversed
-LEFT/RIGHT inside the GUI. Core V0.2.2 corrects those directions and passes
-offline checks; its camera retest is pending. Firmware and Core are versioned
+Firmware V1.4.2 with Core V0.2.2 is camera-confirmed working. The owner
+reports that the Core works perfectly and the GUI buttons are correct.
+Offline regression and exact source reproduction also pass. Firmware and Core are versioned
 independently. See [exact hashes and validation](versions/fw-v1.4.2-core-v0.2.2/README.md).
 
 ## How it works

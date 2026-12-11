@@ -5,7 +5,7 @@ original artifacts and labels; canonical mappings appear in current documentatio
 
 | Package | Firmware / Core | Status |
 | --- | --- | --- |
-| [Navigator](fw-v1.4.2-core-v0.2.2/README.md) | V1.4.2 / V0.2.2 | Offline checked; Core direction-fix camera retest pending |
+| [Navigator](fw-v1.4.2-core-v0.2.2/README.md) | V1.4.2 / V0.2.2 | Camera-confirmed working, including corrected GUI buttons |
 | [UP routing correction](fw-v1.3.1/README.md) | V1.3.1 / V0.1.1 | Owner accepted on camera |
 | [First card Core](v0.1.1/loader/README.md) | V1.3 / V0.1.1 | Historical stable panel; UP reopening required a hold |
 
