@@ -1,0 +1,142 @@
+[
+  {
+    "case": "full",
+    "status": "RAW VERIFIED",
+    "reads": 9653,
+    "writes": 4813,
+    "lowest_observed_service_sp": "0x17fee80"
+  },
+  {
+    "case": "off",
+    "status": "JPEG ONLY",
+    "reads": 0,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17ff000"
+  },
+  {
+    "case": "cancel",
+    "status": "JPEG ONLY",
+    "reads": 0,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17ff000"
+  },
+  {
+    "case": "movie",
+    "status": "STILL OR CARD BUSY",
+    "reads": 0,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17ff000"
+  },
+  {
+    "case": "queue",
+    "status": "STILL OR CARD BUSY",
+    "reads": 0,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17ff000"
+  },
+  {
+    "case": "open",
+    "status": "STILL OR CARD BUSY",
+    "reads": 0,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17ff000"
+  },
+  {
+    "case": "pending",
+    "status": "STILL OR CARD BUSY",
+    "reads": 0,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17ff000"
+  },
+  {
+    "case": "missing",
+    "status": "NEED RAW0001.BIN",
+    "reads": 1,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "readonly",
+    "status": "CHECK RAW0001.BIN",
+    "reads": 1,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "size",
+    "status": "CHECK RAW0001.BIN",
+    "reads": 1,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "fat",
+    "status": "NEED CONTIGUOUS SLOT",
+    "reads": 7,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "dirty",
+    "status": "SLOT NOT EMPTY",
+    "reads": 4822,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "old",
+    "status": "NEED EMPTY RAW SLOT",
+    "reads": 13,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "change",
+    "status": "SOURCE CHANGED",
+    "reads": 4831,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "root",
+    "status": "SLOT CHANGED",
+    "reads": 4831,
+    "writes": 0,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "busy",
+    "status": "STILL OR CARD BUSY",
+    "reads": 4831,
+    "writes": 32,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "fault",
+    "status": "CARD IO FAILED",
+    "reads": 4831,
+    "writes": 32,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "damage",
+    "status": "RAW VERIFY FAILED",
+    "reads": 4835,
+    "writes": 4812,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "short",
+    "status": "RAW VERIFY FAILED",
+    "reads": 4835,
+    "writes": 4812,
+    "lowest_observed_service_sp": "0x17fefa0"
+  },
+  {
+    "case": "seal",
+    "status": "HEADER READ FAILED",
+    "reads": 9653,
+    "writes": 4813,
+    "lowest_observed_service_sp": "0x17fefa0"
+  }
+]

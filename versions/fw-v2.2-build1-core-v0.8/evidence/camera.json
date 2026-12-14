@@ -1,0 +1,69 @@
+{
+  "test": "RAW-01",
+  "date": "2026-12-14",
+  "status": "Camera tested",
+  "camera": "Olympus C-2 / SR973 Global v973u-75",
+  "firmware": {
+    "version": "2.2-Build1",
+    "path": "Firmware/firmware.bin",
+    "sha256": "c91a58cca18035b014dafd5fc1286c7283e453cfdf1e1c9ae9b00a7b09298326"
+  },
+  "core": {
+    "version": "0.8",
+    "path": "card/EXSPARK/CORE/CORE.BIN",
+    "sha256": "73642f708ccc02b1ff1634e620cb29110a533843bea1262259c14c3e98ae0cd1"
+  },
+  "installed_firmware_readback": false,
+  "raw": {
+    "raw_sha256": "73abdf6f2dbf6489549ea215010e3bb847ee8864135e2b2a1502b90f98a0909d",
+    "header_crc": "0xec971da3",
+    "payload_crc": "0x2b123e30",
+    "sectors_changed": 4813,
+    "fields": {
+      "A": {
+        "rows": 602,
+        "positions": 972832,
+        "unique_rows": 602,
+        "minimum": 4,
+        "maximum": 1023,
+        "saturated": 21798,
+        "correlation": 0.9507547513275708,
+        "flipped_x": -0.050699511129747694,
+        "flipped_y": 0.1716127111980584
+      },
+      "B": {
+        "rows": 601,
+        "positions": 971216,
+        "unique_rows": 601,
+        "minimum": 6,
+        "maximum": 1023,
+        "saturated": 474,
+        "correlation": 0.9465888833582109,
+        "flipped_x": -0.05051343400210693,
+        "flipped_y": 0.1709764296322945
+      }
+    }
+  },
+  "jpeg": {
+    "dimensions": [
+      1600,
+      1200
+    ],
+    "sha256": "fe5c13687753a944d2a7585fd5e28920fdaba629496852b643f32515dbf965be",
+    "exif": {
+      "seconds": [
+        10,
+        20
+      ],
+      "f_number": [
+        28,
+        10
+      ],
+      "iso": 302,
+      "flash": 0
+    }
+  },
+  "exposure_match": "20/28 matches 1/2 s and f/2.8",
+  "comparison": "Pearson correlation of 60 by 80 block means using JPEG RGB mean over 20 by 20 and each field over 10 by 20 beginning at x=8,y=1. Approximate alignment only. Independent MSB-first decoder matched both complete PGM planes.",
+  "scope": "One physical RAW and JPEG capture. No separate physical OSD observation, precise crop, full CCD coverage or row order determination."
+}

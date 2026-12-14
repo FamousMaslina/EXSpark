@@ -1,91 +1,51 @@
 <p align="center"><img src="assets/exspark-wordmark.png" alt="EXSpark" width="800"></p>
 
+[![camerafirmwarehacks: released](https://camerafirmwarehacks.com/badge/exspark.svg)](https://camerafirmwarehacks.com/projects/exspark)
+
 # EXSpark - Custom Firmware for modding old Olympus cameras
 
-Custom firmware for classic Olympus cameras, with a native core loaded from
-SmartMedia. The current build targets the **Olympus C-2 / SR973 with Global
-v973u-75**.
+**Camera tested on the Olympus C-2 / SR973 · Global v973u-75**
 
-## Current versions
+[**Download Firmware V2.2 Build 1 + Core V0.8**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8) · [Installation and controls](versions/fw-v2.2-build1-core-v0.8/README.md) · [RAW extraction](versions/fw-v2.2-build1-core-v0.8/RAW.md)
 
-| Component | Version |
-| --- | --- |
-| EXSpark Firmware | **V1.4.2** |
-| EXSpark Core | **V0.2.2** |
+## 10-bit CMYG RAW and Exposure OSD
 
-**[Download Firmware V1.4.2 + Core V0.2.2](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.4.2-core-v0.2.2)**
+- **10-bit CMYG RAW** saves both packed sensor fields to SmartMedia alongside the normal Olympus JPEG. RAW arms one shot at a time.
+- **Exposure OSD** displays shutter speed, aperture and ISO while you half-press the shutter.
 
-Firmware V1.4.2 with Core V0.2.2 is camera-confirmed working. The owner
-reports that the Core works perfectly and the GUI buttons are correct.
-Offline regression and exact source reproduction also pass. Firmware and Core are versioned
-independently. See [exact hashes and validation](versions/fw-v1.4.2-core-v0.2.2/README.md).
+| Olympus JPEG | 10-bit CMYG RAW · grayscale preview |
+| :---: | :---: |
+| ![Camera JPEG of a laptop](versions/fw-v2.2-build1-core-v0.8/preview/jpeg.png) | ![The same exposure decoded from the packed RAW fields](versions/fw-v2.2-build1-core-v0.8/preview/raw.png) |
 
-## How it works
+One shutter press produced the two images above. The [camera test](versions/fw-v2.2-build1-core-v0.8/evidence/camera.json) recovered **1,944,048 ten-bit samples** across 1,616 columns and 1,203 field rows. The JPEG measures 1,600 × 1,200. Both files agree on 1/2 s at f/2.8.
 
-A small firmware bridge connects the camera to EXSpark on the card. Open the
-launcher JPEG in playback: after the image finishes loading, the bridge loads
-`EXSPARK/CORE/CORE.BIN` into RAM and opens the black EXSpark message.
+CMYG stands for cyan, magenta, yellow and green. The preview shows the individual sample intensities in grayscale. The [included extractor](versions/fw-v2.2-build1-core-v0.8/tools/raw.py) preserves the two original fields and writes a ten-bit PGM for each.
 
-Tap **UP** to hide or reopen the message. **OK/MENU** opens the full-screen
-navigator when the message is visible.
-
-| Button | Navigator action |
-| --- | --- |
-| RIGHT / LEFT | Move between SCRIPTS, FEATURES and EXIT, with wrapping |
-| UP / DOWN | Select a file in the current category |
-| OK/MENU | Toggle a checkmark; close when EXIT is selected |
-| DISPLAY | Close the GUI with one press |
-
-SCRIPTS lists regular files under `EXSPARK/SCRIPTS`; FEATURES lists regular
-files under `EXSPARK/CORE`, excluding CORE.BIN. Up to 32 short-name entries per
-category are supported. Checkmarks stay in RAM until power-off. **Scripts and
-features are listed only; they are not executed.**
-
-The menu's text, layout and display behavior live in the card core. Compatible
-core updates need only a replacement `CORE.BIN` and a restart. Firmware and core
-versions are tracked independently.
+**Both settings reset to OFF when the camera restarts.** The DNG converter is in development. A link to its separate repository is coming soon.
 
 ## Get started
 
 > [!WARNING]
-> **First installation or upgrading older firmware requires Firmware V1.4.2.**
-> Returning to the original Olympus Global v973u-75 firmware **has been tested
-> successfully on the owner's physical C-2** (12 December 2026).
+> **Core V0.8 requires Firmware V2.2 Build 1.** Back up the card and use reliable power. An interrupted update can leave the camera unusable. DPOF print-order saving remains disabled.
 
-To return to stock, use the
-[original Olympus Global v973u-75 firmware](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>)
-with the camera's normal updater. This hardware-tested rollback requires a camera
-that can reach the updater; forced recovery remains unverified.
+1. Follow the [installation guide](versions/fw-v2.2-build1-core-v0.8/README.md#installation) for the matched firmware, Core, launcher and empty `RAW0001.BIN` slot.
+2. Open the launcher photo in playback. Tap **UP** to show or hide EXSpark and **OK/MENU** to enter the menu.
+3. Select **RAW** or **EXPOSURE** with **UP/DOWN**. Press **OK** to toggle either option and **DISPLAY** to close the menu.
+4. For RAW, take one still and let the camera finish writing both files. Archive the filled slot and JPEG before supplying another blank slot.
 
-If Firmware V1.4.2 is already installed, switch the camera off, replace only
-`EXSPARK/CORE/CORE.BIN` and restart. **No firmware flash is needed for this Core update.**
-
-For a new installation, use the [current install guide](docs/NAVIGATOR.md).
-For everyday use, the card needs:
-
-- `EXSPARK/CORE/CORE.BIN`
-- The supplied launcher JPEG in a normal camera photo directory
-- `EXSPARK/SCRIPTS/` when adding files for the SCRIPTS list
-
-The menu, rendering and directory policy live on SmartMedia. The firmware
-supplies loading and stock services. The original Olympus updater is preserved;
-DPOF print-order saving remains disabled.
+The original Olympus updater is preserved. Returning to [stock Global v973u-75](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>) worked on a C-2 with an earlier build. This requires a working updater. Forced recovery remains unverified.
 
 ## Research roadmap
 
-- Custom menus and exposure OSD with the future `exsapi` interface
-- Manual ISO/gain, shutter and supported aperture controls
-- Manual and priority exposure modes, plus bracketing
-- RAW capture to SmartMedia
-- Lua automation and persistent preferences
-
-These are research goals; hardware support and implementation are still being
-explored.
+- **P0 · Hybrid memory** remains the top priority. The current build uses the shared Olympus heap and reserves no additional photo-buffer memory.
+- Confirm the exact CMYG row order and crop for color reconstruction.
+- Explore manual exposure, bracketing and persistent preferences.
 
 ## Update log
 
 | Date | Release |
 | --- | --- |
+| 14 Dec 2026 | [Firmware V2.2 Build 1 / Core V0.8](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8) · Camera-tested 10-bit CMYG RAW capture and an optional Exposure OSD |
 | 11 Dec 2026 | [Firmware V1.4.2 / Core V0.2.2](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.4.2-core-v0.2.2) - navigator and Core-only direction correction |
 | 10 Dec 2026 | [Firmware V1.3.1 / Core V0.1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.3.1) |
 | 10 Dec 2026 | [Firmware V1.3 / Core V0.1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1.1) |
@@ -143,7 +103,7 @@ Created by **[FamousMaslina](https://github.com/FamousMaslina)**.
 Vibecoded with GPT 6.1 Sol (Xhigh). See [credits](CREDITS.md).
 
 > **Technical note:** Checksums, patch maps and validation reports are in the
-> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.4.2-core-v0.2.2)
-> and [technical package](versions/fw-v1.4.2-core-v0.2.2/). Earlier
+> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8)
+> and [technical package](versions/fw-v2.2-build1-core-v0.8/). Earlier
 > [NOR research](docs/NOR_FINDINGS.md) is documented separately. Firmware is
 > experimental; DPOF saving is disabled and forced recovery is not established.

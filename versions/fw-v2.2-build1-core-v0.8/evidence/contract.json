@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "parent_archives_checked": 20,
+  "stock": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+  "firmware": "c91a58cca18035b014dafd5fc1286c7283e453cfdf1e1c9ae9b00a7b09298326",
+  "core": "73642f708ccc02b1ff1634e620cb29110a533843bea1262259c14c3e98ae0cd1",
+  "exposure_source_identical": true,
+  "reconstructed_all_bytes": true,
+  "inherited_sites": [
+    "0x9365c",
+    "0x697d4",
+    "0x9ad80",
+    "0x4555c",
+    "0x45598",
+    "0x98350",
+    "0x9835c",
+    "0x9644c",
+    "0x96458",
+    "0x9b810",
+    "0x9b81c",
+    "0x9ade8",
+    "0x9adfc",
+    "0x9add8",
+    "0x9afd4",
+    "0x92d7c",
+    "0x94604",
+    "0x9b364"
+  ],
+  "restored_to_stock": [
+    "0xbfdb8",
+    "0x93f48",
+    "0x9e118",
+    "0x93b68",
+    "0xb9488",
+    "0x93b78",
+    "0x94344",
+    "0x9dcd4",
+    "0x94368",
+    "0x9de34"
+  ],
+  "additional_sites": []
+}

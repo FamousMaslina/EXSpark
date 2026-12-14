@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "base": "Olympus C-2 / SR973 Global v973u-75",
+  "abi": 1,
+  "stock_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+  "firmware": {
+    "version": "2.2-Build1",
+    "path": "Firmware/firmware.bin",
+    "sha256": "c91a58cca18035b014dafd5fc1286c7283e453cfdf1e1c9ae9b00a7b09298326"
+  },
+  "core": {
+    "version": "0.8",
+    "path": "card/EXSPARK/CORE/CORE.BIN",
+    "sha256": "73642f708ccc02b1ff1634e620cb29110a533843bea1262259c14c3e98ae0cd1"
+  },
+  "priority": "P0 independent hybrid memory",
+  "raw_format": "EXR1",
+  "status": "Camera tested",
+  "physical_validation": true,
+  "verified_sensor_frame": false,
+  "tier2_bytes": 0,
+  "shared_heap_bytes": 30720,
+  "loader_request_bytes": 16319,
+  "core_file_bytes": 11528,
+  "core_image_bytes": 9432,
+  "core_resident_bytes": 15272,
+  "formatter_bytes": 8074,
+  "writer_bytes": 2524,
+  "additional_NOR_bytes": 0,
+  "default_raw": false,
+  "default_exposure": false,
+  "raw_slot": "RAW0001.BIN",
+  "slot_bytes": 2464256,
+  "payload_bytes": 2463744,
+  "rows": [
+    602,
+    601
+  ],
+  "stride_bytes": 2048,
+  "scanner_width": 1616,
+  "tag": "fw-v2.2-build1-core-v0.8",
+  "camera_evidence": "evidence/camera.json",
+  "camera_scope": "One physical RAW and JPEG capture. No separate physical OSD observation, precise crop, full CCD coverage or row order determination.",
+  "exposure_osd": true,
+  "settings_persist": false,
+  "dng_converter": "In development, separate repository link coming soon",
+  "raw_description": "10-bit CMYG RAW",
+  "sample_bits": 10,
+  "filter_family": "CMYG",
+  "checkout_slot": "Generate with tools/raw.py blank",
+  "launcher_source": "versions/fw-v1.4.2-core-v0.2.2/trigger/P7100009.JPG",
+  "launcher_sha256": "f63e594584d5327bd8c2ddf24d901fea4486071201d5f08edaa865d733c1c85b"
+}

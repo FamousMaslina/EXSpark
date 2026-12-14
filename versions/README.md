@@ -5,8 +5,9 @@ original artifacts and labels; canonical mappings appear in current documentatio
 
 | Package | Firmware / Core | Status |
 | --- | --- | --- |
+| [10-bit CMYG RAW and Exposure OSD](fw-v2.2-build1-core-v0.8/README.md) | V2.2 Build 1 / V0.8 | Camera tested on the Olympus C-2, RAW and JPEG verified |
 | [Navigator](fw-v1.4.2-core-v0.2.2/README.md) | V1.4.2 / V0.2.2 | Camera-confirmed working, including corrected GUI buttons |
-| [UP routing correction](fw-v1.3.1/README.md) | V1.3.1 / V0.1.1 | Owner accepted on camera |
+| [UP routing correction](fw-v1.3.1/README.md) | V1.3.1 / V0.1.1 | Camera tested |
 | [First card Core](v0.1.1/loader/README.md) | V1.3 / V0.1.1 | Historical stable panel; UP reopening required a hold |
 
 The original V0.1 RAM/NOR dumper remains under the repository's `release/`
