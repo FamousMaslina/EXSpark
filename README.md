@@ -71,9 +71,17 @@ The original Olympus updater is preserved. Returning to [stock Global v973u-75](
 | --- | --- |
 | Diag1 | Measured heap use during still capture and mapped SDRAM in playback and shooting modes. |
 | Diag2 | Tracked 97 candidate memory pages across mode changes. Even pages that stayed unchanged could still belong to Olympus. |
-| Diag3 | Traced metering and the JPEG save queue. The first proposed image sample stayed identical in dark and bright shots. |
+| Diag3 | Confirmed a circular JPEG staging buffer with 1 KiB alignment and asynchronous saving. Traced metering and ruled out the first RAW sample location for brightness testing. |
 | Diag4 | Found two packed ten-bit fields whose samples changed with scene brightness. |
-| Diag5 | Used red, green and blue photographs to identify the likely CMYG order at the sampled positions and tracked buffer use through playback. |
+| Diag5 | Developed and tested a hybrid allocator in emulation. Found overlapping uses of the photo buffer in Olympus firmware. Red, green and blue shots also revealed the likely CMYG order at the sampled positions. |
+
+**Diag3 caught the buffer wrapping around.** In a 12-shot camera test, Olympus queued 11 JPEGs before the first file closed. After two files closed, shot 12 reused the first address, `0x0130C800`, while the third file was still open. All 12 JPEGs were verified.
+
+### EXS-Harness behind the discoveries
+
+**EXS-Harness Standard V1.3** provided the SPARC execution and firmware analysis tools that became the foundation for **EXS-Harness Full V3.4**. Full made it possible to replay camera traces against original Olympus code and test memory allocation, SmartMedia access and firmware updates on a partial model of the C-2.
+
+**Diag5 showed why an empty queue is no guarantee of free RAM.** The hybrid allocator successfully reserved and released 64 KiB and 32 KiB of simulated memory. In a separate replay, Olympus movie code wrote a 264-byte header inside both proposed regions at the end of the photo buffer, even with no stills queued. EXSpark continues to use the shared heap until it can reserve and release extra memory exclusively on the camera.
 
 ## Other potential EXSpark candidates
 
