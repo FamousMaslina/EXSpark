@@ -10,6 +10,8 @@
 
 ## 10-bit CMYG RAW and Exposure OSD
 
+EXSpark adds **10-bit CMYG RAW capture** and an **Exposure OSD** to the Olympus C-2. You can enable either feature on its own or use both together.
+
 - **10-bit CMYG RAW** saves both packed sensor fields to SmartMedia alongside the normal Olympus JPEG. RAW arms one shot at a time.
 - **Exposure OSD** displays shutter speed, aperture and ISO while you half-press the shutter.
 
