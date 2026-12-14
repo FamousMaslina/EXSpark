@@ -4,7 +4,7 @@
 
 # EXSpark - Custom Firmware for modding old Olympus cameras
 
-**Camera tested on the Olympus C-2 / SR973 · Global v973u-75**
+Real Physical **Camera tested on the Olympus C-2 / SR973**
 
 [**Download Firmware V2.2 Build 1 + Core V0.8**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8) · [Installation and controls](versions/fw-v2.2-build1-core-v0.8/README.md) · [RAW extraction](versions/fw-v2.2-build1-core-v0.8/RAW.md)
 
@@ -26,7 +26,7 @@ CMYG stands for cyan, magenta, yellow and green. The preview shows the individua
 ## Get started
 
 > [!WARNING]
-> **Core V0.8 requires Firmware V2.2 Build 1.** Back up the card and use reliable power. An interrupted update can leave the camera unusable. DPOF print-order saving remains disabled.
+> **Core V0.8 requires Firmware V2.2 Build 1.** Use this build only on an Olympus C-2 / SR973 with Global v973u-75. Back up the card and use reliable power. An interrupted update can leave the camera unusable. DPOF print-order saving remains disabled.
 
 1. Follow the [installation guide](versions/fw-v2.2-build1-core-v0.8/README.md#installation) for the matched firmware, Core, launcher and empty `RAW0001.BIN` slot.
 2. Open the launcher photo in playback. Tap **UP** to show or hide EXSpark and **OK/MENU** to enter the menu.
