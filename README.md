@@ -4,7 +4,7 @@
 
 # EXSpark - Custom Firmware for modding old Olympus cameras
 
-Real Physical **Camera tested on the Olympus C-2 / SR973**
+**Real Physical Camera tested on the Olympus C-2 / SR973**
 
 [**Download Firmware V2.2 Build 1 + Core V0.8**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8) · [Installation and controls](versions/fw-v2.2-build1-core-v0.8/README.md) · [RAW extraction](versions/fw-v2.2-build1-core-v0.8/RAW.md)
 
