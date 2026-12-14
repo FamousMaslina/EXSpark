@@ -1,6 +1,6 @@
 # 10-bit CMYG RAW · Extracting the fields
 
-The separate DNG converter is in development. Repository link coming soon.
+**For editing**, open a local copy of the completed `RAW0001.BIN` in [RAWSpark](https://github.com/FamousMaslina/RAWSpark). Choose grayscale, experimental color or both. The converter reads the BIN directly. [See both DNG examples](https://github.com/FamousMaslina/RAWSpark#one-exposure-two-dngs).
 
 Work on a local copy. Preserve the original RAW0001.BIN and the corresponding JPEG. From the extracted package directory with Python 3, give the tool an input file and a new output directory.
 

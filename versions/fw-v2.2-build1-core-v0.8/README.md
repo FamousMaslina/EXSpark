@@ -11,7 +11,9 @@
 
 The same exposure produced a 1,600 × 1,200 JPEG and 1,944,048 packed ten-bit samples. The RAW view uses provisional A-first interleaving. The [camera report](evidence/camera.json) records the verified capture. Exact physical row order and crop remain open.
 
-**Both settings reset to OFF when the camera restarts.** The DNG converter is in development. A link to its separate repository is coming soon.
+**Both settings reset to OFF when the camera restarts.**
+
+**RAW to DNG** · [RAWSpark](https://github.com/FamousMaslina/RAWSpark) converts a local copy of `RAW0001.BIN` to grayscale or experimental color DNG. [Compare both examples](https://github.com/FamousMaslina/RAWSpark#one-exposure-two-dngs) from the camera test above.
 
 ## Installation
 

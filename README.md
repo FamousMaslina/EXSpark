@@ -23,7 +23,9 @@ One shutter press produced the two images above. The [camera test](versions/fw-v
 
 CMYG stands for cyan, magenta, yellow and green. The preview shows the individual sample intensities in grayscale. The [included extractor](versions/fw-v2.2-build1-core-v0.8/tools/raw.py) preserves the two original fields and writes a ten-bit PGM for each.
 
-**Both settings reset to OFF when the camera restarts.** The DNG converter is in development. A link to its separate repository is coming soon.
+**Both settings reset to OFF when the camera restarts.**
+
+**RAW to DNG** · [RAWSpark](https://github.com/FamousMaslina/RAWSpark) converts a local copy of `RAW0001.BIN` to grayscale or experimental color DNG. [Compare both examples](https://github.com/FamousMaslina/RAWSpark#one-exposure-two-dngs) from the camera test above.
 
 ## Get started
 

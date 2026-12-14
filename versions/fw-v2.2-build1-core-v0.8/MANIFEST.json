@@ -86,16 +86,16 @@
       "sha256": "21cd2ff913c1975c566de04fca8ce852109cce68daf62640bc125e22eb523ce6"
     },
     "RAW.md": {
-      "bytes": 2801,
-      "sha256": "6689c042cec724b4a81b26c7b05581430e701526934a58d4f366e5e7549af9f4"
+      "bytes": 3024,
+      "sha256": "d60798f760026162f371765e49d047e11764d7c0076387df9d72ec2fba178667"
     },
     "README.md": {
-      "bytes": 5570,
-      "sha256": "a4097154317f54b357bae5a898ab7f8464cb83d6f13b017f8b0c9f9d017d4f81"
+      "bytes": 5752,
+      "sha256": "23d691bbc5b75d12b4212a1c9dacc765b66a3d0ca0a8462db0965f2d775290b9"
     },
     "release.json": {
-      "bytes": 1809,
-      "sha256": "77231ca19b204476b752bc6cfa0d9f538939c45c21bc667d7db4e3a2029f8dcf"
+      "bytes": 1798,
+      "sha256": "05e8bc585f844ff1c29e93be51e9b0d543916b26658ea548187be9bcff1c5d6f"
     },
     "source/core-v0.8/build_core.py": {
       "bytes": 2734,

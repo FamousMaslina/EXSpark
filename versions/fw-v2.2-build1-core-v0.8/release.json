@@ -43,7 +43,7 @@
   "camera_scope": "One physical RAW and JPEG capture. No separate physical OSD observation, precise crop, full CCD coverage or row order determination.",
   "exposure_osd": true,
   "settings_persist": false,
-  "dng_converter": "In development, separate repository link coming soon",
+  "dng_converter": "https://github.com/FamousMaslina/RAWSpark",
   "raw_description": "10-bit CMYG RAW",
   "sample_bits": 10,
   "filter_family": "CMYG",

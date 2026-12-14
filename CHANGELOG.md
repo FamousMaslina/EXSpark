@@ -4,7 +4,7 @@
 
 - Add one-shot 10-bit CMYG RAW alongside the Olympus JPEG. A physical C-2 capture passed header and payload CRC checks and yielded 1,944,048 samples.
 - Add an optional Exposure OSD for shutter speed, aperture and ISO during metering. Both menu settings reset to OFF on restart.
-- Include a blank RAW slot and a host extractor for the original fields, ten-bit PGM files and grayscale preview. The DNG converter is in development, with a separate repository link coming soon.
+- Include a blank RAW slot and a host extractor for the original fields, ten-bit PGM files and grayscale preview. [RAWSpark](https://github.com/FamousMaslina/RAWSpark) converts the completed BIN to grayscale and experimental color DNGs.
 - Require the matched firmware and Core. The stock update path stays intact. DPOF print-order saving remains disabled.
 
 ## Firmware V1.4.2 / Core V0.2.2 - 11 December 2026

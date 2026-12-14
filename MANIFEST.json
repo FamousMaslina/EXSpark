@@ -13,8 +13,8 @@
       "sha256": "7da08ccebcb8ce66ca42fb2d530906a9900bcf33111038740e233c2d622bd593"
     },
     "CHANGELOG.md": {
-      "bytes": 3790,
-      "sha256": "d216057a24c45222fc2226d594599006c8e698f3e4a893b23cc9ece56fd83f9e"
+      "bytes": 3831,
+      "sha256": "68f049a872d6b3be515afb77ce7b3c0ff5a96a2a6abc8c8ac75be63e2517741e"
     },
     "CONTRIBUTING.md": {
       "bytes": 884,
@@ -41,8 +41,8 @@
       "sha256": "fbf1e96da3223c2f1224afa79c2cd217193759828352d16c55ef843a1ae7fb7e"
     },
     "README.md": {
-      "bytes": 11170,
-      "sha256": "d452b3cd1f7f25c4de6add18a289e09d31736d1d720f4250cd1a8818268849b1"
+      "bytes": 11352,
+      "sha256": "70f38d18a65f52cdb34a2b3eeb93ab09b7b3a47382f0e91710d7c28011f2da99"
     },
     "assets/exspark-wordmark.png": {
       "bytes": 433646,
@@ -2030,19 +2030,19 @@
     },
     "versions/fw-v2.2-build1-core-v0.8/MANIFEST.json": {
       "bytes": 8290,
-      "sha256": "e5e80d84ffba316d8e961862352b0c772db02122945e06b72aa9dbe5c764c79d"
+      "sha256": "c65beab44521fbf5136f48b45b02125ded2e2a0f9c1ab19cd0b299a894df4a37"
     },
     "versions/fw-v2.2-build1-core-v0.8/NOTICE": {
       "bytes": 2076,
       "sha256": "fbf1e96da3223c2f1224afa79c2cd217193759828352d16c55ef843a1ae7fb7e"
     },
     "versions/fw-v2.2-build1-core-v0.8/RAW.md": {
-      "bytes": 2801,
-      "sha256": "6689c042cec724b4a81b26c7b05581430e701526934a58d4f366e5e7549af9f4"
+      "bytes": 3024,
+      "sha256": "d60798f760026162f371765e49d047e11764d7c0076387df9d72ec2fba178667"
     },
     "versions/fw-v2.2-build1-core-v0.8/README.md": {
-      "bytes": 5570,
-      "sha256": "a4097154317f54b357bae5a898ab7f8464cb83d6f13b017f8b0c9f9d017d4f81"
+      "bytes": 5752,
+      "sha256": "23d691bbc5b75d12b4212a1c9dacc765b66a3d0ca0a8462db0965f2d775290b9"
     },
     "versions/fw-v2.2-build1-core-v0.8/card/EXSPARK/BOOT.INI": {
       "bytes": 21,
@@ -2105,8 +2105,8 @@
       "sha256": "21cd2ff913c1975c566de04fca8ce852109cce68daf62640bc125e22eb523ce6"
     },
     "versions/fw-v2.2-build1-core-v0.8/release.json": {
-      "bytes": 1809,
-      "sha256": "77231ca19b204476b752bc6cfa0d9f538939c45c21bc667d7db4e3a2029f8dcf"
+      "bytes": 1798,
+      "sha256": "05e8bc585f844ff1c29e93be51e9b0d543916b26658ea548187be9bcff1c5d6f"
     },
     "versions/fw-v2.2-build1-core-v0.8/source/core-v0.8/build_core.py": {
       "bytes": 2734,
