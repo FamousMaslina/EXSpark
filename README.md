@@ -57,6 +57,14 @@ The original Olympus updater is preserved. Returning to [stock Global v973u-75](
 
 **RAM.** EXSpark shares a **30 KiB heap** with Olympus. The loader requests 16,319 bytes, and the stock JPEG encoder needs another 4,096 bytes during capture. A single RAW payload is 2,463,744 bytes. To avoid a second full-frame copy, [Core V0.8](versions/fw-v2.2-build1-core-v0.8/source/core-v0.8/raw.c) streams the two fields directly to the card and verifies the data before JPEG encoding begins.
 
+### What went wrong in V1.5.x and early V2.0 builds
+
+**V1.5.x exposed a playback problem.** In V1.5, enabling the Exposure OSD could freeze the camera when returning to playback after a single shot. The overlay itself was invisible. V1.5.1 fixed a display bug that treated the distance between screen rows as a memory address. Exposure readings became visible, but Quick View could still show `CARD ERROR`. In V1.5.2, one playback hang lasted about 90 seconds even with the OSD switched off.
+
+**V2.0 added automatic startup in shooting mode.** The overlay could return after playback, but card errors and shutdown problems persisted. Build 2 could hang while loading a photo. Build 3 passed offline checks, then produced a black LCD and 14 beeps after a shutter press. The card contained no new JPEG.
+
+**Why 48 bytes mattered.** Build 3 requested just 48 more bytes of RAM than Build 2. In two simulated low-memory cases, that difference was enough for the Olympus JPEG encoder's 4,096-byte allocation to fail. The cause of the camera failure remains unconfirmed. The next five builds traced memory use, capture and saving on the C-2 itself.
+
 ### Five unreleased diagnostic builds
 
 | Build | What it revealed |
