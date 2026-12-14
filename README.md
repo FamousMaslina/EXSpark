@@ -100,7 +100,7 @@ remains separate third-party material; see [LICENSE](LICENSE), [NOTICE](NOTICE)
 and [COPYRIGHT](COPYRIGHT).
 
 Created by **[FamousMaslina](https://github.com/FamousMaslina)**.  
-Vibecoded with GPT 6.1 Sol (Xhigh). See [credits](CREDITS.md).
+Vibecoded with GPT 6.1 Sol (Xhigh) and amazing Astra 6.3 (High). See [credits](CREDITS.md).
 
 > **Technical note:** Checksums, patch maps and validation reports are in the
 > [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8)
