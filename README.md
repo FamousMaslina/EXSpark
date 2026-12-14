@@ -51,6 +51,22 @@ The original Olympus updater is preserved. Returning to [stock Global v973u-75](
 | 10 Dec 2026 | [Firmware V1.3 / Core V0.1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1.1) |
 | 9 Dec 2026 | [RAM + NOR Dumper V0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1) |
 
+## How RAW fits on the Olympus C-2
+
+**NOR flash.** Firmware V2.2 Build 1 fits the EXSpark bridge into two areas previously used for DPOF print-order saving. Only **746 bytes remain** across those [two regions](versions/fw-v2.2-build1-core-v0.8/source/fw-v2.2-build1/bridge.ld), split between 514 bytes in the formatter and 232 in the writer. The menu, Exposure OSD and RAW extraction logic live in the Core on SmartMedia.
+
+**RAM.** EXSpark shares a **30 KiB heap** with Olympus. The loader requests 16,319 bytes, and the stock JPEG encoder needs another 4,096 bytes during capture. A single RAW payload is 2,463,744 bytes. To avoid a second full-frame copy, [Core V0.8](versions/fw-v2.2-build1-core-v0.8/source/core-v0.8/raw.c) streams the two fields directly to the card and verifies the data before JPEG encoding begins.
+
+### Five unreleased diagnostic builds
+
+| Build | What it revealed |
+| --- | --- |
+| Diag1 | Measured heap use during still capture and mapped SDRAM in playback and shooting modes. |
+| Diag2 | Tracked 97 candidate memory pages across mode changes. Even pages that stayed unchanged could still belong to Olympus. |
+| Diag3 | Traced metering and the JPEG save queue. The first proposed image sample stayed identical in dark and bright shots. |
+| Diag4 | Found two packed ten-bit fields whose samples changed with scene brightness. |
+| Diag5 | Used red, green and blue photographs to identify the likely CMYG order at the sampled positions and tracked buffer use through playback. |
+
 ## Other potential EXSpark candidates
 
 EXSpark's next target is the **Minolta DiMAGE X (model 2776)**. Its SPARC-based
