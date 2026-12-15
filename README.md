@@ -4,7 +4,11 @@
 
 # EXSpark for the Olympus C-2
 
-**Tested on a physical Olympus C-2 / SR973 with Firmware V2.3 Build 3 and Core V0.10.** Four 10-bit RAW captures passed checksum checks and matched four Olympus JPEGs. Manual ISO and the Exposure OSD were used together during the camera test.
+**Tested on a physical Olympus C-2 / SR973 with Firmware V2.3 Build 3 and Core V0.10.**
+
+EXSpark adds **10-bit CMYG RAW capture**, **Manual ISO** and an **Exposure OSD** to the Olympus C-2. You can save RAW and JPEG together, choose the ISO and see shutter speed, aperture and ISO at half-press.
+
+Four 10-bit RAW captures passed checksum checks and matched four Olympus JPEGs. Manual ISO and the Exposure OSD were used together during the camera test.
 
 [**Download Firmware V2.3 Build 3 + Core V0.10**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10) | [Installation and controls](versions/fw-v2.3-build3-core-v0.10/README.md#installation) | [RAW to DNG](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.1.1-b0003)
 
