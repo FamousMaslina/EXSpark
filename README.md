@@ -2,53 +2,59 @@
 
 [![camerafirmwarehacks: released](https://camerafirmwarehacks.com/badge/exspark.svg)](https://camerafirmwarehacks.com/projects/exspark)
 
-# EXSpark - Custom Firmware for modding old Olympus cameras
+# EXSpark for the Olympus C-2
 
-**Real Physical Camera tested on the Olympus C-2 / SR973**
+**Tested on a physical Olympus C-2 / SR973 with Firmware V2.3 Build 3 and Core V0.10.** Four 10-bit RAW captures passed checksum checks and matched four Olympus JPEGs. Manual ISO and the Exposure OSD were used together during the camera test.
 
-[**Download Firmware V2.2 Build 1 + Core V0.8**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8) · [Installation and controls](versions/fw-v2.2-build1-core-v0.8/README.md) · [RAW extraction](versions/fw-v2.2-build1-core-v0.8/RAW.md)
+[**Download Firmware V2.3 Build 3 + Core V0.10**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10) | [Installation and controls](versions/fw-v2.3-build3-core-v0.10/README.md#installation) | [RAW to DNG](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.1.1-b0003)
 
-## 10-bit CMYG RAW and Exposure OSD
+## 10-bit CMYG RAW
 
-EXSpark adds **10-bit CMYG RAW capture** and an **Exposure OSD** to the Olympus C-2. You can enable either feature on its own or use both together.
+Turn RAW on once to save up to **four RAW + JPEG pairs**. A small badge shows the next file. For example, `RAW:2` means the next capture goes to `RAW0002.BIN`. EXSpark skips filled slots and is designed to switch RAW off after the last available slot.
 
-- **10-bit CMYG RAW** saves both packed sensor fields to SmartMedia alongside the normal Olympus JPEG. RAW arms one shot at a time.
-- **Exposure OSD** displays shutter speed, aperture and ISO while you half-press the shutter.
+> [!WARNING]
+> **Taking another photo after RAW slot 4 may overwrite a RAW file.** Stop at slot 4 and back up all four BIN files and their JPEGs before shooting again. This is a precaution. The offline fifth-shot test made no RAW writes.
 
-| Olympus JPEG | 10-bit CMYG RAW · grayscale preview |
+**FLUSH RAW SLOTS** makes all completed slots available for reuse. The confirmation starts at **NO**. After verifying your backups, select **YES** with DOWN and press OK. Wait for **SLOTS FLUSHED** before enabling RAW again.
+
+## Manual ISO
+
+In live still shooting, press **DOWN** to open the selector. Use **UP/DOWN** to choose **Auto, 100, 141, 200, 283 or 400**. Press **OK** to apply. A shutter press discards an unconfirmed change. ISO MAPPING starts on. Switching it off restores Auto. Shooting digital zoom is disabled. Playback magnification keeps its existing controls.
+
+## Exposure OSD
+
+Half-press the shutter to see shutter speed, aperture and ISO. Build 3 reads the current metered ISO, correcting the previous one-shot display delay. RAW and Exposure start off at power-on.
+
+## One exposure, four views
+
+An Olympus C-2 photographed a Fujifilm FinePix, a box of instax mini film and a Canon PowerShot A620 at **ISO 400, 1/25 s, f/2.8**, flash off. The JPEG is `P1010012.JPG`. The two unedited previews come directly from the [RAWSpark V0.1.1](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.1.1-b0003) DNGs made from `RAW0003.BIN`. The final image is the color conversion edited in Lightroom Classic 12.3.
+
+| 1. Olympus JPEG | 2. Grayscale RAW, unedited |
 | :---: | :---: |
-| ![Camera JPEG of a laptop](versions/fw-v2.2-build1-core-v0.8/preview/jpeg.png) | ![The same exposure decoded from the packed RAW fields](versions/fw-v2.2-build1-core-v0.8/preview/raw.png) |
+| <img src="versions/fw-v2.3-build3-core-v0.10/preview/P1010012.JPG" alt="Olympus JPEG of the FinePix, instax box and PowerShot" width="360"> | <img src="versions/fw-v2.3-build3-core-v0.10/preview/RAW0003-grayscale.png" alt="Unedited grayscale DNG preview of the same exposure" width="360"> |
+| **3. Color RAW, unedited** | **4. Color RAW, edited in Lightroom** |
+| <img src="versions/fw-v2.3-build3-core-v0.10/preview/RAW0003-color.png" alt="Unedited color DNG preview" width="360"> | <img src="versions/fw-v2.3-build3-core-v0.10/preview/RAW0003-lightroom.jpg" alt="Lightroom edit of the color DNG" width="360"> |
 
-One shutter press produced the two images above. The [camera test](versions/fw-v2.2-build1-core-v0.8/evidence/camera.json) recovered **1,944,048 ten-bit samples** across 1,616 columns and 1,203 field rows. The JPEG measures 1,600 × 1,200. Both files agree on 1/2 s at f/2.8.
-
-CMYG stands for cyan, magenta, yellow and green. The preview shows the individual sample intensities in grayscale. The [included extractor](versions/fw-v2.2-build1-core-v0.8/tools/raw.py) preserves the two original fields and writes a ten-bit PGM for each.
-
-**Both settings reset to OFF when the camera restarts.**
-
-**RAW to DNG** · [RAWSpark](https://github.com/FamousMaslina/RAWSpark) converts a local copy of `RAW0001.BIN` to grayscale or experimental color DNG. [Compare both examples](https://github.com/FamousMaslina/RAWSpark#one-exposure-two-dngs) from the camera test above.
+Download the original conversions to compare at full resolution. [Grayscale DNG](https://github.com/FamousMaslina/RAWSpark/releases/download/V0.1.1-b0003/RAW0003-grayscale.dng) | [Color DNG](https://github.com/FamousMaslina/RAWSpark/releases/download/V0.1.1-b0003/RAW0003-color.dng)
 
 ## Get started
 
+[Install the matched pair](versions/fw-v2.3-build3-core-v0.10/README.md#installation) on an Olympus C-2 / SR973 running Global v973u-75. Open the launcher photo in playback and press **OK/MENU**. Use **UP/DOWN** and **OK** to change options. Press **DISPLAY** to close the panel. [See the four camera results](versions/fw-v2.3-build3-core-v0.10/README.md#camera-results) and [extract the packed fields](versions/fw-v2.3-build3-core-v0.10/RAW.md).
+
 > [!WARNING]
-> **Core V0.8 requires Firmware V2.2 Build 1.** Use this build only on an Olympus C-2 / SR973 with Global v973u-75. Back up the card and use reliable power. An interrupted update can leave the camera unusable. DPOF print-order saving remains disabled.
-
-1. Follow the [installation guide](versions/fw-v2.2-build1-core-v0.8/README.md#installation) for the matched firmware, Core, launcher and empty `RAW0001.BIN` slot.
-2. Open the launcher photo in playback. Tap **UP** to show or hide EXSpark and **OK/MENU** to enter the menu.
-3. Select **RAW** or **EXPOSURE** with **UP/DOWN**. Press **OK** to toggle either option and **DISPLAY** to close the menu.
-4. For RAW, take one still and let the camera finish writing both files. Archive the filled slot and JPEG before supplying another blank slot.
-
-The original Olympus updater is preserved. Returning to [stock Global v973u-75](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>) worked on a C-2 with an earlier build. This requires a working updater. Forced recovery remains unverified.
+> Back up SmartMedia and use reliable power. A failed firmware update can leave the camera unusable. DPOF print-order saving is disabled. Normal [stock rollback](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>) worked on a C-2 with an earlier release. Forced recovery remains unverified.
 
 ## Research roadmap
 
 - **P0 · Hybrid memory** remains the top priority. The current build uses the shared Olympus heap and reserves no additional photo-buffer memory.
 - Confirm the exact CMYG row order and crop for color reconstruction.
-- Explore manual exposure, bracketing and persistent preferences.
+- Explore shutter and aperture control, bracketing and persistent preferences.
 
 ## Update log
 
 | Date | Release |
 | --- | --- |
+| 15 Dec 2026 | [Firmware V2.3 Build 3 / Core V0.10](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10) - Four RAW slots, Manual ISO and current ISO in the Exposure OSD |
 | 14 Dec 2026 | [Firmware V2.2 Build 1 / Core V0.8](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8) · Camera-tested 10-bit CMYG RAW capture and an optional Exposure OSD |
 | 11 Dec 2026 | [Firmware V1.4.2 / Core V0.2.2](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.4.2-core-v0.2.2) - navigator and Core-only direction correction |
 | 10 Dec 2026 | [Firmware V1.3.1 / Core V0.1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.3.1) |
@@ -57,9 +63,9 @@ The original Olympus updater is preserved. Returning to [stock Global v973u-75](
 
 ## How RAW fits on the Olympus C-2
 
-**NOR flash.** Firmware V2.2 Build 1 fits the EXSpark bridge into two areas previously used for DPOF print-order saving. Only **746 bytes remain** across those [two regions](versions/fw-v2.2-build1-core-v0.8/source/fw-v2.2-build1/bridge.ld), split between 514 bytes in the formatter and 232 in the writer. The menu, Exposure OSD and RAW extraction logic live in the Core on SmartMedia.
+**NOR flash.** Build 3 uses the [two DPOF regions](versions/fw-v2.3-build3-core-v0.10/source/fw-v2.3-build3/bridge.ld) for the bridge. The formatter has 18 bytes free and the writer has 76. The menu and RAW file handling live in the card-loaded Core.
 
-**RAM.** EXSpark shares a **30 KiB heap** with Olympus. The loader requests 16,319 bytes, and the stock JPEG encoder needs another 4,096 bytes during capture. A single RAW payload is 2,463,744 bytes. To avoid a second full-frame copy, [Core V0.8](versions/fw-v2.2-build1-core-v0.8/source/core-v0.8/raw.c) streams the two fields directly to the card and verifies the data before JPEG encoding begins.
+**RAM.** EXSpark shares a 30 KiB heap with Olympus. The loader requests 16,319 bytes. [Core V0.10](versions/fw-v2.3-build3-core-v0.10/source/core-v0.10/raw.c) streams each 2,463,744-byte payload directly from the two sensor fields, then reads it back and verifies it before JPEG encoding begins.
 
 ### What went wrong in V1.5.x and early V2.0 builds
 
@@ -139,7 +145,7 @@ Created by **[FamousMaslina](https://github.com/FamousMaslina)**.
 Vibecoded with GPT 6.1 Sol (Xhigh) and amazing Astra 6.3 (High). See [credits](CREDITS.md).
 
 > **Technical note:** Checksums, patch maps and validation reports are in the
-> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8)
-> and [technical package](versions/fw-v2.2-build1-core-v0.8/). Earlier
+> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10)
+> and [technical package](versions/fw-v2.3-build3-core-v0.10/). Earlier
 > [NOR research](docs/NOR_FINDINGS.md) is documented separately. Firmware is
 > experimental; DPOF saving is disabled and forced recovery is not established.

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-15",
+  "camera": "Olympus C-2 / SR973 Global v973u-75",
+  "firmware": {
+    "version": "2.3-Build3",
+    "path": "Firmware/firmware.bin",
+    "sha256": "95156a8011110310663c668923d7d369f7e8f8a40d8043e5c287cb9774e81e5a"
+  },
+  "installed_firmware_readback": false,
+  "core": {
+    "version": "0.10",
+    "path": "card/EXSPARK/CORE/CORE.BIN",
+    "sha256": "1bff7529fc05b9026ce1400dd004db828f0d9cda12955078895134408a55fe3a"
+  },
+  "core_file_verified": true,
+  "all_four_header_and_payload_crcs_verified": true,
+  "iso_source": "Olympus JPEG EXIF",
+  "manual_iso_and_exposure_osd_used_together": true,
+  "reported_fifth_shot": "JPEG only, outside the four verified pairs",
+  "pairs": [
+    {
+      "raw": "RAW0001.BIN",
+      "jpeg": "P1010010.JPG",
+      "jpeg_iso": 100,
+      "shutter": "1/6",
+      "aperture": 2.8,
+      "raw_sha256": "54bd102f27dd82ca78e81caab4845459e0ffa3bddf8a06748cac490753e97ec5",
+      "jpeg_sha256": "536e4d2ab3a5a0d7cb10fbe83d165f1f9857214d07ed81a6e07fae3ea4f30b67",
+      "raw_crc32": "0x1385c6df",
+      "brightness_correlation": 0.99476
+    },
+    {
+      "raw": "RAW0002.BIN",
+      "jpeg": "P1010011.JPG",
+      "jpeg_iso": 200,
+      "shutter": "1/13",
+      "aperture": 2.8,
+      "raw_sha256": "7521bc237437202a741f2458880e495918ba10fb94d19ec29ee8b5264ad52752",
+      "jpeg_sha256": "7eba76e0a5db3b98b41226ba36db06da29dad46319bca3129f5fe6ad69970b24",
+      "raw_crc32": "0x1207f447",
+      "brightness_correlation": 0.99328
+    },
+    {
+      "raw": "RAW0003.BIN",
+      "jpeg": "P1010012.JPG",
+      "jpeg_iso": 400,
+      "shutter": "1/25",
+      "aperture": 2.8,
+      "raw_sha256": "4006939577d4f8f6be2e8e0c483bca57ab583e7a1982dc6c41766fb54a72837e",
+      "jpeg_sha256": "25e9047d38887bc4aed01cd6fad034e091f844adaade716725b4bd4a1c9b5709",
+      "raw_crc32": "0x45e320c6",
+      "brightness_correlation": 0.99346
+    },
+    {
+      "raw": "RAW0004.BIN",
+      "jpeg": "P1010013.JPG",
+      "jpeg_iso": 100,
+      "shutter": "1/5",
+      "aperture": 2.8,
+      "raw_sha256": "faa2732331dd8ac12abc78ec338b5c78f77a4bc229aa23f498cf730bfd7d8c25",
+      "jpeg_sha256": "9f5cff74473177d0324ce70a319f62c24de4865cfe3d9e99e7a19c42cde556b6",
+      "raw_crc32": "0x5cbaa38f",
+      "brightness_correlation": 0.99
+    }
+  ],
+  "pairing": "40x40 blocks of square-root RAW sample vs JPEG luminance, provisional crop. Pairing by unique shutter and frame order. EXIF verified with APP1 parser and Pillow."
+}

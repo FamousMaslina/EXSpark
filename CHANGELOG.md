@@ -1,5 +1,12 @@
 # Changelog
 
+## [Firmware V2.3 Build 3 / Core V0.10](versions/fw-v2.3-build3-core-v0.10/README.md) - 15 December 2026
+
+- Save up to four 10-bit CMYG RAW files alongside the Olympus JPEGs. The live badge shows the next slot. Confirm FLUSH RAW SLOTS only after backing up all captures.
+- Select Auto, 100, 141, 200, 283 or 400 with DOWN in live still photography. ISO MAPPING starts on. Shooting digital zoom is disabled.
+- Show current metered ISO in the Exposure OSD. Manual ISO and the display were used together on a physical C-2.
+- Verify four camera pairs and compare the ISO 400 scene in the Olympus JPEG, two unedited RAWSpark DNG previews and a Lightroom edit.
+
 ## [Firmware V2.2 Build 1 / Core V0.8](versions/fw-v2.2-build1-core-v0.8/README.md) - 14 December 2026
 
 - Add one-shot 10-bit CMYG RAW alongside the Olympus JPEG. A physical C-2 capture passed header and payload CRC checks and yielded 1,944,048 samples.

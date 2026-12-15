@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "synthetic_file": "975125b893a9b8653aa02b4fd9e626210a472bf7805318fa645e2565c68ee466",
+  "core": "1bff7529fc05b9026ce1400dd004db828f0d9cda12955078895134408a55fe3a",
+  "firmware": "95156a8011110310663c668923d7d369f7e8f8a40d8043e5c287cb9774e81e5a",
+  "stock_payload": "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+  "matched_pgm_positions": 1944048,
+  "matched_native_reader_positions": 192,
+  "preview_checked": true,
+  "refusals": 35,
+  "metadata": {
+    "format": "EXR1",
+    "slot_id": "000000ed",
+    "payload_crc32": "00567815",
+    "file_sha256": "975125b893a9b8653aa02b4fd9e626210a472bf7805318fa645e2565c68ee466",
+    "core_body_crc32": "a2369616",
+    "source_addresses": [
+      "0x010ae800",
+      "0x011dd800"
+    ],
+    "rows": [
+      602,
+      601
+    ],
+    "width": 1616,
+    "stride": 2048,
+    "gap_included": false,
+    "packed_bits": 10,
+    "exposure_words": [
+      800,
+      28
+    ],
+    "mode_word": "0xf",
+    "preview": "A first, alternating rows. Linear value >> 2. Physical order unverified.",
+    "fields": {
+      "A": {
+        "minimum": 0,
+        "maximum": 1023,
+        "sha256": "1da19137a0806ae86458b7d797d411d04997ce0dc05e6f4352fb8a2e89dfdff6",
+        "diag5_sample": "2e29f772576b3a7fb3ea843e12229fd02fa639c2afc469c7420dfbd738639b9cdaba17dcecc0bd83a8016a83a97cb99b9ad8c0799f8b4a0d5f939a813db3f269"
+      },
+      "B": {
+        "minimum": 0,
+        "maximum": 1023,
+        "sha256": "02ae5fbb3ce27687f779d064b466cb4512057e333750ffd38939f6f644a37f47",
+        "diag5_sample": "03e76eab880cd2d6b052395f0614b0f91ca2dac7563b3146f33fc589e0be7d3d8ce81bbc9e7f40e5c49ab587cee49be48943b1a87f9022851ffe43ac5a6a3983"
+      }
+    }
+  }
+}

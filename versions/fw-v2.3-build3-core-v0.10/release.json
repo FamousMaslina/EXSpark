@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-15",
+  "base": "Olympus C-2 / SR973 Global v973u-75",
+  "abi": 1,
+  "stock_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+  "firmware": {
+    "version": "2.3-Build3",
+    "path": "Firmware/firmware.bin",
+    "sha256": "95156a8011110310663c668923d7d369f7e8f8a40d8043e5c287cb9774e81e5a"
+  },
+  "core": {
+    "version": "0.10",
+    "path": "card/EXSPARK/CORE/CORE.BIN",
+    "sha256": "1bff7529fc05b9026ce1400dd004db828f0d9cda12955078895134408a55fe3a"
+  },
+  "parents": {
+    "firmware": {
+      "version": "2.3-Build2",
+      "path": "Firmware/firmware.bin",
+      "sha256": "38853258ded6209534d51187567188405119a92c23b5a644c36fc443b64b971a"
+    },
+    "core": {
+      "version": "0.9.1",
+      "path": "card/EXSPARK/CORE/CORE.BIN",
+      "sha256": "837a3a235b64259cd34f6b01b4f2e558be90f18aaa4943002ebeea8fb3be341e"
+    }
+  },
+  "priority": "P0 independent hybrid memory",
+  "raw_format": "EXR1",
+  "status": "Camera tested",
+  "physical_validation": true,
+  "verified_sensor_frame": false,
+  "tier2_bytes": 0,
+  "shared_heap_bytes": 30720,
+  "loader_request_bytes": 16319,
+  "core_file_bytes": 14868,
+  "core_image_bytes": 12824,
+  "core_resident_bytes": 15272,
+  "formatter_bytes": 8570,
+  "writer_bytes": 2680,
+  "feature": "Four RAW slots, confirmed flush and current metered ISO",
+  "default_iso_mapping": true,
+  "shooting_digital_zoom": false,
+  "iso_choices": [
+    "Auto",
+    100,
+    141,
+    200,
+    283,
+    400
+  ],
+  "default_iso": "Auto",
+  "iso_context": "live still photo only",
+  "physical_gain_verified": false,
+  "keys": {
+    "open": "DOWN",
+    "navigate": [
+      "UP",
+      "DOWN"
+    ],
+    "apply": "OK"
+  },
+  "additional_NOR_bytes": 0,
+  "default_raw": false,
+  "default_exposure": false,
+  "raw_slots": [
+    "card/RAW0001.BIN",
+    "card/RAW0002.BIN",
+    "card/RAW0003.BIN",
+    "card/RAW0004.BIN"
+  ],
+  "automatic_stop": true,
+  "released_header": "EXF1",
+  "default_flush_confirmation": false,
+  "slot_bytes": 2464256,
+  "payload_bytes": 2463744,
+  "rows": [
+    602,
+    601
+  ],
+  "stride_bytes": 2048,
+  "scanner_width": 1616,
+  "tag": "fw-v2.3-build3-core-v0.10",
+  "camera_evidence": "evidence/camera.json",
+  "camera_scope": "Four RAW and JPEG pairs. Manual ISO and Exposure OSD used together. No installed firmware readback.",
+  "exposure_osd": true,
+  "settings_persist": false,
+  "dng_converter": "https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.1.1-b0003",
+  "sample_bits": 10,
+  "filter_family": "CMYG",
+  "launcher_sha256": "f63e594584d5327bd8c2ddf24d901fea4486071201d5f08edaa865d733c1c85b"
+}

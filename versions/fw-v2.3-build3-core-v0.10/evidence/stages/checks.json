@@ -1,0 +1,552 @@
+{
+  "status": "passed",
+  "scope": "External verification of the RAW pair with Full V3.4 NativeBlocks.\nThe original Global control reserves an equal-sized stock block. The encoder\ndispatcher, malloc/free, queue publication and two application save callers are\nnative. Capture and save are separate fragments. Explicitly substitute the codec\nworkers, filename generation, metadata, card driver and MCU. A known camera JPEG\nis supplied as the codec output. Never contacts hardware or creates camera evidence.",
+  "firmware": {
+    "version": "2.3-Build3",
+    "path": "Firmware/firmware.bin",
+    "sha256": "95156a8011110310663c668923d7d369f7e8f8a40d8043e5c287cb9774e81e5a"
+  },
+  "core": {
+    "version": "0.10",
+    "path": "card/EXSPARK/CORE/CORE.BIN",
+    "sha256": "1bff7529fc05b9026ce1400dd004db828f0d9cda12955078895134408a55fe3a"
+  },
+  "stock": {
+    "region": "global",
+    "version": "v973u-75",
+    "path": "fw\\OLYMPUS_C-2\\C-2\\Firmware v973u-75\\Firmware.bin",
+    "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+    "payload_sha256": "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+    "package_bytes": 950156,
+    "header_bytes": 96,
+    "load_base": "0x10000",
+    "payload_bytes": 950060,
+    "end_exclusive": "0xf7f2c"
+  },
+  "cases": [
+    {
+      "scenario": "null",
+      "capture": {
+        "stop": "0x94380",
+        "commands": [
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200"
+        ],
+        "delays": [
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240
+        ],
+        "mmio": [
+          [
+            "0xa001e4",
+            "0x33311331"
+          ],
+          [
+            "0xa001e8",
+            "0x113130"
+          ],
+          [
+            "0xa00514",
+            "0x0"
+          ],
+          [
+            "0xa001e4",
+            "0x301"
+          ],
+          [
+            "0xa001e8",
+            "0x113000"
+          ]
+        ],
+        "workers": []
+      },
+      "save": null
+    },
+    {
+      "scenario": "early",
+      "capture": {
+        "stop": "0x94380",
+        "commands": [
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200"
+        ],
+        "delays": [
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240
+        ],
+        "mmio": [
+          [
+            "0xa001e4",
+            "0x33311331"
+          ],
+          [
+            "0xa001e8",
+            "0x113130"
+          ],
+          [
+            "0xa00514",
+            "0x0"
+          ],
+          [
+            "0xa0075c",
+            "0x0"
+          ],
+          [
+            "0xa001e4",
+            "0x301"
+          ],
+          [
+            "0xa001e8",
+            "0x113000"
+          ]
+        ],
+        "workers": [
+          "0xbbdfc",
+          "0xbc914",
+          "0xbfe9c"
+        ]
+      },
+      "save": null
+    },
+    {
+      "scenario": "late",
+      "capture": {
+        "stop": "0x94380",
+        "commands": [
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200",
+          "00000200"
+        ],
+        "delays": [
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240,
+          240
+        ],
+        "mmio": [
+          [
+            "0xa001e4",
+            "0x33311331"
+          ],
+          [
+            "0xa001e8",
+            "0x113130"
+          ],
+          [
+            "0xa00514",
+            "0x0"
+          ],
+          [
+            "0xa0075c",
+            "0x0"
+          ],
+          [
+            "0xa001e4",
+            "0x301"
+          ],
+          [
+            "0xa001e8",
+            "0x113000"
+          ]
+        ],
+        "workers": [
+          "0xbbdfc",
+          "0xbc914",
+          "0xbfe9c",
+          "0xbbbbc"
+        ]
+      },
+      "save": null
+    },
+    {
+      "scenario": "success",
+      "capture": {
+        "stop": "0x93c50",
+        "commands": [],
+        "delays": [],
+        "mmio": [
+          [
+            "0xa001e4",
+            "0x33311331"
+          ],
+          [
+            "0xa001e8",
+            "0x113130"
+          ],
+          [
+            "0xa00514",
+            "0x0"
+          ],
+          [
+            "0xa0075c",
+            "0x0"
+          ],
+          [
+            "0xa001e4",
+            "0x301"
+          ],
+          [
+            "0xa001e8",
+            "0x113000"
+          ]
+        ],
+        "workers": [
+          "0xbbdfc",
+          "0xbc914",
+          "0xbfe9c",
+          "0xbbbbc"
+        ]
+      },
+      "save": {
+        "route": 0,
+        "injected_error": false,
+        "events": [
+          "open",
+          "write",
+          "close",
+          "open",
+          "close"
+        ],
+        "request_lengths": [
+          372025
+        ],
+        "driver_bytes": 372025,
+        "driver_sha256": "72b5b4a3f0807df7963f5503b8cacabd811b5008c2a4c99f9ca09d3bc7425b10",
+        "sticky_status": "0x0",
+        "stock_close_wrapper_returned": true
+      }
+    },
+    {
+      "scenario": "success",
+      "capture": {
+        "stop": "0x93c50",
+        "commands": [],
+        "delays": [],
+        "mmio": [
+          [
+            "0xa001e4",
+            "0x33311331"
+          ],
+          [
+            "0xa001e8",
+            "0x113130"
+          ],
+          [
+            "0xa00514",
+            "0x0"
+          ],
+          [
+            "0xa0075c",
+            "0x0"
+          ],
+          [
+            "0xa001e4",
+            "0x301"
+          ],
+          [
+            "0xa001e8",
+            "0x113000"
+          ]
+        ],
+        "workers": [
+          "0xbbdfc",
+          "0xbc914",
+          "0xbfe9c",
+          "0xbbbbc"
+        ]
+      },
+      "save": {
+        "route": 1,
+        "injected_error": false,
+        "events": [
+          "open",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "close"
+        ],
+        "request_lengths": [
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          3385
+        ],
+        "driver_bytes": 372025,
+        "driver_sha256": "72b5b4a3f0807df7963f5503b8cacabd811b5008c2a4c99f9ca09d3bc7425b10",
+        "sticky_status": "0x0",
+        "stock_close_wrapper_returned": true
+      }
+    },
+    {
+      "scenario": "success",
+      "capture": {
+        "stop": "0x93c50",
+        "commands": [],
+        "delays": [],
+        "mmio": [
+          [
+            "0xa001e4",
+            "0x33311331"
+          ],
+          [
+            "0xa001e8",
+            "0x113130"
+          ],
+          [
+            "0xa00514",
+            "0x0"
+          ],
+          [
+            "0xa0075c",
+            "0x0"
+          ],
+          [
+            "0xa001e4",
+            "0x301"
+          ],
+          [
+            "0xa001e8",
+            "0x113000"
+          ]
+        ],
+        "workers": [
+          "0xbbdfc",
+          "0xbc914",
+          "0xbfe9c",
+          "0xbbbbc"
+        ]
+      },
+      "save": {
+        "route": 0,
+        "injected_error": true,
+        "events": [
+          "open",
+          "write"
+        ],
+        "request_lengths": [
+          372025
+        ],
+        "driver_bytes": 0,
+        "driver_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sticky_status": "0x1",
+        "stock_close_wrapper_returned": true
+      }
+    },
+    {
+      "scenario": "success",
+      "capture": {
+        "stop": "0x93c50",
+        "commands": [],
+        "delays": [],
+        "mmio": [
+          [
+            "0xa001e4",
+            "0x33311331"
+          ],
+          [
+            "0xa001e8",
+            "0x113130"
+          ],
+          [
+            "0xa00514",
+            "0x0"
+          ],
+          [
+            "0xa0075c",
+            "0x0"
+          ],
+          [
+            "0xa001e4",
+            "0x301"
+          ],
+          [
+            "0xa001e8",
+            "0x113000"
+          ]
+        ],
+        "workers": [
+          "0xbbdfc",
+          "0xbc914",
+          "0xbfe9c",
+          "0xbbbbc"
+        ]
+      },
+      "save": {
+        "route": 1,
+        "injected_error": true,
+        "events": [
+          "open",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write",
+          "write"
+        ],
+        "request_lengths": [
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          15360,
+          3385
+        ],
+        "driver_bytes": 0,
+        "driver_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sticky_status": "0x1",
+        "stock_close_wrapper_returned": true
+      }
+    }
+  ],
+  "stock_matched": true
+}
