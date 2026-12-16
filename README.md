@@ -115,9 +115,12 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 ## Other potential EXSpark candidates
 
-EXSpark's next target is the **Minolta DiMAGE X (model 2776)**. Its SPARC-based
+**The Konica Minolta DiMAGE Z2 is EXSpark's next target.** Work will begin
+once a physical Z2 is in hand. Compatibility is still unconfirmed.
+
+The **Minolta DiMAGE X (model 2776)** remains a promising candidate. Its SPARC-based
 architecture, AD9848 imaging front end, similar update screens and DscCalDi
-service-tool family make it a promising relative of the C-2. Photographs from
+service-tool family suggest a link to the C-2. Photographs from
 both cameras also share the same layout for 43 standard EXIF entries and other
 distinctive metadata and thumbnail conventions. These findings support a
 shared software lineage, but DiMAGE X executable firmware has not yet been
