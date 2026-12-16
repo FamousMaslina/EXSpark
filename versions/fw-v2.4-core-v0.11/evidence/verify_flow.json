@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "events": [
+    "0x68f14",
+    "0x6f390",
+    "0x9f8c0"
+  ],
+  "firmware_sha256": "ae81dfd30106fbbfa2503ebb6a45fc7461cb43d8ad7462b41f8abf4cfd15000d",
+  "core_sha256": "d01e4b7beb62dbc4a7d681c990b46edf4616ff00f69fec41cacdc69ba44044e4",
+  "stock_name_restored": true,
+  "loader_did_not_run_before_JPEG_launch": true,
+  "scope": "Native unchanged caller, rejection branches and name copy. Stock display setup substituted; stops before ASIC JPEG launch. No camera rendering claim."
+}

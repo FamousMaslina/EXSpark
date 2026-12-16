@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-16",
+  "camera": "Olympus C-2 / SR973 Global v973u-75",
+  "firmware": {
+    "version": "2.4",
+    "path": "Firmware/firmware.bin",
+    "sha256": "ae81dfd30106fbbfa2503ebb6a45fc7461cb43d8ad7462b41f8abf4cfd15000d"
+  },
+  "core": {
+    "version": "0.11",
+    "path": "card/EXSPARK/CORE/CORE.BIN",
+    "sha256": "d01e4b7beb62dbc4a7d681c990b46edf4616ff00f69fec41cacdc69ba44044e4"
+  },
+  "core_file_verified": true,
+  "installed_firmware_readback": false,
+  "standard_modes_camera_tested": [
+    "AUTO",
+    "A",
+    "S",
+    "M"
+  ],
+  "experimental_shutter_speeds_camera_tested": false,
+  "scope": "Physical camera testing confirmed for AUTO, A, S and M. The eight saved JPEGs were checked through TIFF/EXIF and Windows Imaging Component. The final shot was identified as Manual. The stock EXIF program field does not distinguish EXSpark modes. Exposure values are recorded metadata.",
+  "images": [
+    {
+      "file": "P1010010.JPG",
+      "seconds": "1/5",
+      "f_number": 9.0,
+      "iso": 400,
+      "flash": 0
+    },
+    {
+      "file": "P1010011.JPG",
+      "seconds": "1/2",
+      "f_number": 9.0,
+      "iso": 400,
+      "flash": 0
+    },
+    {
+      "file": "P1010012.JPG",
+      "seconds": "1/10",
+      "f_number": 5.6,
+      "iso": 400,
+      "flash": 0
+    },
+    {
+      "file": "P1010013.JPG",
+      "seconds": "1/40",
+      "f_number": 2.8,
+      "iso": 400,
+      "flash": 0
+    },
+    {
+      "file": "P1010014.JPG",
+      "seconds": "1/250",
+      "f_number": 2.8,
+      "iso": 400,
+      "flash": 0
+    },
+    {
+      "file": "P1010015.JPG",
+      "seconds": "1/500",
+      "f_number": 2.8,
+      "iso": 400,
+      "flash": 0
+    },
+    {
+      "file": "P1010016.JPG",
+      "seconds": "1",
+      "f_number": 9.0,
+      "iso": 100,
+      "flash": 0
+    },
+    {
+      "file": "P1010017.JPG",
+      "seconds": "1/2",
+      "f_number": 5.6,
+      "iso": 100,
+      "flash": 0
+    }
+  ]
+}

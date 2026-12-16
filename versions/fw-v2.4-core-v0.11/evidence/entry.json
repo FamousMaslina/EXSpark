@@ -1,0 +1,104 @@
+{
+  "status": "passed",
+  "firmware": "ae81dfd30106fbbfa2503ebb6a45fc7461cb43d8ad7462b41f8abf4cfd15000d",
+  "core": "d01e4b7beb62dbc4a7d681c990b46edf4616ff00f69fec41cacdc69ba44044e4",
+  "scope": "Autoload from a synthetic card, physical key codes delivered to the patched\nCALLs, then run original still entry through its working ISO store. Stop before\nsensor operation. Substitute listed services and one scripted monitor write.",
+  "cases": [
+    {
+      "autoload_ticks": 32,
+      "selector": 0,
+      "seed": 100,
+      "services_and_stop": [
+        "0x92080",
+        "0x91bb0",
+        "0x92080",
+        "0x2bdec",
+        "0x4e2b0",
+        "0x491b0",
+        "0x5a404",
+        "0x49484",
+        "0x5237c"
+      ]
+    },
+    {
+      "autoload_ticks": 32,
+      "selector": 5,
+      "seed": 100,
+      "services_and_stop": [
+        "0x92080",
+        "0x91bb0",
+        "0x92080",
+        "0x2bdec",
+        "0x4e2b0",
+        "0x491b0",
+        "0x5a404",
+        "0x49484",
+        "0x5237c"
+      ]
+    },
+    {
+      "autoload_ticks": 32,
+      "selector": 1,
+      "seed": 141,
+      "services_and_stop": [
+        "0x92080",
+        "0x91bb0",
+        "0x92080",
+        "0x2bdec",
+        "0x4e2b0",
+        "0x491b0",
+        "0x5a404",
+        "0x49484",
+        "0x5237c"
+      ]
+    },
+    {
+      "autoload_ticks": 32,
+      "selector": 2,
+      "seed": 200,
+      "services_and_stop": [
+        "0x92080",
+        "0x91bb0",
+        "0x92080",
+        "0x2bdec",
+        "0x4e2b0",
+        "0x491b0",
+        "0x5a404",
+        "0x49484",
+        "0x5237c"
+      ]
+    },
+    {
+      "autoload_ticks": 32,
+      "selector": 3,
+      "seed": 283,
+      "services_and_stop": [
+        "0x92080",
+        "0x91bb0",
+        "0x92080",
+        "0x2bdec",
+        "0x4e2b0",
+        "0x491b0",
+        "0x5a404",
+        "0x49484",
+        "0x5237c"
+      ]
+    },
+    {
+      "autoload_ticks": 32,
+      "selector": 4,
+      "seed": 400,
+      "services_and_stop": [
+        "0x92080",
+        "0x91bb0",
+        "0x92080",
+        "0x2bdec",
+        "0x4e2b0",
+        "0x491b0",
+        "0x5a404",
+        "0x49484",
+        "0x5237c"
+      ]
+    }
+  ]
+}

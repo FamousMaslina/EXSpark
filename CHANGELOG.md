@@ -1,5 +1,12 @@
 # Changelog
 
+## [Firmware V2.4 / Core V0.11](versions/fw-v2.4-core-v0.11/README.md) - 16 December 2026
+
+- Switch between AUTO, A, S and M with UP. All four standard modes are fully camera-tested on an Olympus C-2.
+- Choose ISO in every mode. Use the M-only half-press EV meter independently of the Exposure OSD.
+- Add an optional Experimental Shutter Speeds setting. The extra speeds are off by default and have only been tested offline.
+- Convert V0.11 RAW slots with [RAWSpark V0.1.2 Build 0004](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.1.2-b0004).
+
 ## [Firmware V2.3 Build 3 / Core V0.10](versions/fw-v2.3-build3-core-v0.10/README.md) - 15 December 2026
 
 - Save up to four 10-bit CMYG RAW files alongside the Olympus JPEGs. The live badge shows the next slot. Confirm FLUSH RAW SLOTS only after backing up all captures.

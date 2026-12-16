@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "firmware": "ae81dfd30106fbbfa2503ebb6a45fc7461cb43d8ad7462b41f8abf4cfd15000d",
+  "core": "d01e4b7beb62dbc4a7d681c990b46edf4616ff00f69fec41cacdc69ba44044e4",
+  "scope": "Full V3.4. Replay the Global movie timing CALL with explicit timing\ninputs, compared to the unmodified stock package. No sensor or shutter.",
+  "movie": [
+    {
+      "input_us": 50,
+      "word": 261,
+      "inverse_us": 102
+    },
+    {
+      "input_us": 100,
+      "word": 261,
+      "inverse_us": 102
+    },
+    {
+      "input_us": 101,
+      "word": 261,
+      "inverse_us": 102
+    },
+    {
+      "input_us": 102,
+      "word": 261,
+      "inverse_us": 102
+    },
+    {
+      "input_us": 200,
+      "word": 261,
+      "inverse_us": 102
+    },
+    {
+      "input_us": 228,
+      "word": 261,
+      "inverse_us": 102
+    },
+    {
+      "input_us": 229,
+      "word": 260,
+      "inverse_us": 229
+    },
+    {
+      "input_us": 500,
+      "word": 258,
+      "inverse_us": 483
+    },
+    {
+      "input_us": 1000,
+      "word": 254,
+      "inverse_us": 991
+    },
+    {
+      "input_us": 1250,
+      "word": 252,
+      "inverse_us": 1245
+    },
+    {
+      "input_us": 2500,
+      "word": 243,
+      "inverse_us": 2389
+    },
+    {
+      "input_us": 10000,
+      "word": 184,
+      "inverse_us": 9888
+    },
+    {
+      "input_us": 33299,
+      "word": 0,
+      "inverse_us": 33275
+    }
+  ],
+  "earlier_offline_still_comparison": {
+    "firmware": "c12a993204cb965223b3c9c172f1f989e983e82cfbc8e7eae5396397bba22e21",
+    "core": "7107e7df7c6ea6a3fb04fba4f2adc5dbe4405652d67e9678ebfd6efd0a0d3e9c",
+    "rows": [
+      {
+        "index": 36,
+        "requested_us": 1000,
+        "periods": 0,
+        "waits": 1,
+        "timing_word": 249,
+        "wrapped": false,
+        "stock_reconstructed_us": 1127,
+        "half_press_report": "0x2710",
+        "late_report": "0x1f40"
+      },
+      {
+        "index": 37,
+        "requested_us": 500,
+        "periods": 0,
+        "waits": 1,
+        "timing_word": 249,
+        "wrapped": false,
+        "stock_reconstructed_us": 1127,
+        "half_press_report": "0x4e20",
+        "late_report": "0x1f40"
+      }
+    ]
+  }
+}

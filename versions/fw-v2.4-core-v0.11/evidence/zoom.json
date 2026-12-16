@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "firmware": "ae81dfd30106fbbfa2503ebb6a45fc7461cb43d8ad7462b41f8abf4cfd15000d",
+  "core": "d01e4b7beb62dbc4a7d681c990b46edf4616ff00f69fec41cacdc69ba44044e4",
+  "scope": "Full V3.4 native class-7 dispatch and menu on synthetic SDRAM.\nUse previous firmware as a positive control for each zoom entry.\nSubstitute idle timer, stock preview and settings notification.\nNo physical inputs, persistence or imaging are emulated.",
+  "routes": [
+    {
+      "mode": 0,
+      "key": 10,
+      "prior": "0xa4900",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 0,
+      "key": 11,
+      "prior": "0xa4900",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 0,
+      "key": 15,
+      "prior": "0x200000",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 0,
+      "key": 0,
+      "prior": "0x200000",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 15,
+      "key": 10,
+      "prior": "0xa4900",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 15,
+      "key": 11,
+      "prior": "0xa4900",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 15,
+      "key": 15,
+      "prior": "0x200000",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 15,
+      "key": 0,
+      "prior": "0x200000",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 150,
+      "key": 10,
+      "prior": "0xa4900",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 150,
+      "key": 11,
+      "prior": "0xa4900",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 150,
+      "key": 15,
+      "prior": "0x200000",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 150,
+      "key": 0,
+      "prior": "0x200000",
+      "candidate": "0x200000"
+    },
+    {
+      "mode": 1,
+      "key": 10,
+      "prior": "0xabe00",
+      "candidate": "0xabe00"
+    },
+    {
+      "mode": 1,
+      "key": 11,
+      "prior": "0xabe00",
+      "candidate": "0xabe00"
+    },
+    {
+      "mode": 1,
+      "key": 15,
+      "prior": "0xabe00",
+      "candidate": "0xabe00"
+    },
+    {
+      "mode": 1,
+      "key": 0,
+      "prior": "0xabe00",
+      "candidate": "0xabe00"
+    }
+  ],
+  "preview": [
+    {
+      "site": "0xa766c",
+      "target": "0xa4900",
+      "kind": "direct_call"
+    },
+    {
+      "site": "0xa7ed4",
+      "target": "0xa4900",
+      "kind": "direct_call"
+    },
+    {
+      "site": "0xaa624",
+      "target": "0xa4900",
+      "kind": "direct_call"
+    }
+  ],
+  "toggle": [
+    "default ON",
+    "200",
+    "OFF clears to Auto",
+    "no live zoom or selector",
+    "OK forwarded",
+    "ON reopens Auto",
+    "100"
+  ]
+}

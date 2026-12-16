@@ -4,13 +4,9 @@
 
 # EXSpark for the Olympus C-2
 
-**Tested on a physical Olympus C-2 / SR973 with Firmware V2.3 Build 3 and Core V0.10.**
+**Firmware V2.4 + Core V0.11** brings aperture priority, shutter priority and full manual control to the Olympus C-2. Save 10-bit RAW alongside the Olympus JPEG, choose ISO in every mode and check exposure at half-press.
 
-EXSpark adds **10-bit CMYG RAW capture**, **Manual ISO** and an **Exposure OSD** to the Olympus C-2. You can save RAW and JPEG together, choose the ISO and see shutter speed, aperture and ISO at half-press.
-
-Four 10-bit RAW captures passed checksum checks and matched four Olympus JPEGs. Manual ISO and the Exposure OSD were used together during the camera test.
-
-[**Download Firmware V2.3 Build 3 + Core V0.10**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10) | [Installation and controls](versions/fw-v2.3-build3-core-v0.10/README.md#installation) | [RAW to DNG](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.1.1-b0003)
+[**Download Firmware V2.4 + Core V0.11**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.4-core-v0.11) · [Installation](versions/fw-v2.4-core-v0.11/README.md#installation) · [RAWSpark V0.1.2 for Windows](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.1.2-b0004)
 
 ## 10-bit CMYG RAW
 
@@ -21,17 +17,36 @@ Turn RAW on once to save up to **four RAW + JPEG pairs**. A small badge shows th
 
 **FLUSH RAW SLOTS** makes all completed slots available for reuse. The confirmation starts at **NO**. After verifying your backups, select **YES** with DOWN and press OK. Wait for **SLOTS FLUSHED** before enabling RAW again.
 
-## Manual ISO
+## New in V2.4 · AUTO, A, S and M
 
-In live still shooting, press **DOWN** to open the selector. Use **UP/DOWN** to choose **Auto, 100, 141, 200, 283 or 400**. Press **OK** to apply. A shutter press discards an unconfirmed change. ISO MAPPING starts on. Switching it off restores Auto. Shooting digital zoom is disabled. Playback magnification keeps its existing controls.
+**All four standard shooting modes are fully camera-tested on the Olympus C-2.** Press **UP** in live still view to cycle through them. The current mode appears in the upper-right corner.
 
-## Exposure OSD
+| Mode | What you control |
+| --- | --- |
+| **AUTO** · Olympus automatic | Keep the usual automatic exposure, Macro, Flash and menu controls. |
+| **A** · Aperture priority | Choose f/2.8, f/5.6 or f/9.1 with LEFT/RIGHT. Olympus sets the shutter speed. |
+| **S** · Shutter priority | Choose a shutter speed with LEFT/RIGHT. EXSpark selects an aperture from the meter reading. |
+| **M** · Manual | Select the aperture or shutter panel with LEFT/RIGHT. Press OK to edit, adjust with LEFT/RIGHT and press OK again to apply. Double-press OK for the Olympus menu. |
 
-Half-press the shutter to see shutter speed, aperture and ISO. Build 3 reads the current metered ISO, correcting the previous one-shot display delay. RAW and Exposure start off at power-on.
+Changes in A and S apply immediately. Half-press hides the adjustment panels. In M, the **EV meter** shows how your setting compares with the camera reading, even with Exposure OSD off. A reading of +1.0 EV means twice the recommended exposure time at the current aperture and ISO.
+
+| Manual controls | Half-press in M with Exposure on |
+| :---: | :---: |
+| <img src="versions/fw-v2.4-core-v0.11/evidence/manual.png" alt="Manual mode with the aperture panel selected and shutter at 1/80 s" width="360"> | <img src="versions/fw-v2.4-core-v0.11/evidence/ev-1-2.png" alt="Manual EV meter at plus one stop above the exposure readout" width="360"> |
+
+*Screen previews rendered from the Core in emulation.*
+
+**Only the experimental shutter speeds are untested on camera.** The **Experimental Shutter Speeds** option starts **OFF**. The standard list has 33 settings from 2 s to 1/800 s. Turning it on adds 2.5 s, 3.2 s, 4 s and 1/1000 s, marked with `!`. Actual timing can differ. The simulated 1/1000 s request produced a late 1/800 s label. Leave the option off for normal shooting.
+
+## Manual ISO and Exposure OSD
+
+Press **DOWN** in any shooting mode, choose Auto, 100, 141, 200, 283 or 400 with **UP/DOWN** and confirm with **OK**. While the ISO window is open, UP only moves the highlight. Half-press cancels unconfirmed changes.
+
+Enable **Exposure** in playback to see shutter, aperture and current ISO at half-press. RAW and Exposure start off. ISO MAPPING starts on and disabling it restores automatic ISO. Shooting digital zoom remains disabled. Playback magnification keeps its Olympus controls.
 
 ## One exposure, four views
 
-An Olympus C-2 photographed a Fujifilm FinePix, a box of instax mini film and a Canon PowerShot A620 at **ISO 400, 1/25 s, f/2.8**, flash off. The JPEG is `P1010012.JPG`. The two unedited previews come directly from the [RAWSpark V0.1.1](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.1.1-b0003) DNGs made from `RAW0003.BIN`. The final image is the color conversion edited in Lightroom Classic 12.3.
+In the earlier Core V0.10 RAW test, an Olympus C-2 photographed a Fujifilm FinePix, a box of instax mini film and a Canon PowerShot A620 at **ISO 400, 1/25 s, f/2.8**, flash off. The JPEG is `P1010012.JPG`. The two unedited previews come directly from the [RAWSpark V0.1.1](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.1.1-b0003) DNGs made from `RAW0003.BIN`. The final image is the color conversion edited in Lightroom Classic 12.3.
 
 | 1. Olympus JPEG | 2. Grayscale RAW, unedited |
 | :---: | :---: |
@@ -43,7 +58,7 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 ## Get started
 
-[Install the matched pair](versions/fw-v2.3-build3-core-v0.10/README.md#installation) on an Olympus C-2 / SR973 running Global v973u-75. Open the launcher photo in playback and press **OK/MENU**. Use **UP/DOWN** and **OK** to change options. Press **DISPLAY** to close the panel. [See the four camera results](versions/fw-v2.3-build3-core-v0.10/README.md#camera-results) and [extract the packed fields](versions/fw-v2.3-build3-core-v0.10/RAW.md).
+[Install the matched pair](versions/fw-v2.4-core-v0.11/README.md#installation) on an Olympus C-2 / SR973 running Global v973u-75. Open the launcher photo in playback and press **OK/MENU**. Use **UP/DOWN** and **OK** to change options. Press **DISPLAY** to close the panel. [See the eight test exposures](versions/fw-v2.4-core-v0.11/README.md#camera-results) and [extract the packed fields](versions/fw-v2.4-core-v0.11/RAW.md).
 
 > [!WARNING]
 > Back up SmartMedia and use reliable power. A failed firmware update can leave the camera unusable. DPOF print-order saving is disabled. Normal [stock rollback](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>) worked on a C-2 with an earlier release. Forced recovery remains unverified.
@@ -52,12 +67,13 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 - **P0 · Hybrid memory** remains the top priority. The current build uses the shared Olympus heap and reserves no additional photo-buffer memory.
 - Confirm the exact CMYG row order and crop for color reconstruction.
-- Explore shutter and aperture control, bracketing and persistent preferences.
+- Investigate full-resolution electronic shutter timing, bracketing and persistent preferences.
 
 ## Update log
 
 | Date | Release |
 | --- | --- |
+| 16 Dec 2026 | [Firmware V2.4 / Core V0.11](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.4-core-v0.11) · AUTO, A, S and M, manual EV meter and ISO in every mode |
 | 15 Dec 2026 | [Firmware V2.3 Build 3 / Core V0.10](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10) - Four RAW slots, Manual ISO and current ISO in the Exposure OSD |
 | 14 Dec 2026 | [Firmware V2.2 Build 1 / Core V0.8](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8) · Camera-tested 10-bit CMYG RAW capture and an optional Exposure OSD |
 | 11 Dec 2026 | [Firmware V1.4.2 / Core V0.2.2](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.4.2-core-v0.2.2) - navigator and Core-only direction correction |
@@ -67,9 +83,9 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 ## How RAW fits on the Olympus C-2
 
-**NOR flash.** Build 3 uses the [two DPOF regions](versions/fw-v2.3-build3-core-v0.10/source/fw-v2.3-build3/bridge.ld) for the bridge. The formatter has 18 bytes free and the writer has 76. The menu and RAW file handling live in the card-loaded Core.
+**NOR flash.** Firmware V2.4 uses the [two DPOF regions](versions/fw-v2.4-core-v0.11/source/fw-v2.4/bridge.ld) for the bridge. The formatter has 10 bytes free and the writer is full. The menu and RAW file handling live in the card-loaded Core.
 
-**RAM.** EXSpark shares a 30 KiB heap with Olympus. The loader requests 16,319 bytes. [Core V0.10](versions/fw-v2.3-build3-core-v0.10/source/core-v0.10/raw.c) streams each 2,463,744-byte payload directly from the two sensor fields, then reads it back and verifies it before JPEG encoding begins.
+**RAM.** EXSpark shares a 30 KiB heap with Olympus. The loader requests 16,319 bytes. [Core V0.11](versions/fw-v2.4-core-v0.11/source/core-v0.11/raw.c) streams each 2,463,744-byte payload directly from the two sensor fields, then reads it back and verifies it before JPEG encoding begins.
 
 ### What went wrong in V1.5.x and early V2.0 builds
 
@@ -149,7 +165,7 @@ Created by **[FamousMaslina](https://github.com/FamousMaslina)**.
 Vibecoded with GPT 6.1 Sol (Xhigh) and amazing Astra 6.3 (High). See [credits](CREDITS.md).
 
 > **Technical note:** Checksums, patch maps and validation reports are in the
-> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10)
-> and [technical package](versions/fw-v2.3-build3-core-v0.10/). Earlier
+> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.4-core-v0.11)
+> and [technical package](versions/fw-v2.4-core-v0.11/). Earlier
 > [NOR research](docs/NOR_FINDINGS.md) is documented separately. Firmware is
 > experimental; DPOF saving is disabled and forced recovery is not established.

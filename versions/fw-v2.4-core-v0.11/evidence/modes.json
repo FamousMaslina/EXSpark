@@ -1,0 +1,365 @@
+{
+  "status": "passed",
+  "firmware": "ae81dfd30106fbbfa2503ebb6a45fc7461cb43d8ad7462b41f8abf4cfd15000d",
+  "core": "d01e4b7beb62dbc4a7d681c990b46edf4616ff00f69fec41cacdc69ba44044e4",
+  "scope": "V2.4 / V0.11, Global, Full 3.4 NativeBlocks. Synthetic state 15.\nUse the paired bridge, split still entry, stock discrete iris correction,\nlens dispatch, metering report, timing input and electronic line quantizer.\nHelper substitutions, seeds and untested intervals are listed in TESTING.md.",
+  "controls": {
+    "iso_mode_combinations": 24,
+    "manual_commit": true,
+    "stock_double_ok": true,
+    "experimental_reset": true
+  },
+  "off": [
+    {
+      "mode": 0,
+      "working_iris": 0,
+      "driver_args": [
+        [
+          0,
+          20
+        ]
+      ],
+      "stock_corrected": 10000,
+      "final_ae_fixture": 10000,
+      "requested_us": 10000,
+      "iso": 200,
+      "display": [],
+      "report": 1000
+    },
+    {
+      "mode": 1,
+      "working_iris": 0,
+      "driver_args": [
+        [
+          0,
+          20
+        ]
+      ],
+      "stock_corrected": 10000,
+      "final_ae_fixture": 10000,
+      "requested_us": 10000,
+      "iso": 200,
+      "display": [],
+      "report": 1000
+    },
+    {
+      "mode": 1,
+      "working_iris": 56,
+      "driver_args": [
+        [
+          0,
+          168
+        ]
+      ],
+      "stock_corrected": 37500,
+      "final_ae_fixture": 37500,
+      "requested_us": 37500,
+      "iso": 200,
+      "display": [],
+      "report": 250
+    },
+    {
+      "mode": 1,
+      "working_iris": 90,
+      "driver_args": [
+        [
+          0,
+          178
+        ]
+      ],
+      "stock_corrected": 95779,
+      "final_ae_fixture": 95779,
+      "requested_us": 95779,
+      "iso": 200,
+      "display": [],
+      "report": 100
+    },
+    {
+      "mode": 2,
+      "working_iris": 0,
+      "driver_args": [
+        [
+          0,
+          20
+        ]
+      ],
+      "stock_corrected": 10000,
+      "final_ae_fixture": 10000,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [],
+      "report": 800
+    },
+    {
+      "mode": 2,
+      "working_iris": 56,
+      "driver_args": [
+        [
+          0,
+          168
+        ]
+      ],
+      "stock_corrected": 15000,
+      "final_ae_fixture": 15000,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [],
+      "report": 800
+    },
+    {
+      "mode": 2,
+      "working_iris": 90,
+      "driver_args": [
+        [
+          0,
+          178
+        ]
+      ],
+      "stock_corrected": 9577,
+      "final_ae_fixture": 9577,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [],
+      "report": 800
+    },
+    {
+      "mode": 3,
+      "working_iris": 0,
+      "driver_args": [
+        [
+          0,
+          20
+        ]
+      ],
+      "stock_corrected": 12500,
+      "final_ae_fixture": 12500,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [
+        "EV +0.0"
+      ],
+      "report": 800
+    },
+    {
+      "mode": 3,
+      "working_iris": 56,
+      "driver_args": [
+        [
+          0,
+          168
+        ]
+      ],
+      "stock_corrected": 93750,
+      "final_ae_fixture": 25000,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [
+        "EV -1.0"
+      ],
+      "report": 800
+    },
+    {
+      "mode": 3,
+      "working_iris": 90,
+      "driver_args": [
+        [
+          0,
+          178
+        ]
+      ],
+      "stock_corrected": 59861,
+      "final_ae_fixture": 6250,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [
+        "EV +1.0"
+      ],
+      "report": 800
+    }
+  ],
+  "on": [
+    {
+      "mode": 0,
+      "working_iris": 0,
+      "driver_args": [
+        [
+          0,
+          20
+        ]
+      ],
+      "stock_corrected": 10000,
+      "final_ae_fixture": 10000,
+      "requested_us": 10000,
+      "iso": 200,
+      "display": [
+        "1/100 F/2.8 ISO200"
+      ],
+      "report": 1000
+    },
+    {
+      "mode": 1,
+      "working_iris": 0,
+      "driver_args": [
+        [
+          0,
+          20
+        ]
+      ],
+      "stock_corrected": 10000,
+      "final_ae_fixture": 10000,
+      "requested_us": 10000,
+      "iso": 200,
+      "display": [
+        "1/100 F/2.8 ISO200"
+      ],
+      "report": 1000
+    },
+    {
+      "mode": 1,
+      "working_iris": 56,
+      "driver_args": [
+        [
+          0,
+          168
+        ]
+      ],
+      "stock_corrected": 37500,
+      "final_ae_fixture": 37500,
+      "requested_us": 37500,
+      "iso": 200,
+      "display": [
+        "1/25 F/5.6 ISO200"
+      ],
+      "report": 250
+    },
+    {
+      "mode": 1,
+      "working_iris": 90,
+      "driver_args": [
+        [
+          0,
+          178
+        ]
+      ],
+      "stock_corrected": 95779,
+      "final_ae_fixture": 95779,
+      "requested_us": 95779,
+      "iso": 200,
+      "display": [
+        "1/10 F/9.1 ISO200"
+      ],
+      "report": 100
+    },
+    {
+      "mode": 2,
+      "working_iris": 0,
+      "driver_args": [
+        [
+          0,
+          20
+        ]
+      ],
+      "stock_corrected": 10000,
+      "final_ae_fixture": 10000,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [
+        "1/80 F/2.8 ISO200"
+      ],
+      "report": 800
+    },
+    {
+      "mode": 2,
+      "working_iris": 56,
+      "driver_args": [
+        [
+          0,
+          168
+        ]
+      ],
+      "stock_corrected": 15000,
+      "final_ae_fixture": 15000,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [
+        "1/80 F/5.6 ISO200"
+      ],
+      "report": 800
+    },
+    {
+      "mode": 2,
+      "working_iris": 90,
+      "driver_args": [
+        [
+          0,
+          178
+        ]
+      ],
+      "stock_corrected": 9577,
+      "final_ae_fixture": 9577,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [
+        "1/80 F/9.1 ISO200"
+      ],
+      "report": 800
+    },
+    {
+      "mode": 3,
+      "working_iris": 0,
+      "driver_args": [
+        [
+          0,
+          20
+        ]
+      ],
+      "stock_corrected": 12500,
+      "final_ae_fixture": 12500,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [
+        "1/80 F/2.8 ISO200",
+        "EV +0.0"
+      ],
+      "report": 800
+    },
+    {
+      "mode": 3,
+      "working_iris": 56,
+      "driver_args": [
+        [
+          0,
+          168
+        ]
+      ],
+      "stock_corrected": 93750,
+      "final_ae_fixture": 25000,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [
+        "1/80 F/5.6 ISO200",
+        "EV -1.0"
+      ],
+      "report": 800
+    },
+    {
+      "mode": 3,
+      "working_iris": 90,
+      "driver_args": [
+        [
+          0,
+          178
+        ]
+      ],
+      "stock_corrected": 59861,
+      "final_ae_fixture": 6250,
+      "requested_us": 12500,
+      "iso": 200,
+      "display": [
+        "1/80 F/9.1 ISO200",
+        "EV +1.0"
+      ],
+      "report": 800
+    }
+  ]
+}

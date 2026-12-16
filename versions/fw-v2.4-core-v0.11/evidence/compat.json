@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "firmware": "ae81dfd30106fbbfa2503ebb6a45fc7461cb43d8ad7462b41f8abf4cfd15000d",
+  "core": "d01e4b7beb62dbc4a7d681c990b46edf4616ff00f69fec41cacdc69ba44044e4",
+  "meter": [
+    {
+      "case": "tx",
+      "tx": [
+        "00000101"
+      ],
+      "count": 0,
+      "save_calls": 0,
+      "result": 0,
+      "status": "00"
+    },
+    {
+      "case": "cancel",
+      "tx": [
+        "00000101"
+      ],
+      "count": 1,
+      "save_calls": 0,
+      "result": 0,
+      "status": "00"
+    },
+    {
+      "case": "immediate",
+      "tx": [
+        "00000101"
+      ],
+      "count": 1,
+      "save_calls": 0,
+      "result": 7,
+      "status": "07"
+    },
+    {
+      "case": "slow",
+      "tx": [
+        "00000101"
+      ],
+      "count": 201,
+      "save_calls": 200,
+      "result": 7,
+      "status": "07"
+    },
+    {
+      "case": "retry",
+      "tx": [
+        "00000101",
+        "00000101"
+      ],
+      "count": 2,
+      "save_calls": 0,
+      "result": 7,
+      "status": "07"
+    }
+  ],
+  "guards": 15,
+  "fat16": {
+    "status": "RAW VERIFIED",
+    "reads": 9677,
+    "writes": 4813
+  }
+}

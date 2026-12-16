@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-16",
+  "base": "Global Olympus C-2 / D-230 SR973 v973u-75",
+  "abi": 1,
+  "stock_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+  "firmware": {
+    "version": "2.4",
+    "path": "Firmware/firmware.bin",
+    "sha256": "ae81dfd30106fbbfa2503ebb6a45fc7461cb43d8ad7462b41f8abf4cfd15000d"
+  },
+  "core": {
+    "version": "0.11",
+    "path": "card/EXSPARK/CORE/CORE.BIN",
+    "sha256": "d01e4b7beb62dbc4a7d681c990b46edf4616ff00f69fec41cacdc69ba44044e4"
+  },
+  "parents": {
+    "firmware": {
+      "version": "2.3-Build3",
+      "path": "Firmware/firmware.bin",
+      "sha256": "95156a8011110310663c668923d7d369f7e8f8a40d8043e5c287cb9774e81e5a"
+    },
+    "core": {
+      "version": "0.10",
+      "path": "card/EXSPARK/CORE/CORE.BIN",
+      "sha256": "1bff7529fc05b9026ce1400dd004db828f0d9cda12955078895134408a55fe3a"
+    }
+  },
+  "priority": "P0 independent hybrid memory",
+  "raw_format": "EXR1",
+  "status": "Standard shooting modes camera tested",
+  "physical_validation": true,
+  "verified_sensor_frame": false,
+  "tier2_bytes": 0,
+  "shared_heap_bytes": 30720,
+  "loader_request_bytes": 16319,
+  "core_file_bytes": 15108,
+  "core_image_bytes": 13848,
+  "core_resident_bytes": 15272,
+  "formatter_bytes": 8578,
+  "writer_bytes": 2756,
+  "feature": "AUTO A S M, half-press manual EV, ISO and four RAW slots",
+  "shooting_modes": [
+    "AUTO",
+    "A",
+    "S",
+    "M"
+  ],
+  "default_mode": "AUTO",
+  "default_shutter": "1/60",
+  "default_aperture": "f/2.8",
+  "default_experimental_shutter_speeds": false,
+  "experimental_requests_us": [
+    4000000,
+    3200000,
+    2500000,
+    1000
+  ],
+  "all_requests_us": [
+    4000000,
+    3200000,
+    2500000,
+    2000000,
+    1600000,
+    1300000,
+    1000000,
+    800000,
+    600000,
+    500000,
+    400000,
+    333333,
+    250000,
+    200000,
+    166667,
+    125000,
+    100000,
+    76923,
+    66667,
+    50000,
+    40000,
+    33333,
+    25000,
+    20000,
+    16667,
+    12500,
+    10000,
+    8000,
+    6250,
+    5000,
+    4000,
+    3125,
+    2500,
+    2000,
+    1538,
+    1250,
+    1000
+  ],
+  "manual_ev": "M only, half-press",
+  "shooting_keys": {
+    "mode": "UP outside ISO",
+    "adjust": [
+      "LEFT",
+      "RIGHT"
+    ],
+    "manual": "OK edit/commit, double OK Olympus menu"
+  },
+  "default_iso_mapping": true,
+  "shooting_digital_zoom": false,
+  "iso_choices": [
+    "Auto",
+    100,
+    141,
+    200,
+    283,
+    400
+  ],
+  "default_iso": "Auto",
+  "iso_context": "live still photo only",
+  "physical_gain_verified": false,
+  "keys": {
+    "open": "DOWN",
+    "navigate": [
+      "UP",
+      "DOWN"
+    ],
+    "apply": "OK"
+  },
+  "additional_NOR_bytes": 0,
+  "default_raw": false,
+  "default_exposure": false,
+  "raw_slots": [
+    "card/RAW0001.BIN",
+    "card/RAW0002.BIN",
+    "card/RAW0003.BIN",
+    "card/RAW0004.BIN"
+  ],
+  "automatic_stop": true,
+  "released_header": "EXF1",
+  "default_flush_confirmation": false,
+  "slot_bytes": 2464256,
+  "payload_bytes": 2463744,
+  "rows": [
+    602,
+    601
+  ],
+  "stride_bytes": 2048,
+  "scanner_width": 1616,
+  "standard_modes_camera_tested": [
+    "AUTO",
+    "A",
+    "S",
+    "M"
+  ],
+  "experimental_shutter_speeds_camera_tested": false,
+  "installed_firmware_readback": false,
+  "raw_converter": "RAWSpark V0.1.2 Build 0004"
+}
