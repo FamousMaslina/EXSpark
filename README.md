@@ -109,7 +109,7 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 ### EXS-Harness behind the discoveries
 
-**EXS-Harness Standard V1.3** provided the SPARC execution and firmware analysis tools that became the foundation for **EXS-Harness Full V3.4**. Full made it possible to replay camera traces against original Olympus code and test memory allocation, SmartMedia access and firmware updates on a partial model of the C-2.
+[**EXS-Harness**](https://github.com/FamousMaslina/EXS-Harness) is the SPARC camera firmware and hardware emulator that made EXSpark possible on the Olympus C-2. It runs original Olympus code offline to replay button presses, render menus and test memory allocation, SmartMedia reads and firmware updates before camera trials.
 
 **Diag5 showed why an empty queue is no guarantee of free RAM.** The hybrid allocator successfully reserved and released 64 KiB and 32 KiB of simulated memory. In a separate replay, Olympus movie code wrote a 264-byte header inside both proposed regions at the end of the photo buffer, even with no stills queued. EXSpark continues to use the shared heap until it can reserve and release extra memory exclusively on the camera.
 
