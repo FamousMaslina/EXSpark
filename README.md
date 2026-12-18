@@ -63,7 +63,9 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 [Install the matched pair](versions/fw-v2.4-core-v0.11/README.md#installation) on an Olympus C-2 / SR973 running Global v973u-75. Open the launcher photo in playback and press **OK/MENU**. Use **UP/DOWN** and **OK** to change options. Press **DISPLAY** to close the panel. [See the eight test exposures](versions/fw-v2.4-core-v0.11/README.md#camera-results) and [extract the packed fields](versions/fw-v2.4-core-v0.11/RAW.md).
 
 > [!WARNING]
-> Back up SmartMedia and use reliable power. A failed firmware update can leave the camera unusable. DPOF print-order saving is disabled. Normal [stock rollback](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>) worked on a C-2 with an earlier release. Forced recovery remains unverified.
+> Back up SmartMedia and use reliable power. A failed firmware update can leave the camera unusable. DPOF print-order saving is disabled. Normal [stock rollback](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>) worked on a C-2 with an earlier release.
+>
+> Static analysis of the Olympus C-2 boot code revealed a **potential USB recovery mode**. It is **untested on hardware**, and camera testing is planned soon. Do not rely on it to recover from a failed firmware update.
 
 ## Research roadmap
 
