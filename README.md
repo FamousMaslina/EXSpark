@@ -65,7 +65,7 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 > [!WARNING]
 > Back up SmartMedia and use reliable power. A failed firmware update can leave the camera unusable. DPOF print-order saving is disabled. Normal [stock rollback](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>) worked on a C-2 with an earlier release.
 >
-> Static analysis of the Olympus C-2 boot code revealed a **potential USB recovery mode**. It is **untested on hardware**, and camera testing is planned soon. Do not rely on it to recover from a failed firmware update.
+> Static analysis of the Olympus C-2 boot code revealed a **[potential USB recovery mode](docs/USB_RECOVERY.md)**. It is **untested on hardware**, and camera testing is planned soon. Do not rely on it to recover from a failed firmware update.
 
 ## Research roadmap
 
