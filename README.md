@@ -1,5 +1,4 @@
 <p align="center"><img src="assets/exspark-wordmark.png" alt="EXSpark" width="800"></p>
-<!-- cfh-qKEX86OWAAqMFGjA020KKmb94xQ3NqrH -->
 [![camerafirmwarehacks: released](https://camerafirmwarehacks.com/badge/exspark.svg)](https://camerafirmwarehacks.com/projects/exspark)
 
 # EXSpark for the Olympus C-2
