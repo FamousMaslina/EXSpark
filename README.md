@@ -6,21 +6,41 @@
 
 # EXSpark for the Olympus C-2
 
-## Firmware V3.0 + Core V1.0
+## Firmware V3.0.1 + Core V1.0.1
 
-**A major milestone for the Olympus C-2.** Run your own Lua scripts, put a custom readout on the live display and shoot 10-bit RAW + JPEG with manual exposure. EXSpark now has **512 KiB of dedicated RAM** and remembers your feature settings and chosen script across restarts.
+**Camera-tested on the Olympus C-2.** The V3.0.1 + V1.0.1 pair was reported “rock solid” in use.
 
-[**Download V3.0 + V1.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0) · [Installation](versions/fw-v3.0-core-v1.0/README.md#installation) · [Lua guide](versions/fw-v3.0-core-v1.0/SCRIPTING.md) · [RAWSpark for Windows](https://github.com/FamousMaslina/RAWSpark/releases/latest)
+Firmware V3.0.1 lets you load compatible Core updates from SmartMedia without reflashing the camera. Core V1.0.1 adds **MISC** after **SCRIPTS** and lets Lua scripts display the battery level. Manual exposure, 10-bit RAW + JPEG, saved settings and **512 KiB of dedicated RAM** remain available.
 
-**Tested on a physical Olympus C-2.** A custom Lua counter ran in live view alongside Manual mode, the Exposure OSD and the EV meter. The camera switched between AUTO, A, S and M, accepted manual ISO changes and saved 10-bit RAW alongside the Olympus JPEG. The selected script started automatically with RAW both on and off.
+[**Download V3.0.1 + V1.0.1**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0.1-core-v1.0.1) · [Compatibility](#firmware-and-core-compatibility) · [Upgrade from V3.0](versions/fw-v3.0.1-core-v1.0.1/RELEASE-NOTES.md#upgrading-from-v30) · [Fresh card setup](versions/fw-v3.0-core-v1.0/README.md#installation) · [Lua guide](versions/fw-v3.0-core-v1.0/SCRIPTING.md) · [RAWSpark for Windows](https://github.com/FamousMaslina/RAWSpark/releases/latest)
 
-*On the camera, RC2-V3.0 and RC2-V1.0 are the labels for this release.*
+## Firmware and Core compatibility
+
+Find your installed firmware in the first column. **Install Firmware V3.0.1 before switching to Core V1.0.1.** Each firmware link opens the corresponding release.
+
+| Firmware | Supported Core versions | Compatibility notes |
+| --- | --- | --- |
+| [**V3.0.1**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0.1-core-v1.0.1) | **V1.0.1**, V1.0 | V1.0.1 tested on the C-2. V1.0 verified in emulation. |
+| [V3.0](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0) | V1.0 only | Camera-tested as RC2-V3.0 + RC2-V1.0. The loader rejects V1.0.1. |
+| [V2.4](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.4-core-v0.11) | V0.11 | AUTO, A, S and M with manual ISO. |
+| [V2.3 Build 3](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10) | V0.10 | Four RAW slots and manual ISO. |
+| [V2.2 Build 1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8) | V0.8 | One-shot RAW and Exposure OSD. |
+| [V1.4.2](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.4.2-core-v0.2.2) | V0.2.2, V0.2.1 | V0.2.2 corrects the reversed LEFT and RIGHT buttons in V0.2.1. |
+| [V1.3.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v1.3.1) | V0.1.1 | Fixes UP button handling with the same Core. |
+| [V1.3](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1.1) | V0.1.1, V0.1 | First SmartMedia Core loader. |
+| [V0.1 dumper](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1) | No Core | Standalone RAM and NOR dumper. |
+
+Firmware V3.0.1 can also load future Core builds that meet its interface, memory and integrity checks. The table lists documented pairings. A higher Core version alone does not guarantee compatibility.
+
+### V3.0 + V1.0 camera results
+
+A custom Lua counter ran in live view alongside Manual mode, the Exposure OSD and the EV meter. The camera switched between AUTO, A, S and M, accepted manual ISO changes and saved 10-bit RAW alongside the Olympus JPEG. The selected script started automatically with RAW both on and off.
 
 | Manual mode, live counter and memory monitor | Saved script selection |
 | :---: | :---: |
 | <img src="versions/fw-v3.0-core-v1.0/evidence/counter.png" alt="Manual mode at f/2.8 and 1/60 s with a live counter on the right and a memory check at the top" width="420"> | <img src="versions/fw-v3.0-core-v1.0/evidence/scripts.png" alt="Scripts tab with COUNTER highlighted and enabled" width="420"> |
 
-*Screen previews rendered by the released Core in emulation. [Physical C-2 results](versions/fw-v3.0-core-v1.0/README.md#camera-results)*
+*Screen previews rendered with Core V1.0 in emulation. [V3.0 + V1.0 camera results](versions/fw-v3.0-core-v1.0/README.md#camera-results)*
 
 ## 512 KiB of dedicated RAM
 
@@ -28,16 +48,16 @@ V3.0 frees **512 KiB (524,288 bytes)** from the photo buffer for EXSpark. The pa
 
 | What uses the partition today | Size |
 | --- | ---: |
-| Reusable text and menu graphics for live view, scripts and both menu tabs | 96 KiB |
+| Glyphs for live view and scripts, plus cached rows for FEATURES and SCRIPTS | 96 KiB |
 | Memory integrity checks after shots, playback transitions and image changes | 416 KiB |
 
-Turn on **FEATURES → Memory Monitor** to see the checked size, completed scans and error count above the other EXSpark graphics. Hiding the window keeps the checks running. An earlier diagnostic devoted all 512 KiB to the test and reported **INTACT after 15 scans** on the camera. The feature build checks the 416 KiB shown on screen.
+Turn on **MISC → Memory Monitor** to see the checked size, completed scans and error count above the other EXSpark graphics. Hiding the window keeps the checks running. An earlier diagnostic devoted all 512 KiB to the test and reported **INTACT after 15 scans** on the camera. The feature build checks the 416 KiB shown on screen.
 
 Single-shot photography and the self-timer remain available. Movie recording and playback, burst, Panorama and 2 in 1 stay disabled to keep their buffers out of the partition.
 
 ## Put your own Lua script on the camera
 
-The new **SCRIPTS** tab lists up to eight user-supplied scripts. Choose one with **OK**, switch to another, or press **OK** again to stop it. EXSpark remembers the selection and feature preferences on SmartMedia. Wait for **SAVED** before leaving the menu.
+The **SCRIPTS** tab lists up to eight user-supplied scripts. Choose one with **OK**, switch to another, or press **OK** again to stop it. EXSpark remembers the selection and feature preferences on SmartMedia. Wait for **SAVED** before leaving the menu.
 
 Here’s the counter tested on the C-2. It updates in the middle slot on the right. The delay counts live preview callbacks, so the number is independent of shutter presses.
 
@@ -52,7 +72,7 @@ while ok do
 end
 ```
 
-The V1.0 workflow uses a small Lua subset. The ZIP includes [COUNTER.LUA](versions/fw-v3.0-core-v1.0/card/SCRIPTS/COUNTER.LUA) and its compiled cache. After editing a script on your computer, [prepare the card files](versions/fw-v3.0-core-v1.0/SCRIPTING.md#prepare-a-script) and copy the matching .LUA and .LBC pair together. Enable **FEATURES → Lua Scripting**, then select **COUNTER**. With autostart enabled in `EXSPARK/BOOT.INI`, the chosen script returns at startup.
+EXSpark uses a small Lua subset. The [V3.0 + V1.0 ZIP](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0) includes [COUNTER.LUA](versions/fw-v3.0-core-v1.0/card/SCRIPTS/COUNTER.LUA) and its compiled cache. After editing a script on your computer, [prepare the card files](versions/fw-v3.0-core-v1.0/SCRIPTING.md#prepare-a-script) and copy the matching .LUA and .LBC pair together. Enable **FEATURES → Lua Scripting**, then select **COUNTER**. With autostart enabled in `EXSPARK/BOOT.INI`, the chosen script returns at startup.
 
 ### On-screen display layout
 
@@ -72,7 +92,7 @@ In Manual mode the aperture and shutter controls sit above the EV meter. The RAW
 
 ## 10-bit CMYG RAW
 
-[RAWSpark V0.2.1](https://github.com/FamousMaslina/RAWSpark/releases/latest) reads Core V1.0 captures. Open a completed BIN to export Natural Color and Grayscale DNGs. [RAW format and slot guide](versions/fw-v3.0-core-v1.0/RAW.md)
+[RAWSpark V0.2.2](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.2.2-b0008) reads captures from both Core V1.0.1 and V1.0. Open a completed BIN to export Natural Color and Grayscale DNGs. [RAW format and slot guide](versions/fw-v3.0-core-v1.0/RAW.md)
 
 Turn RAW on to save up to **four RAW + JPEG pairs**. A saved RAW preference triggers a fresh slot scan on restart. A small badge shows the next file. For example, `RAW:2` means the next capture goes to `RAW0002.BIN`. EXSpark skips filled slots and is designed to switch RAW off after the last available slot.
 
@@ -122,7 +142,7 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 ## Get started
 
-[Install the matched pair](versions/fw-v3.0-core-v1.0/README.md#installation) on an Olympus C-2 / SR973 running Global v973u-75. Open the marked launcher photo in playback. UP shows or hides the welcome panel. Press **OK/MENU** to enter, **LEFT/RIGHT** to switch tabs, **UP/DOWN** to navigate and **OK** to change an option. Wait for **SAVED** and press **DISPLAY** to close.
+On an Olympus C-2 / SR973 running Global v973u-75, [prepare a fresh card](versions/fw-v3.0-core-v1.0/README.md#installation) if needed. [Install Firmware V3.0.1 before Core V1.0.1](versions/fw-v3.0.1-core-v1.0.1/RELEASE-NOTES.md#upgrading-from-v30). Open the marked launcher photo in playback. UP shows or hides the welcome panel. Press **OK/MENU** to enter, **LEFT/RIGHT** to switch tabs, **UP/DOWN** to navigate and **OK** to change an option. Wait for **SAVED** and press **DISPLAY** to close.
 
 > [!WARNING]
 > Back up SmartMedia and use reliable power. A failed firmware update can leave the camera unusable. DPOF print-order saving is disabled. Normal [stock rollback](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>) worked on a C-2 with an earlier release.
@@ -139,7 +159,8 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 | Date | Release |
 | --- | --- |
-| 19 Dec 2026 | [Firmware V3.0 / Core V1.0](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0) ? Dedicated 512 KiB, user Lua scripts, custom OSD slots, saved preferences and autostart |
+| 19 Dec 2026 | [Firmware V3.0.1 / Core V1.0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0.1-core-v1.0.1) · Camera-tested on the C-2. Adds compatible Core updates from SmartMedia, a MISC tab and battery level support for Lua scripts. |
+| 19 Dec 2026 | [Firmware V3.0 / Core V1.0](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0) · Dedicated 512 KiB, user Lua scripts, custom OSD slots, saved preferences and autostart |
 | 16 Dec 2026 | [Firmware V2.4 / Core V0.11](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.4-core-v0.11) · AUTO, A, S and M, manual EV meter and ISO in every mode |
 | 15 Dec 2026 | [Firmware V2.3 Build 3 / Core V0.10](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10) - Four RAW slots, Manual ISO and current ISO in the Exposure OSD |
 | 14 Dec 2026 | [Firmware V2.2 Build 1 / Core V0.8](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8) · Camera-tested 10-bit CMYG RAW capture and an optional Exposure OSD |
@@ -240,8 +261,7 @@ and [COPYRIGHT](COPYRIGHT).
 Created by **[FamousMaslina](https://github.com/FamousMaslina)**.  
 Vibecoded with GPT 6.1 Sol (Xhigh) and amazing Astra 6.3 (High). See [credits](CREDITS.md).
 
-> **Technical note:** Checksums, patch maps and validation reports are in the
-> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0)
-> and [technical package](versions/fw-v3.0-core-v1.0/). Earlier
+> See the [V3.0.1 + V1.0.1 checksums](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0.1-core-v1.0.1)
+> and [source and patch map](versions/fw-v3.0.1-core-v1.0.1/). Earlier
 > [NOR research](docs/NOR_FINDINGS.md) is documented separately. Firmware is
 > experimental; DPOF saving is disabled and forced recovery is not established.
