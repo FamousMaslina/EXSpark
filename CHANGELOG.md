@@ -1,5 +1,13 @@
 # Changelog
 
+## [Firmware V3.0 / Core V1.0](versions/fw-v3.0-core-v1.0/README.md) - 19 December 2026
+
+- Run user-written Lua scripts in live view with fixed slots, a right column or custom coordinates.
+- Save the selected script and feature settings, then load them automatically at startup.
+- Reserve 512 KiB across shooting and playback. Use 96 KiB for graphics caches and optionally show the 416 KiB integrity check above other overlays.
+- Shoot RAW + JPEG with AUTO, A, S, M, manual ISO, Exposure OSD and manual EV. Tested on a physical Olympus C-2.
+- Keep single shots and the self-timer. Movie, Panorama, 2 in 1 and burst remain disabled.
+
 ## [Firmware V2.4 / Core V0.11](versions/fw-v2.4-core-v0.11/README.md) - 16 December 2026
 
 - Switch between AUTO, A, S and M with UP. All four standard modes are fully camera-tested on an Olympus C-2.

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-19",
+  "target": "Olympus C-2 / D-230 Global v973u-75",
+  "stock_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+  "firmware": {
+    "version": "V3.0",
+    "sha256": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+    "path": "Firmware/firmware.bin",
+    "bytes": 950156,
+    "dpof_interiors": 10044,
+    "retired_movie_bytes": 25138,
+    "camera_label": "RC2-V3.0"
+  },
+  "core": {
+    "version": "V1.0",
+    "sha256": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+    "path": "card/EXSPARK/CORE/CORE.BIN",
+    "body_crc32": "3D4569EF",
+    "file_bytes": 7416,
+    "image_bytes": 6872,
+    "format": 3,
+    "fixups": 108,
+    "camera_label": "RC2-V1.0"
+  },
+  "heap_request": 14647,
+  "permanent_bytes": 524288,
+  "pattern_bytes": 425984,
+  "cache_allocation": 98304,
+  "abi": 1,
+  "offline_validation": "Full 3.5 and paired fixtures",
+  "hardware_isolation_verified": false,
+  "camera_tested": true,
+  "status": "Camera-tested on the Global Olympus C-2",
+  "installed_firmware_readback": false,
+  "raw_format": "EXR1",
+  "raw_slots": 4,
+  "scripts": "EXSLUA2",
+  "rawspark": "V0.2.1-b0007",
+  "physical_validation": "evidence/camera.json"
+}

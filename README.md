@@ -6,22 +6,84 @@
 
 # EXSpark for the Olympus C-2
 
-**Firmware V2.4 + Core V0.11** brings aperture priority, shutter priority and full manual control to the Olympus C-2. Save 10-bit RAW alongside the Olympus JPEG, choose ISO in every mode and check exposure at half-press.
+## Firmware V3.0 + Core V1.0
 
-[**Download Firmware V2.4 + Core V0.11**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.4-core-v0.11) · [Installation](versions/fw-v2.4-core-v0.11/README.md#installation) · [RAWSpark V0.1.2 for Windows](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.1.2-b0004)
+**A major milestone for the Olympus C-2.** Run your own Lua scripts, put a custom readout on the live display and shoot 10-bit RAW + JPEG with manual exposure. EXSpark now has **512 KiB of dedicated RAM** and remembers your feature settings and chosen script across restarts.
+
+[**Download V3.0 + V1.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0) · [Installation](versions/fw-v3.0-core-v1.0/README.md#installation) · [Lua guide](versions/fw-v3.0-core-v1.0/SCRIPTING.md) · [RAWSpark for Windows](https://github.com/FamousMaslina/RAWSpark/releases/latest)
+
+**Tested on a physical Olympus C-2.** A custom Lua counter ran in live view alongside Manual mode, the Exposure OSD and the EV meter. The camera switched between AUTO, A, S and M, accepted manual ISO changes and saved 10-bit RAW alongside the Olympus JPEG. The selected script started automatically with RAW both on and off.
+
+*On the camera, RC2-V3.0 and RC2-V1.0 are the labels for this release.*
+
+| Manual mode, live counter and memory monitor | Saved script selection |
+| :---: | :---: |
+| <img src="versions/fw-v3.0-core-v1.0/evidence/counter.png" alt="Manual mode at f/2.8 and 1/60 s with a live counter on the right and a memory check at the top" width="420"> | <img src="versions/fw-v3.0-core-v1.0/evidence/scripts.png" alt="Scripts tab with COUNTER highlighted and enabled" width="420"> |
+
+*Screen previews rendered by the released Core in emulation. [Physical C-2 results](versions/fw-v3.0-core-v1.0/README.md#camera-results)*
+
+## 512 KiB of dedicated RAM
+
+V3.0 frees **512 KiB (524,288 bytes)** from the photo buffer for EXSpark. The partition stays reserved across shooting and playback. The loader still uses 14,647 bytes from the original 30 KiB shared heap.
+
+| What uses the partition today | Size |
+| --- | ---: |
+| Reusable text and menu graphics for live view, scripts and both menu tabs | 96 KiB |
+| Memory integrity checks after shots, playback transitions and image changes | 416 KiB |
+
+Turn on **FEATURES → Memory Monitor** to see the checked size, completed scans and error count above the other EXSpark graphics. Hiding the window keeps the checks running. An earlier diagnostic devoted all 512 KiB to the test and reported **INTACT after 15 scans** on the camera. The feature build checks the 416 KiB shown on screen.
+
+Single-shot photography and the self-timer remain available. Movie recording and playback, burst, Panorama and 2 in 1 stay disabled to keep their buffers out of the partition.
+
+## Put your own Lua script on the camera
+
+The new **SCRIPTS** tab lists up to eight user-supplied scripts. Choose one with **OK**, switch to another, or press **OK** again to stop it. EXSpark remembers the selection and feature preferences on SmartMedia. Wait for **SAVED** before leaving the menu.
+
+Here’s the counter tested on the C-2. It updates in the middle slot on the right. The delay counts live preview callbacks, so the number is independent of shutter presses.
+
+```lua
+-- Count eligible preview intervals in a right-side slot.
+local ok = exsapi.osd_claim("S3")
+local n = 0
+while ok do
+  exsapi.osd_text(1, 25, n)
+  n = (n + 1) % 1000
+  exsapi.delay(12)
+end
+```
+
+The V1.0 workflow uses a small Lua subset. The ZIP includes [COUNTER.LUA](versions/fw-v3.0-core-v1.0/card/SCRIPTS/COUNTER.LUA) and its compiled cache. After editing a script on your computer, [prepare the card files](versions/fw-v3.0-core-v1.0/SCRIPTING.md#prepare-a-script) and copy the matching .LUA and .LBC pair together. Enable **FEATURES → Lua Scripting**, then select **COUNTER**. With autostart enabled in `EXSPARK/BOOT.INI`, the chosen script returns at startup.
+
+### On-screen display layout
+
+The logical display is **230 × 240**. A script can request a named slot, let `AUTO` find a free one, or place a custom rectangle. The meter and shooting controls keep their space.
+
+| Region | Position | Size | What fits |
+| --- | --- | --- | --- |
+| **S5** | Top center | 104 × 20 | Shooting mode |
+| **S2 · S3 · S4** | Upper, middle and lower right | 40 × 60 each | A counter, label or other script readout |
+| **RSlot** | Entire right column | 40 × 180 | One tall widget spanning S2–S4 |
+| **S1** | Bottom center | 104 × 20 | Half-press shutter, aperture and ISO, or a script when Exposure is off |
+| **CSlot** | Custom coordinates | Script-defined | Use `exsapi.osd_size(40, 18)` followed by `exsapi.osd_at(58, 90)` |
+
+In Manual mode the aperture and shutter controls sit above the EV meter. The RAW badge identifies the next of four slots. Half-press gives the meter priority. The optional memory window draws last, and Olympus warnings take priority over EXSpark.
+
+**Two completed RAW files from the camera passed header and payload checks.** Five new or replaced JPEGs decoded at 1600 × 1200, all at ISO 400. The saved settings showed `COUNTER` selected across a change from RAW on to RAW off.
 
 ## 10-bit CMYG RAW
 
-Turn RAW on once to save up to **four RAW + JPEG pairs**. A small badge shows the next file. For example, `RAW:2` means the next capture goes to `RAW0002.BIN`. EXSpark skips filled slots and is designed to switch RAW off after the last available slot.
+[RAWSpark V0.2.1](https://github.com/FamousMaslina/RAWSpark/releases/latest) reads Core V1.0 captures. Open a completed BIN to export Natural Color and Grayscale DNGs. [RAW format and slot guide](versions/fw-v3.0-core-v1.0/RAW.md)
+
+Turn RAW on to save up to **four RAW + JPEG pairs**. A saved RAW preference triggers a fresh slot scan on restart. A small badge shows the next file. For example, `RAW:2` means the next capture goes to `RAW0002.BIN`. EXSpark skips filled slots and is designed to switch RAW off after the last available slot.
 
 > [!WARNING]
 > **Taking another photo after RAW slot 4 may overwrite a RAW file.** Stop at slot 4 and back up all four BIN files and their JPEGs before shooting again. This is a precaution. The offline fifth-shot test made no RAW writes.
 
 **FLUSH RAW SLOTS** makes all completed slots available for reuse. The confirmation starts at **NO**. After verifying your backups, select **YES** with DOWN and press OK. Wait for **SLOTS FLUSHED** before enabling RAW again.
 
-## New in V2.4 · AUTO, A, S and M
+## AUTO, A, S and M
 
-**All four standard shooting modes are fully camera-tested on the Olympus C-2.** Press **UP** in live still view to cycle through them. The current mode appears in the upper-right corner.
+**All four standard shooting modes are fully camera-tested on the Olympus C-2.** Press **UP** in live still view to cycle through them. The current mode appears in the top center.
 
 | Mode | What you control |
 | --- | --- |
@@ -34,17 +96,17 @@ Changes in A and S apply immediately. Half-press hides the adjustment panels. In
 
 | Manual controls | Half-press in M with Exposure on |
 | :---: | :---: |
-| <img src="versions/fw-v2.4-core-v0.11/evidence/manual.png" alt="Manual mode with the aperture panel selected and shutter at 1/80 s" width="360"> | <img src="versions/fw-v2.4-core-v0.11/evidence/ev-1-2.png" alt="Manual EV meter at plus one stop above the exposure readout" width="360"> |
+| <img src="versions/fw-v3.0-core-v1.0/evidence/manual.png" alt="Manual mode with the aperture panel selected and shutter at 1/80 s" width="360"> | <img src="versions/fw-v3.0-core-v1.0/evidence/ev-1-2.png" alt="Manual EV meter at plus one stop above the exposure readout" width="360"> |
 
 *Screen previews rendered from the Core in emulation.*
 
-**Only the experimental shutter speeds are untested on camera.** The **Experimental Shutter Speeds** option starts **OFF**. The standard list has 33 settings from 2 s to 1/800 s. Turning it on adds 2.5 s, 3.2 s, 4 s and 1/1000 s, marked with `!`. Actual timing can differ. The simulated 1/1000 s request produced a late 1/800 s label. Leave the option off for normal shooting.
+**Experimental shutter speeds have been tested offline only.** The **Experimental Shutter Speeds** option starts **OFF**. The standard list has 33 settings from 2 s to 1/800 s. Turning it on adds 2.5 s, 3.2 s, 4 s and 1/1000 s, marked with `!`. Actual timing can differ. The simulated 1/1000 s request produced a late 1/800 s label. Leave the option off for normal shooting.
 
 ## Manual ISO and Exposure OSD
 
 Press **DOWN** in any shooting mode, choose Auto, 100, 141, 200, 283 or 400 with **UP/DOWN** and confirm with **OK**. While the ISO window is open, UP only moves the highlight. Half-press cancels unconfirmed changes.
 
-Enable **Exposure** in playback to see shutter, aperture and current ISO at half-press. RAW and Exposure start off. ISO MAPPING starts on and disabling it restores automatic ISO. Shooting digital zoom remains disabled. Playback magnification keeps its Olympus controls.
+Enable **Exposure** in playback to see shutter, aperture and current ISO at half-press. Fresh settings start with Exposure and ISO Mapping on, RAW and Lua off. Disabling ISO Mapping restores automatic ISO. Shooting digital zoom remains disabled. Playback magnification keeps its Olympus controls.
 
 ## One exposure, four views
 
@@ -60,7 +122,7 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 ## Get started
 
-[Install the matched pair](versions/fw-v2.4-core-v0.11/README.md#installation) on an Olympus C-2 / SR973 running Global v973u-75. Open the launcher photo in playback and press **OK/MENU**. Use **UP/DOWN** and **OK** to change options. Press **DISPLAY** to close the panel. [See the eight test exposures](versions/fw-v2.4-core-v0.11/README.md#camera-results) and [extract the packed fields](versions/fw-v2.4-core-v0.11/RAW.md).
+[Install the matched pair](versions/fw-v3.0-core-v1.0/README.md#installation) on an Olympus C-2 / SR973 running Global v973u-75. Open the marked launcher photo in playback. UP shows or hides the welcome panel. Press **OK/MENU** to enter, **LEFT/RIGHT** to switch tabs, **UP/DOWN** to navigate and **OK** to change an option. Wait for **SAVED** and press **DISPLAY** to close.
 
 > [!WARNING]
 > Back up SmartMedia and use reliable power. A failed firmware update can leave the camera unusable. DPOF print-order saving is disabled. Normal [stock rollback](<fw/OLYMPUS_C-2/C-2/Firmware v973u-75/Firmware.bin>) worked on a C-2 with an earlier release.
@@ -69,14 +131,15 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 ## Research roadmap
 
-- **P0 · Hybrid memory** remains the top priority. The current build uses the shared Olympus heap and reserves no additional photo-buffer memory.
+- Extend testing of the V3.0 memory partition across longer shooting and playback sessions.
 - Confirm the exact CMYG row order and crop for color reconstruction.
-- Investigate full-resolution electronic shutter timing, bracketing and persistent preferences.
+- Investigate full-resolution electronic shutter timing and bracketing.
 
 ## Update log
 
 | Date | Release |
 | --- | --- |
+| 19 Dec 2026 | [Firmware V3.0 / Core V1.0](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0) ? Dedicated 512 KiB, user Lua scripts, custom OSD slots, saved preferences and autostart |
 | 16 Dec 2026 | [Firmware V2.4 / Core V0.11](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.4-core-v0.11) · AUTO, A, S and M, manual EV meter and ISO in every mode |
 | 15 Dec 2026 | [Firmware V2.3 Build 3 / Core V0.10](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10) - Four RAW slots, Manual ISO and current ISO in the Exposure OSD |
 | 14 Dec 2026 | [Firmware V2.2 Build 1 / Core V0.8](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.2-build1-core-v0.8) · Camera-tested 10-bit CMYG RAW capture and an optional Exposure OSD |
@@ -85,11 +148,15 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 | 10 Dec 2026 | [Firmware V1.3 / Core V0.1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1.1) |
 | 9 Dec 2026 | [RAM + NOR Dumper V0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1) |
 
-## How RAW fits on the Olympus C-2
+## How V3.0 fits on the C-2
+
+The [memory map](versions/fw-v3.0-core-v1.0/MEMORY.md) separates the photo buffer, display caches and checked RAM. The menu runs from SmartMedia-loaded code. The firmware uses the existing DPOF space and nine regions of disabled Movie code for its helpers. RAW streams directly from the sensor fields. One 2,463,744-byte payload is larger than the entire EXSpark partition.
+
+### The earlier V2.4 layout
 
 **NOR flash.** Firmware V2.4 uses the [two DPOF regions](versions/fw-v2.4-core-v0.11/source/fw-v2.4/bridge.ld) for the bridge. The formatter has 10 bytes free and the writer is full. The menu and RAW file handling live in the card-loaded Core.
 
-**RAM.** EXSpark shares a 30 KiB heap with Olympus. The loader requests 16,319 bytes. [Core V0.11](versions/fw-v2.4-core-v0.11/source/core-v0.11/raw.c) streams each 2,463,744-byte payload directly from the two sensor fields, then reads it back and verifies it before JPEG encoding begins.
+**RAM.** V2.4 shares a 30 KiB heap with Olympus. The loader requests 16,319 bytes. [Core V0.11](versions/fw-v2.4-core-v0.11/source/core-v0.11/raw.c) streams each 2,463,744-byte payload directly from the two sensor fields, then reads it back and verifies it before JPEG encoding begins.
 
 ### What went wrong in V1.5.x and early V2.0 builds
 
@@ -115,7 +182,7 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 [**EXS-Harness**](https://github.com/FamousMaslina/EXS-Harness) is the SPARC camera firmware and hardware emulator that made EXSpark possible on the Olympus C-2. It runs original Olympus code offline to replay button presses, render menus and test memory allocation, SmartMedia reads and firmware updates before camera trials.
 
-**Diag5 showed why an empty queue is no guarantee of free RAM.** The hybrid allocator successfully reserved and released 64 KiB and 32 KiB of simulated memory. In a separate replay, Olympus movie code wrote a 264-byte header inside both proposed regions at the end of the photo buffer, even with no stills queued. EXSpark continues to use the shared heap until it can reserve and release extra memory exclusively on the camera.
+**Diag5 showed why an empty queue is no guarantee of free RAM.** The hybrid allocator successfully reserved and released 64 KiB and 32 KiB of simulated memory. In a separate replay, Olympus movie code wrote a 264-byte header inside both proposed regions at the end of the photo buffer, even with no stills queued. That finding led to the dedicated partition and Movie restrictions in V3.0.
 
 ## Other potential EXSpark candidates
 
@@ -174,7 +241,7 @@ Created by **[FamousMaslina](https://github.com/FamousMaslina)**.
 Vibecoded with GPT 6.1 Sol (Xhigh) and amazing Astra 6.3 (High). See [credits](CREDITS.md).
 
 > **Technical note:** Checksums, patch maps and validation reports are in the
-> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.4-core-v0.11)
-> and [technical package](versions/fw-v2.4-core-v0.11/). Earlier
+> [release files](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0)
+> and [technical package](versions/fw-v3.0-core-v1.0/). Earlier
 > [NOR research](docs/NOR_FINDINGS.md) is documented separately. Firmware is
 > experimental; DPOF saving is disabled and forced recovery is not established.

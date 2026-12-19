@@ -1,0 +1,15 @@
+{
+  "visible": "416K CHECKING C1 E0",
+  "pool_accesses_during_raw": [],
+  "status": "passed",
+  "firmware": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "scope": "Visible monitor on top of an actual compiled Lua example and RAW preference on the synthetic card.",
+  "prior": 512,
+  "stock_block": "0x17f6ff0",
+  "raw": "RAW VERIFIED",
+  "raw_writes": 4813,
+  "non_slot_changes": 0,
+  "script_after_shot": "LIVE",
+  "raw_read_sectors": 9653
+}

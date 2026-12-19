@@ -1,0 +1,336 @@
+{
+  "status": "passed",
+  "firmware": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "scope": "Paired native SPARC tests on synthetic SDRAM, display and MCU inputs.\nModel the still worker at its entry/return. Run selected stock AE and gain\nfragments separately while the actual selector override is active.",
+  "denied": [
+    [
+      "0x17dd84c",
+      18
+    ],
+    [
+      "0x17dd84c",
+      19
+    ],
+    [
+      "0x17dd84c",
+      1
+    ],
+    [
+      "0x17dd84c",
+      114
+    ],
+    [
+      "0x17dd84c",
+      59
+    ],
+    [
+      "0x17f078b",
+      0
+    ],
+    [
+      "0x17f078c",
+      1
+    ],
+    [
+      "0x17f078d",
+      1
+    ],
+    [
+      "0x17f07ff",
+      1
+    ],
+    [
+      "0x17e1dda",
+      1
+    ],
+    [
+      "0x17dd8c8",
+      1
+    ],
+    [
+      "0x17dd8c9",
+      6
+    ],
+    [
+      "0x17f07d1",
+      1
+    ],
+    [
+      "0x17f0821",
+      1
+    ],
+    [
+      "0x17f088f",
+      1
+    ],
+    [
+      "0x17f07da",
+      6
+    ],
+    [
+      "0x17ef8b0",
+      1
+    ],
+    [
+      "0x17f07c8",
+      1
+    ],
+    [
+      "0x17f073f",
+      1
+    ],
+    [
+      "0x17e1cec",
+      0
+    ],
+    [
+      "0x17dd904",
+      0
+    ],
+    [
+      "0x17f3618",
+      0
+    ],
+    [
+      "0x17ef8d0",
+      0
+    ]
+  ],
+  "stock": [
+    {
+      "selector": 0,
+      "seed": 100,
+      "synthetic_gain": 100,
+      "registers": [
+        [
+          2,
+          36
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          63
+        ],
+        [
+          3,
+          15
+        ]
+      ]
+    },
+    {
+      "selector": 5,
+      "seed": 100,
+      "synthetic_gain": 100,
+      "registers": [
+        [
+          2,
+          36
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          63
+        ],
+        [
+          3,
+          15
+        ]
+      ]
+    },
+    {
+      "selector": 1,
+      "seed": 141,
+      "synthetic_gain": 198,
+      "registers": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          63
+        ],
+        [
+          3,
+          15
+        ]
+      ]
+    },
+    {
+      "selector": 2,
+      "seed": 200,
+      "synthetic_gain": 300,
+      "registers": [
+        [
+          2,
+          44
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          63
+        ],
+        [
+          3,
+          15
+        ]
+      ]
+    },
+    {
+      "selector": 3,
+      "seed": 283,
+      "synthetic_gain": 398,
+      "registers": [
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          63
+        ],
+        [
+          3,
+          15
+        ]
+      ]
+    },
+    {
+      "selector": 4,
+      "seed": 400,
+      "synthetic_gain": 500,
+      "registers": [
+        [
+          2,
+          52
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          2,
+          52
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          63
+        ],
+        [
+          3,
+          15
+        ]
+      ]
+    }
+  ]
+}

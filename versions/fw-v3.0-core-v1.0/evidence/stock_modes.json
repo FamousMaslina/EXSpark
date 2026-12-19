@@ -1,0 +1,1168 @@
+{
+  "status": "passed",
+  "firmware": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "harness": "EXS-Harness Full 3.5 NativeBlocks",
+  "offline": true,
+  "stock": {
+    "region": "global",
+    "version": "v973u-75",
+    "path": "fw\\OLYMPUS_C-2\\C-2\\Firmware v973u-75\\Firmware.bin",
+    "package_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+    "payload_sha256": "0e56c527840de39f8febd3180c066e292ec806cc96dbe1db1c7cc2090fb1855c",
+    "package_bytes": 950156,
+    "header_bytes": 96,
+    "load_base": "0x10000",
+    "payload_bytes": 950060,
+    "end_exclusive": "0xf7f2c"
+  },
+  "scope": "Full 3.5 native Global mode fragments, synthetic directory service and\ninitialized RAM. No media or physical buttons. No firmware helper edits.",
+  "glyph": {
+    "index": 66,
+    "reads": [
+      [
+        "0xdeab0",
+        1,
+        "0x126e4"
+      ],
+      [
+        "0xdeab1",
+        1,
+        "0x1283c"
+      ],
+      [
+        "0xdeab2",
+        1,
+        "0x127d8"
+      ],
+      [
+        "0xdeab3",
+        1,
+        "0x127d8"
+      ]
+    ],
+    "decoded": "d7edf60bc4c74c277651414811f406bb94331f2691a8e9d5a27cd350ade14abb"
+  },
+  "catalogues": [
+    {
+      "ext": [
+        "MOV"
+      ],
+      "mode": 0,
+      "stock": true,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "1d890130663bf10695bde9390b4c2cc79e60f61794ed6087855987fed9ceedf3"
+    },
+    {
+      "ext": [
+        "mOv",
+        "MOV"
+      ],
+      "mode": 0,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "3a17ea117de71285e76e10adfc66b32457ed67c0bb5b22e16682cfe3a4408212"
+    },
+    {
+      "ext": [
+        "JPG"
+      ],
+      "mode": 0,
+      "stock": true,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "517f842c488dab05f22cdad8ac54b3df8f21f1522fba4d2720648ea95ec61a64"
+    },
+    {
+      "ext": [
+        "MOV",
+        "jpg"
+      ],
+      "mode": 0,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "6c34c00d8ebe69ce8d2e43a738e7e83928bec92e5cd25328baaf17c869b3aea9"
+    },
+    {
+      "ext": [
+        "JPG",
+        "MoV"
+      ],
+      "mode": 0,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "e44d757c2cd0366d1461cd83c0b178da567fd79e13499d641bef3ebbc910fcfa"
+    },
+    {
+      "ext": [
+        "JPG",
+        "mov",
+        "JPG"
+      ],
+      "mode": 0,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "e1e163eae857e3bfb169f41ea4752f9b2199a9623a41b4627824f6baeecb7608"
+    },
+    {
+      "ext": [
+        "MOV",
+        "JPG",
+        "mOV",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 0,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "11f3300fb3f186604d73e466b253862d754fbaedd3f48f86ad736779a69637ee"
+    },
+    {
+      "ext": [
+        "TIF",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 0,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "436587fa24be5854e1753e03cc4ef4014e4e854c29506bd4215b7abdab1d91ac"
+    },
+    {
+      "ext": [
+        "MOV"
+      ],
+      "mode": 0,
+      "stock": false,
+      "indices": [],
+      "high_nonphoto": 1,
+      "directory_sha256": "1d890130663bf10695bde9390b4c2cc79e60f61794ed6087855987fed9ceedf3"
+    },
+    {
+      "ext": [
+        "mOv",
+        "MOV"
+      ],
+      "mode": 0,
+      "stock": false,
+      "indices": [],
+      "high_nonphoto": 2,
+      "directory_sha256": "3a17ea117de71285e76e10adfc66b32457ed67c0bb5b22e16682cfe3a4408212"
+    },
+    {
+      "ext": [
+        "JPG"
+      ],
+      "mode": 0,
+      "stock": false,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "517f842c488dab05f22cdad8ac54b3df8f21f1522fba4d2720648ea95ec61a64"
+    },
+    {
+      "ext": [
+        "MOV",
+        "jpg"
+      ],
+      "mode": 0,
+      "stock": false,
+      "indices": [
+        1
+      ],
+      "high_nonphoto": 1,
+      "directory_sha256": "6c34c00d8ebe69ce8d2e43a738e7e83928bec92e5cd25328baaf17c869b3aea9"
+    },
+    {
+      "ext": [
+        "JPG",
+        "MoV"
+      ],
+      "mode": 0,
+      "stock": false,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 2,
+      "directory_sha256": "e44d757c2cd0366d1461cd83c0b178da567fd79e13499d641bef3ebbc910fcfa"
+    },
+    {
+      "ext": [
+        "JPG",
+        "mov",
+        "JPG"
+      ],
+      "mode": 0,
+      "stock": false,
+      "indices": [
+        0,
+        2
+      ],
+      "high_nonphoto": 2,
+      "directory_sha256": "e1e163eae857e3bfb169f41ea4752f9b2199a9623a41b4627824f6baeecb7608"
+    },
+    {
+      "ext": [
+        "MOV",
+        "JPG",
+        "mOV",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 0,
+      "stock": false,
+      "indices": [
+        1,
+        3
+      ],
+      "high_nonphoto": 5,
+      "directory_sha256": "11f3300fb3f186604d73e466b253862d754fbaedd3f48f86ad736779a69637ee"
+    },
+    {
+      "ext": [
+        "TIF",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 0,
+      "stock": false,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 3,
+      "directory_sha256": "436587fa24be5854e1753e03cc4ef4014e4e854c29506bd4215b7abdab1d91ac"
+    },
+    {
+      "ext": [
+        "MOV"
+      ],
+      "mode": 1,
+      "stock": true,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "1d890130663bf10695bde9390b4c2cc79e60f61794ed6087855987fed9ceedf3"
+    },
+    {
+      "ext": [
+        "mOv",
+        "MOV"
+      ],
+      "mode": 1,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "3a17ea117de71285e76e10adfc66b32457ed67c0bb5b22e16682cfe3a4408212"
+    },
+    {
+      "ext": [
+        "JPG"
+      ],
+      "mode": 1,
+      "stock": true,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "517f842c488dab05f22cdad8ac54b3df8f21f1522fba4d2720648ea95ec61a64"
+    },
+    {
+      "ext": [
+        "MOV",
+        "jpg"
+      ],
+      "mode": 1,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "6c34c00d8ebe69ce8d2e43a738e7e83928bec92e5cd25328baaf17c869b3aea9"
+    },
+    {
+      "ext": [
+        "JPG",
+        "MoV"
+      ],
+      "mode": 1,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "e44d757c2cd0366d1461cd83c0b178da567fd79e13499d641bef3ebbc910fcfa"
+    },
+    {
+      "ext": [
+        "JPG",
+        "mov",
+        "JPG"
+      ],
+      "mode": 1,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "e1e163eae857e3bfb169f41ea4752f9b2199a9623a41b4627824f6baeecb7608"
+    },
+    {
+      "ext": [
+        "MOV",
+        "JPG",
+        "mOV",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 1,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "11f3300fb3f186604d73e466b253862d754fbaedd3f48f86ad736779a69637ee"
+    },
+    {
+      "ext": [
+        "TIF",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 1,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "436587fa24be5854e1753e03cc4ef4014e4e854c29506bd4215b7abdab1d91ac"
+    },
+    {
+      "ext": [
+        "MOV"
+      ],
+      "mode": 1,
+      "stock": false,
+      "indices": [],
+      "high_nonphoto": 0,
+      "directory_sha256": "1d890130663bf10695bde9390b4c2cc79e60f61794ed6087855987fed9ceedf3"
+    },
+    {
+      "ext": [
+        "mOv",
+        "MOV"
+      ],
+      "mode": 1,
+      "stock": false,
+      "indices": [],
+      "high_nonphoto": 0,
+      "directory_sha256": "3a17ea117de71285e76e10adfc66b32457ed67c0bb5b22e16682cfe3a4408212"
+    },
+    {
+      "ext": [
+        "JPG"
+      ],
+      "mode": 1,
+      "stock": false,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "517f842c488dab05f22cdad8ac54b3df8f21f1522fba4d2720648ea95ec61a64"
+    },
+    {
+      "ext": [
+        "MOV",
+        "jpg"
+      ],
+      "mode": 1,
+      "stock": false,
+      "indices": [
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "6c34c00d8ebe69ce8d2e43a738e7e83928bec92e5cd25328baaf17c869b3aea9"
+    },
+    {
+      "ext": [
+        "JPG",
+        "MoV"
+      ],
+      "mode": 1,
+      "stock": false,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "e44d757c2cd0366d1461cd83c0b178da567fd79e13499d641bef3ebbc910fcfa"
+    },
+    {
+      "ext": [
+        "JPG",
+        "mov",
+        "JPG"
+      ],
+      "mode": 1,
+      "stock": false,
+      "indices": [
+        0,
+        2
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "e1e163eae857e3bfb169f41ea4752f9b2199a9623a41b4627824f6baeecb7608"
+    },
+    {
+      "ext": [
+        "MOV",
+        "JPG",
+        "mOV",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 1,
+      "stock": false,
+      "indices": [
+        1,
+        3
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "11f3300fb3f186604d73e466b253862d754fbaedd3f48f86ad736779a69637ee"
+    },
+    {
+      "ext": [
+        "TIF",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 1,
+      "stock": false,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "436587fa24be5854e1753e03cc4ef4014e4e854c29506bd4215b7abdab1d91ac"
+    },
+    {
+      "ext": [
+        "MOV"
+      ],
+      "mode": 3,
+      "stock": true,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "1d890130663bf10695bde9390b4c2cc79e60f61794ed6087855987fed9ceedf3"
+    },
+    {
+      "ext": [
+        "mOv",
+        "MOV"
+      ],
+      "mode": 3,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "3a17ea117de71285e76e10adfc66b32457ed67c0bb5b22e16682cfe3a4408212"
+    },
+    {
+      "ext": [
+        "JPG"
+      ],
+      "mode": 3,
+      "stock": true,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "517f842c488dab05f22cdad8ac54b3df8f21f1522fba4d2720648ea95ec61a64"
+    },
+    {
+      "ext": [
+        "MOV",
+        "jpg"
+      ],
+      "mode": 3,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "6c34c00d8ebe69ce8d2e43a738e7e83928bec92e5cd25328baaf17c869b3aea9"
+    },
+    {
+      "ext": [
+        "JPG",
+        "MoV"
+      ],
+      "mode": 3,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "e44d757c2cd0366d1461cd83c0b178da567fd79e13499d641bef3ebbc910fcfa"
+    },
+    {
+      "ext": [
+        "JPG",
+        "mov",
+        "JPG"
+      ],
+      "mode": 3,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "e1e163eae857e3bfb169f41ea4752f9b2199a9623a41b4627824f6baeecb7608"
+    },
+    {
+      "ext": [
+        "MOV",
+        "JPG",
+        "mOV",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 3,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "11f3300fb3f186604d73e466b253862d754fbaedd3f48f86ad736779a69637ee"
+    },
+    {
+      "ext": [
+        "TIF",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 3,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "436587fa24be5854e1753e03cc4ef4014e4e854c29506bd4215b7abdab1d91ac"
+    },
+    {
+      "ext": [
+        "MOV"
+      ],
+      "mode": 3,
+      "stock": false,
+      "indices": [],
+      "high_nonphoto": 1,
+      "directory_sha256": "1d890130663bf10695bde9390b4c2cc79e60f61794ed6087855987fed9ceedf3"
+    },
+    {
+      "ext": [
+        "mOv",
+        "MOV"
+      ],
+      "mode": 3,
+      "stock": false,
+      "indices": [],
+      "high_nonphoto": 2,
+      "directory_sha256": "3a17ea117de71285e76e10adfc66b32457ed67c0bb5b22e16682cfe3a4408212"
+    },
+    {
+      "ext": [
+        "JPG"
+      ],
+      "mode": 3,
+      "stock": false,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "517f842c488dab05f22cdad8ac54b3df8f21f1522fba4d2720648ea95ec61a64"
+    },
+    {
+      "ext": [
+        "MOV",
+        "jpg"
+      ],
+      "mode": 3,
+      "stock": false,
+      "indices": [
+        1
+      ],
+      "high_nonphoto": 1,
+      "directory_sha256": "6c34c00d8ebe69ce8d2e43a738e7e83928bec92e5cd25328baaf17c869b3aea9"
+    },
+    {
+      "ext": [
+        "JPG",
+        "MoV"
+      ],
+      "mode": 3,
+      "stock": false,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 2,
+      "directory_sha256": "e44d757c2cd0366d1461cd83c0b178da567fd79e13499d641bef3ebbc910fcfa"
+    },
+    {
+      "ext": [
+        "JPG",
+        "mov",
+        "JPG"
+      ],
+      "mode": 3,
+      "stock": false,
+      "indices": [
+        0,
+        2
+      ],
+      "high_nonphoto": 2,
+      "directory_sha256": "e1e163eae857e3bfb169f41ea4752f9b2199a9623a41b4627824f6baeecb7608"
+    },
+    {
+      "ext": [
+        "MOV",
+        "JPG",
+        "mOV",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 3,
+      "stock": false,
+      "indices": [
+        1,
+        3
+      ],
+      "high_nonphoto": 5,
+      "directory_sha256": "11f3300fb3f186604d73e466b253862d754fbaedd3f48f86ad736779a69637ee"
+    },
+    {
+      "ext": [
+        "TIF",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 3,
+      "stock": false,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 3,
+      "directory_sha256": "436587fa24be5854e1753e03cc4ef4014e4e854c29506bd4215b7abdab1d91ac"
+    },
+    {
+      "ext": [
+        "MOV"
+      ],
+      "mode": 4,
+      "stock": true,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "1d890130663bf10695bde9390b4c2cc79e60f61794ed6087855987fed9ceedf3"
+    },
+    {
+      "ext": [
+        "mOv",
+        "MOV"
+      ],
+      "mode": 4,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "3a17ea117de71285e76e10adfc66b32457ed67c0bb5b22e16682cfe3a4408212"
+    },
+    {
+      "ext": [
+        "JPG"
+      ],
+      "mode": 4,
+      "stock": true,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "517f842c488dab05f22cdad8ac54b3df8f21f1522fba4d2720648ea95ec61a64"
+    },
+    {
+      "ext": [
+        "MOV",
+        "jpg"
+      ],
+      "mode": 4,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "6c34c00d8ebe69ce8d2e43a738e7e83928bec92e5cd25328baaf17c869b3aea9"
+    },
+    {
+      "ext": [
+        "JPG",
+        "MoV"
+      ],
+      "mode": 4,
+      "stock": true,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "e44d757c2cd0366d1461cd83c0b178da567fd79e13499d641bef3ebbc910fcfa"
+    },
+    {
+      "ext": [
+        "JPG",
+        "mov",
+        "JPG"
+      ],
+      "mode": 4,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "e1e163eae857e3bfb169f41ea4752f9b2199a9623a41b4627824f6baeecb7608"
+    },
+    {
+      "ext": [
+        "MOV",
+        "JPG",
+        "mOV",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 4,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "11f3300fb3f186604d73e466b253862d754fbaedd3f48f86ad736779a69637ee"
+    },
+    {
+      "ext": [
+        "TIF",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 4,
+      "stock": true,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "436587fa24be5854e1753e03cc4ef4014e4e854c29506bd4215b7abdab1d91ac"
+    },
+    {
+      "ext": [
+        "MOV"
+      ],
+      "mode": 4,
+      "stock": false,
+      "indices": [],
+      "high_nonphoto": 1,
+      "directory_sha256": "1d890130663bf10695bde9390b4c2cc79e60f61794ed6087855987fed9ceedf3"
+    },
+    {
+      "ext": [
+        "mOv",
+        "MOV"
+      ],
+      "mode": 4,
+      "stock": false,
+      "indices": [],
+      "high_nonphoto": 2,
+      "directory_sha256": "3a17ea117de71285e76e10adfc66b32457ed67c0bb5b22e16682cfe3a4408212"
+    },
+    {
+      "ext": [
+        "JPG"
+      ],
+      "mode": 4,
+      "stock": false,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 0,
+      "directory_sha256": "517f842c488dab05f22cdad8ac54b3df8f21f1522fba4d2720648ea95ec61a64"
+    },
+    {
+      "ext": [
+        "MOV",
+        "jpg"
+      ],
+      "mode": 4,
+      "stock": false,
+      "indices": [
+        1
+      ],
+      "high_nonphoto": 1,
+      "directory_sha256": "6c34c00d8ebe69ce8d2e43a738e7e83928bec92e5cd25328baaf17c869b3aea9"
+    },
+    {
+      "ext": [
+        "JPG",
+        "MoV"
+      ],
+      "mode": 4,
+      "stock": false,
+      "indices": [
+        0
+      ],
+      "high_nonphoto": 2,
+      "directory_sha256": "e44d757c2cd0366d1461cd83c0b178da567fd79e13499d641bef3ebbc910fcfa"
+    },
+    {
+      "ext": [
+        "JPG",
+        "mov",
+        "JPG"
+      ],
+      "mode": 4,
+      "stock": false,
+      "indices": [
+        0,
+        2
+      ],
+      "high_nonphoto": 2,
+      "directory_sha256": "e1e163eae857e3bfb169f41ea4752f9b2199a9623a41b4627824f6baeecb7608"
+    },
+    {
+      "ext": [
+        "MOV",
+        "JPG",
+        "mOV",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 4,
+      "stock": false,
+      "indices": [
+        1,
+        3
+      ],
+      "high_nonphoto": 5,
+      "directory_sha256": "11f3300fb3f186604d73e466b253862d754fbaedd3f48f86ad736779a69637ee"
+    },
+    {
+      "ext": [
+        "TIF",
+        "JPG",
+        "MOV"
+      ],
+      "mode": 4,
+      "stock": false,
+      "indices": [
+        0,
+        1
+      ],
+      "high_nonphoto": 3,
+      "directory_sha256": "436587fa24be5854e1753e03cc4ef4014e4e854c29506bd4215b7abdab1d91ac"
+    }
+  ],
+  "drive": [
+    {
+      "flags": 0,
+      "index": 0,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 0,
+      "index": 1,
+      "flags_after_apply": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 0,
+      "index": 2,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 0,
+      "index": 3,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 0,
+      "index": 255,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 16,
+      "index": 0,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 16,
+      "index": 1,
+      "flags_after_apply": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 16,
+      "index": 2,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 16,
+      "index": 3,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 16,
+      "index": 255,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 25113800,
+      "index": 0,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 25113800,
+      "index": 1,
+      "flags_after_apply": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 25113800,
+      "index": 2,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 25113800,
+      "index": 3,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "flags": 25113800,
+      "index": 255,
+      "flags_after_apply": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "movie_exits": [
+    [
+      "0xa61f8",
+      4294967295
+    ],
+    [
+      "0xba1d8",
+      4294967295
+    ],
+    [
+      "0xba438",
+      4294967295
+    ],
+    [
+      "0xba6f8",
+      4294967295
+    ],
+    [
+      "0xbb214",
+      4294967295
+    ],
+    [
+      "0xc4064",
+      4294967295
+    ],
+    [
+      "0xc4b64",
+      4294967295
+    ],
+    [
+      "0xc72a0",
+      4294967295
+    ],
+    [
+      "0xc7654",
+      4294967295
+    ],
+    [
+      "0xb9e14",
+      4294967295
+    ],
+    [
+      "0xb9fc8",
+      4294967295
+    ],
+    [
+      "0xbabd8",
+      4294967295
+    ],
+    [
+      "0xbad5c",
+      4294967295
+    ],
+    [
+      "0xc89dc",
+      4294967295
+    ],
+    [
+      "0xca16c",
+      4294967295
+    ],
+    [
+      "0xb9870",
+      0
+    ],
+    [
+      "0xc98c0",
+      0
+    ],
+    [
+      "0x94418",
+      1
+    ],
+    [
+      "0x6a8bc",
+      4294967295
+    ],
+    [
+      "0x9e434",
+      4294967295
+    ],
+    [
+      "0xd159c",
+      1
+    ]
+  ],
+  "physical_observations": 0
+}

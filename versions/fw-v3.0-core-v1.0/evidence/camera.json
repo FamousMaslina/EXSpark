@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-19",
+  "platform": "Olympus C-2",
+  "evidence": "Physical camera observations and checks of files returned on SmartMedia",
+  "observations": {
+    "raw_plus_jpeg": true,
+    "live_preview_mode_changes": true,
+    "still_modes": [
+      "AUTO",
+      "M",
+      "A",
+      "S"
+    ],
+    "manual_iso": true,
+    "custom_script_autostart_with_raw_on_and_off": true,
+    "settings_changes_during_use": true,
+    "concurrent": [
+      "live counter script",
+      "Manual mode",
+      "Exposure OSD",
+      "custom EV OSD"
+    ],
+    "operator_assessment": "flawless"
+  },
+  "core_sha256": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "firmware_reference_sha256": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "installed_firmware_readback": false,
+  "core_readback": true,
+  "raw_files_completed": 2,
+  "raw_header_payload_crc_verified": true,
+  "core_body_crc32": "3D4569EF",
+  "jpeg_exif": [
+    {
+      "iso": 400,
+      "exposure": [
+        10,
+        250
+      ],
+      "f_number": [
+        28,
+        10
+      ],
+      "size": [
+        1600,
+        1200
+      ],
+      "thumbnail_size": [
+        160,
+        120
+      ]
+    },
+    {
+      "iso": 400,
+      "exposure": [
+        10,
+        250
+      ],
+      "f_number": [
+        28,
+        10
+      ],
+      "size": [
+        1600,
+        1200
+      ],
+      "thumbnail_size": [
+        160,
+        120
+      ]
+    },
+    {
+      "iso": 400,
+      "exposure": [
+        10,
+        600
+      ],
+      "f_number": [
+        28,
+        10
+      ],
+      "size": [
+        1600,
+        1200
+      ],
+      "thumbnail_size": [
+        160,
+        120
+      ]
+    },
+    {
+      "iso": 400,
+      "exposure": [
+        10,
+        600
+      ],
+      "f_number": [
+        28,
+        10
+      ],
+      "size": [
+        1600,
+        1200
+      ],
+      "thumbnail_size": [
+        160,
+        120
+      ]
+    },
+    {
+      "iso": 400,
+      "exposure": [
+        10,
+        600
+      ],
+      "f_number": [
+        28,
+        10
+      ],
+      "size": [
+        1600,
+        1200
+      ],
+      "thumbnail_size": [
+        160,
+        120
+      ]
+    }
+  ],
+  "scope": "Recorded settings without calibrated shutter timing, individual JPEG-to-RAW matching or a measurement of continuous DMA isolation."
+}

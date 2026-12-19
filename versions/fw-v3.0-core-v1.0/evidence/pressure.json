@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "firmware": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "harness": "EXS-Harness Full 3.5 NativeBlocks",
+  "offline": true,
+  "heap_request": 14647,
+  "pool_bytes": 524288,
+  "rows": [
+    {
+      "prior": 0,
+      "ready": true,
+      "heap4096": "0x17f6de8",
+      "resident_end": "0x17f6dd8"
+    },
+    {
+      "prior": 257,
+      "ready": true,
+      "heap4096": "0x17f6ef0",
+      "resident_end": "0x17f6ed8"
+    },
+    {
+      "prior": 512,
+      "ready": true,
+      "heap4096": "0x17f6ff0",
+      "resident_end": "0x17f6fd8"
+    },
+    {
+      "prior": 1084,
+      "ready": true,
+      "heap4096": "0x17f7228",
+      "resident_end": "0x17f7218"
+    },
+    {
+      "prior": 1085,
+      "ready": true,
+      "heap4096": "0x17f7230",
+      "resident_end": "0x17f7218"
+    },
+    {
+      "prior": 1600,
+      "ready": true,
+      "heap4096": "0x17f7430",
+      "resident_end": "0x17f7418"
+    },
+    {
+      "prior": 11932,
+      "ready": true,
+      "heap4096": "0x17f9c88",
+      "resident_end": "0x17f9c78"
+    },
+    {
+      "prior": 11933,
+      "ready": false,
+      "heap4096": "0x17f6350",
+      "resident_end": "0x0"
+    },
+    {
+      "prior": 11940,
+      "ready": false,
+      "heap4096": "0x17f6350",
+      "resident_end": "0x0"
+    },
+    {
+      "prior": 11941,
+      "ready": true,
+      "heap4096": "0x17f9c98",
+      "resident_end": "0x17f9c78"
+    },
+    {
+      "prior": 11948,
+      "ready": true,
+      "heap4096": "0x17f9c98",
+      "resident_end": "0x17f9c78"
+    },
+    {
+      "prior": 11949,
+      "ready": false,
+      "heap4096": "0x17f6360",
+      "resident_end": "0x0"
+    },
+    {
+      "prior": 12700,
+      "ready": false,
+      "heap4096": "0x17f6648",
+      "resident_end": "0x0"
+    }
+  ]
+}

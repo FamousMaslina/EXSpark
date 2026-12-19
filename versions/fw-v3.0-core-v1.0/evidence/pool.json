@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "firmware": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "harness": "EXS-Harness Full 3.5 NativeBlocks",
+  "offline": true,
+  "random_operations": 600,
+  "max_slots": 24,
+  "alignment": 32,
+  "single_allocation": 524288,
+  "bad_metadata": "latched",
+  "storage": "retired loader map",
+  "stock_heap_used_by_service": 0
+}

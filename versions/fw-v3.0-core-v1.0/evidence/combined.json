@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "firmware": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "harness": "EXS-Harness Full 3.5 NativeBlocks",
+  "offline": true,
+  "scope": "Global RC2 native callbacks. Supplied key events, archived file services,\nsynthetic JPEG/OSD, synthetic FAT12 and cache helper stops. No sensor or DMA.",
+  "fault": {
+    "first": "FIRST 0X016B7000",
+    "last_byte_checked": "0x171efff",
+    "all_changed": 425984,
+    "allocation_fault": {
+      "phase": 3,
+      "pending": 1,
+      "offset": 0,
+      "first": 23818240,
+      "count": 0,
+      "checks": 4,
+      "errors": 425984,
+      "photos": 0,
+      "images": 0,
+      "index": 3,
+      "mode": 2,
+      "installed": 2,
+      "owner": 23818240,
+      "cache": 24244224,
+      "render": 0
+    },
+    "service_after_failure": []
+  },
+  "overlap": [
+    {
+      "x": 60,
+      "labels": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "2"
+      ],
+      "top": "416K CHECKING C0 E0"
+    },
+    {
+      "x": 61,
+      "labels": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "2"
+      ],
+      "top": "416K CHECKING C0 E0"
+    },
+    {
+      "x": 62,
+      "labels": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "2"
+      ],
+      "top": "416K CHECKING C0 E0"
+    },
+    {
+      "x": 63,
+      "labels": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "2"
+      ],
+      "top": "416K CHECKING C0 E0"
+    },
+    {
+      "x": 64,
+      "labels": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "2"
+      ],
+      "top": "416K CHECKING C0 E0"
+    }
+  ],
+  "examples": [
+    {
+      "name": "BADGE",
+      "reordered": 2,
+      "text": "MY C2"
+    },
+    {
+      "name": "PULSE",
+      "reordered": 2,
+      "text": "0"
+    }
+  ]
+}

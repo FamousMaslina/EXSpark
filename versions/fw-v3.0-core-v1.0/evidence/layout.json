@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "firmware": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "scope": "Actual paired image, Full 3.5 native SPARC, synthetic FAT12 and buttons.\nInjected disk sectors and stock display/MCU substitutions as in verify_native.\nMode gates stop at the unchanged Olympus continuations before IO or actuator use.\n",
+  "cold_reboot": true,
+  "config_writes": 6,
+  "live_frame_accesses": {
+    "16": 522,
+    "17": 522
+  },
+  "fault_controls": [
+    "bad-cache",
+    "wrong-source",
+    "changed-fat",
+    "mirrored-config",
+    "new-directory",
+    "no-lua",
+    "runtime-bad-op"
+  ],
+  "gates": [
+    "no Core",
+    "paired defaults",
+    "locked with monitor",
+    "locked after reboot"
+  ],
+  "geometry": true,
+  "renderer": true
+}

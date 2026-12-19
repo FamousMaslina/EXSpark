@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "firmware": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "harness": "EXS-Harness Full 3.5 NativeBlocks",
+  "offline": true,
+  "scope": "Autoload refusal followed by passive manual selection. Global synthetic FAT12.",
+  "manual": [
+    {
+      "case": "missing",
+      "no_auto": true,
+      "manual_launch": true
+    },
+    {
+      "case": "case",
+      "no_auto": true,
+      "manual_launch": true
+    },
+    {
+      "case": "crlf",
+      "no_auto": true,
+      "manual_launch": true
+    },
+    {
+      "case": "off",
+      "no_auto": true,
+      "manual_launch": true
+    }
+  ],
+  "scene_changes": [
+    "0x17e1ff0",
+    "0x17ee11c",
+    "0x17ee123",
+    "0x17e3694",
+    "0x17e3824",
+    "0x17e39b4",
+    "0x17dd84c",
+    "0x17f078c"
+  ]
+}

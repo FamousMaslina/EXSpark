@@ -1,0 +1,112 @@
+{
+  "status": "passed",
+  "firmware": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "harness": "EXS-Harness Full 3.5 NativeBlocks",
+  "offline": true,
+  "scope": "One continuous RC2 session using visible checks, stock worker fragments\nand simulated shutter qualities. Same helper substitutions as sequence.py.",
+  "shots": [
+    [
+      "SHQ",
+      "416K FILLING C0 E0",
+      {
+        "phase": 1,
+        "pending": 4,
+        "offset": 278528,
+        "first": 0,
+        "count": 0,
+        "checks": 0,
+        "errors": 0,
+        "photos": 1,
+        "images": 0,
+        "index": 0,
+        "mode": 2,
+        "installed": 1,
+        "owner": 23818240,
+        "cache": 24244224,
+        "render": 0
+      }
+    ],
+    [
+      "HQ",
+      "416K CHECKING C0 E0",
+      {
+        "phase": 2,
+        "pending": 5,
+        "offset": 0,
+        "first": 0,
+        "count": 0,
+        "checks": 0,
+        "errors": 0,
+        "photos": 2,
+        "images": 0,
+        "index": 0,
+        "mode": 2,
+        "installed": 1,
+        "owner": 23818240,
+        "cache": 24244224,
+        "render": 0
+      }
+    ],
+    [
+      "SQ1",
+      "416K CHECKING C0 E0",
+      {
+        "phase": 2,
+        "pending": 6,
+        "offset": 147456,
+        "first": 0,
+        "count": 0,
+        "checks": 0,
+        "errors": 0,
+        "photos": 3,
+        "images": 0,
+        "index": 0,
+        "mode": 2,
+        "installed": 1,
+        "owner": 23818240,
+        "cache": 24244224,
+        "render": 0
+      }
+    ],
+    [
+      "SQ2",
+      "416K CHECKING C0 E0",
+      {
+        "phase": 2,
+        "pending": 7,
+        "offset": 294912,
+        "first": 0,
+        "count": 0,
+        "checks": 0,
+        "errors": 0,
+        "photos": 4,
+        "images": 0,
+        "index": 0,
+        "mode": 2,
+        "installed": 1,
+        "owner": 23818240,
+        "cache": 24244224,
+        "render": 0
+      }
+    ]
+  ],
+  "latest": "416K INTACT C10 E0",
+  "monitor": {
+    "phase": 2,
+    "pending": 0,
+    "offset": 0,
+    "first": 0,
+    "count": 0,
+    "checks": 10,
+    "errors": 0,
+    "photos": 4,
+    "images": 1,
+    "index": 0,
+    "mode": 2,
+    "installed": 1,
+    "owner": 23818240,
+    "cache": 24244224,
+    "render": 0
+  }
+}

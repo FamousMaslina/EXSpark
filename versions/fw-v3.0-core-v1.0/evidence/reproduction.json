@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "firmware_version": "3.0",
+  "core_version": "1.0",
+  "firmware_sha256": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core_sha256": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "byte_identical_to_published_pair": true,
+  "scope": "Compiler/source reproduction; no emulator or hardware execution"
+}

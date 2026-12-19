@@ -1,0 +1,45 @@
+{
+  "scope": "Synthetic SPARC replay of separated ISO seed, metering and report fragments.\nThe selector and previous report are distinct. No camera data or sensor model.",
+  "firmware": "f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+  "core": "7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+  "harness": "Full 3.5 NativeBlocks",
+  "assumptions": "Initial previous ISO 302 is synthetic. Pinned 1/80 f/2.8. Separated fragments, scripted MCU completion, modeled still return. No gain, final EXIF or full AE execution.",
+  "rows": [
+    {
+      "selected": 100,
+      "working": 100,
+      "previous_report": 302,
+      "osd": "1/80 F/2.8 ISO100",
+      "late_report": 100
+    },
+    {
+      "selected": 141,
+      "working": 141,
+      "previous_report": 100,
+      "osd": "1/80 F/2.8 ISO141",
+      "late_report": 141
+    },
+    {
+      "selected": 200,
+      "working": 200,
+      "previous_report": 141,
+      "osd": "1/80 F/2.8 ISO200",
+      "late_report": 200
+    },
+    {
+      "selected": 283,
+      "working": 283,
+      "previous_report": 200,
+      "osd": "1/80 F/2.8 ISO283",
+      "late_report": 283
+    },
+    {
+      "selected": 400,
+      "working": 400,
+      "previous_report": 283,
+      "osd": "1/80 F/2.8 ISO400",
+      "late_report": 400
+    }
+  ],
+  "status": "passed"
+}

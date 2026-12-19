@@ -1,0 +1,272 @@
+#include "bridge.h"
+#include "paired.h"
+static const struct exs_api paired={EXS_ABI,sizeof(struct exs_api),{0},184,240,460};
+static int service_io(int kind,uint32_t lba,void *buffer,uint32_t count,uint32_t operation) {
+    if (!(FLAGS&READY) || !STATE || kind!=1 || count!=1 || lba>=262144u) return 0;
+    struct loader *s=(struct loader *)(uintptr_t)STATE;
+    struct sector_job *j=sector_job(s);
+    uint32_t p=(uint32_t)(uintptr_t)buffer,lo=(uint32_t)(uintptr_t)s->file+HEADER_BYTES;
+    if ((p<lo || p>lo+WORK_BYTES-512u) && !(operation==1 && buffer==s->sector)) return 0;
+    if (!j->status) {j->lba=lba;j->buffer=p;j->status=operation;return 2;}
+    if (j->lba!=lba || j->buffer!=p) return 0;
+    if (j->status<operation || j->status>operation+2) return 0;
+    if (j->status==operation) return 2;
+    int result=j->status==operation+1;
+    j->status=0;return result;
+}
+static int service_read(int kind,uint32_t lba,void *buffer,uint32_t count) {
+    return service_io(kind,lba,buffer,count,1);
+}
+static int service_write(int kind,uint32_t lba,const void *buffer,uint32_t count) {
+    if(!kind && !buffer && !count && (FLAGS&READY) && STATE) {
+        sector_job((struct loader *)(uintptr_t)STATE)->status=0;return 1;
+    }
+    return service_io(kind,lba,(void *)buffer,count,4);
+}
+static void service_restore(void) {
+    /* Request a one-shot repaint after the core/input call stack unwinds. */
+    if ((FLAGS&READY) && STATE) ((struct loader *)(uintptr_t)STATE)->up_down|=4u;
+}
+static const struct exs_services services={
+    {EXS_ABI,sizeof(struct exs_services),{0},184,240,460},
+    service_read,service_restore};
+static __attribute__((section(".extra"))) int service_snapshot(struct exs_snapshot *p,uint32_t bytes) {
+    if (!(FLAGS&READY) || !STATE || bytes!=sizeof(*p)) return 0;
+    struct loader *s=(struct loader *)(uintptr_t)STATE;
+    uint32_t at=(uint32_t)(uintptr_t)p,lo=(uint32_t)(uintptr_t)s->file+HEADER_BYTES;
+    if (at<lo || at>lo+WORK_BYTES-sizeof(*p)) return 0;
+    p->bytes=sizeof(*p);p->mode=WORD(0x17dd84c);p->ticks=s->up_down>>8;
+    uint32_t shooting=BYTE(0x17f078b)==1;
+    p->flags=(c2_context()?EXS_STATE_PLAYBACK:0)|(shooting<<5);
+    /* The two patched photo/motion callers establish the metering interval.
+     * Menu/busy flags may still be set at first entry from Quick View. Keep
+     * those gates for background painting; photo and movie identity always
+     * remain mandatory, including inside the known wait. */
+    if (shooting && !BYTE(0x17e1dda) &&
+        ((s->up_down&8u) || (!HALF(0x17f073e) &&
+         !BYTE(0x17f0821) && WORD(0x17e1cec)==0xffffffffu)))
+        p->flags|=EXS_STATE_PHOTO;
+    if (s->up_down&8u) p->flags|=EXS_STATE_METERED|EXS_STATE_HALF;
+    if (s->up_down&16u) p->flags|=EXS_STATE_FULL;
+    uint32_t value=WORD(0x17ef2fc);
+    p->shutter_numerator=value&0x80000000u?value&0x7fffffffu:10u;
+    p->shutter_denominator=value&0x80000000u?10u:value;
+    p->aperture_x10=WORD(0x17ef300);
+    /* The EXIF halfword is updated after this shot's metering wait. */
+    p->iso=WORD(0x17eea94);
+    /* Stock 0x12254 stores the BYTE STRIDE here, not a buffer pointer. */
+    p->framebuffer=WORD(0x17dd904)==184u;
+    p->origin_x_slots=BYTE(0x17f078a);
+    p->origin_y=HALF(0x17f06e8);
+    return 1;
+}
+static const struct exs_volume *memory_snapshot(void) {
+    /* A zero STATE already produces the required null volume pointer. */
+    return (const struct exs_volume *)(uintptr_t)((FLAGS&READY)?STATE:0);
+}
+_Static_assert(sizeof(struct exs_volume)==sizeof(struct volume),"Volume binding layout differs");
+
+static const struct partition_api services_ext={
+    {{EXS_ABI,sizeof(struct partition_api),{.row=(exs_row)PAIRED_PAINT},184,240,460},
+    EXS_SERVICES_REVISION,EXS_CAP_STATE|EXS_CAP_CONFIG_WRITE|EXS_CAP_VOLUME|EXS_CAP_SCRATCH|EXS_CAP_RAW|EXS_CAP_ROWS|POOL_CAP,service_snapshot,service_write,memory_snapshot},
+    POOL_VERSION,pool_service};
+uint32_t c2_crc(uint32_t c,const uint8_t *p,uint32_t n) {
+    while (n--) {
+        c^=*p++;
+        for (unsigned j=0;j<8;j++) c=(c>>1)^(0xedb88320u&(0u-(c&1u)));
+    }
+    return c;
+}
+__attribute__((section(".extra"))) int c2_context(void) {
+    return WORD(0x17dd84c)==1 && WORD(0x17dd82c) && WORD(0x17dd7cc) &&
+           WORD(0x17dd97c)==1 && !(WORD(0x17ef8b0) | BYTE(0x17f07c8) |
+           BYTE(0x17f078b) | BYTE(0x17f078d) | BYTE(0x17f0821) | BYTE(0x17f088f)) && BYTE(0x17f078c) && WORD(0x17ee180)==0xffffffffu &&
+           WORD(0x17e1cec)==0xffffffffu;
+}
+/* The paired builder fixes image size, entry offset, format and CRC.
+ * Match every byte twice, including the stock SHA and header checksum. */
+static int header(const uint8_t *p) {
+    for(unsigned i=0;i<HEADER_BYTES;i++)if(p[i]!=paired_header[i])return 0;
+    return 1;
+}
+static void fail(void) {
+    if (STATE) {
+        struct loader *s=(struct loader *)(uintptr_t)STATE;
+        FN(0xd8ad8,void (*)(void *))((void *)(uintptr_t)s->raw_allocation);
+    }
+    state_set(0);FLAGS=(FLAGS&~(PENDING|READY))|FAILED;
+}
+extern uint32_t c2_dispatch(exs_entry,const struct exs_api *,uint32_t);
+uint32_t c2_core(uint32_t event) {
+    struct loader *s=(struct loader *)(uintptr_t)STATE;
+    if (!(FLAGS&READY) || (uintptr_t)s-0x017f34a0u>30720u-14616u ||
+        s->crc!=PAIRED_CRC || !s->shoot.paired)return 0;
+    exs_entry dispatch=FN((uintptr_t)s+WORK_OFFSET+WORK_BYTES+PAIRED_ENTRY,exs_entry);
+    if(s->up_down&IMAGE_CHANGED){
+        s->up_down&=~IMAGE_CHANGED;
+        dispatch(&paired,EXS_IMAGE_CHANGE);
+    }
+    return c2_dispatch(dispatch,
+        event==EXS_BIND?&services.display:event==EXS_BIND_EXT?&services_ext.base.display:&paired,event);
+}
+static __attribute__((noinline)) void load(int live);
+void c2_load_tick(void) {
+    struct loader *s;
+    /* Pending foreground work has priority over scripts and card I/O. */
+    if(HALF(0x17f0718)||WORD(0x17e1cb8)||WORD(0x17efc3c)||BYTE(0x17f0820))return;
+    int live=c2_live();
+    if (FLAGS&READY) {
+        if (!STATE) return;
+        s=(struct loader *)(uintptr_t)STATE;s->up_down+=256u;
+        c2_core(EXS_SCAN);
+        if(!live)c2_core(EXS_ISO_CANCEL);
+        /* A metadata repaint requested in playback must not survive capture,
+         * a mode change or any other unsupported/busy context. Stock owns the
+         * next screen and its selected-image metadata on the way back. */
+        unsigned frame=EXS_IDLE;
+        if (!c2_context()) {
+            s->up_down&=~4u;
+            if (!live || !c2_photo_io())return;
+            /* A playback launch joins only here, after the foreground,
+             * still-live and sector-idle checks. Finish startup first. */
+            if (FLAGS&ATTEMPTED) {
+                if(c2_core(EXS_STARTUP)==2u)return;
+                FLAGS&=~(PENDING|ATTEMPTED);
+                c2_core(EXS_LIVE_READY);
+            }
+            frame=EXS_LIVE_FRAME;
+        } else if (FLAGS&(PENDING|ATTEMPTED)) {
+            if ((s->up_down&32u) && (FLAGS&ATTEMPTED) && !(FLAGS&PENDING)) return;
+            if((FLAGS&ATTEMPTED)&&c2_core(EXS_STARTUP)==2u)return;
+            FLAGS&=~(PENDING|ATTEMPTED);
+            frame=EXS_OPEN;
+        }
+        /* Only foreground-safe monitor/idle frames may use the pool. */
+        s->pool.frame=1;
+        c2_core(frame);
+        s->pool.frame=0;
+        return;
+    }
+    if (!(FLAGS&FAILED)) load(live);
+}
+/* Format 3. Absolute references within card data use compact HI22,
+ * LO10 and word fixups. A fourth kind adjusts CALLs to paired NOR.
+ * The exact header is pinned. Validate every fixup before modifying any. */
+static __attribute__((noinline,section(".resident"))) int publish(struct loader *s){
+    uint8_t *image=s->file+HEADER_BYTES;
+    uintptr_t base=(uintptr_t)image+WORK_BYTES;
+    if(~c2_crc(~0u,image,PAIRED_BYTES-HEADER_BYTES)!=PAIRED_CRC)return 0;
+    const uint32_t *list=(const void *)(image+PAIRED_IMAGE);
+    for(unsigned pass=0;pass<2;pass++){
+        unsigned last=0;
+        for(unsigned i=0;i<PAIRED_RECORDS;i++){
+            unsigned item=list[i], kind=item>>30, off=(item>>15&32767)*4, target=item&32767;
+            if((i && off<=last)||off>PAIRED_IMAGE-4 || target>=PAIRED_IMAGE)return 0;
+            last=off;
+            uint32_t *p=(void *)(image+off);
+            unsigned w=*p;
+            if(kind==3){
+                if(w>>30!=1 || target)return 0;
+                w=0x40000000u|((w-(base>>2))&0x3fffffffu);
+            }else if(!kind){
+                if(w!=target)return 0;
+                w+=base;
+            }else if(kind==1){
+                if((w&0xc1ffffff)!=(0x01000000u|(target>>10)))return 0;
+                w=(w&0xffc00000u)|((target+base)>>10);
+            }else{
+                if(w>>30<2 || (w&16383)!=(8192|target%1024))return 0;
+                w=(w&~1023u)|((target+base)&1023);
+            }
+            if(pass)*p=w;
+        }
+    }
+    for(unsigned i=PAIRED_IMAGE;i;i--)image[WORK_BYTES+i-1]=image[i-1];
+    for(unsigned i=0;i<WORK_BYTES;i++)image[i]=0;
+    return 1;
+}
+static void load(int live) {
+    struct loader *s;
+    if (live) {
+        if (!c2_photo_io() || (STATE ? !( ((struct loader *)(uintptr_t)STATE)->up_down&32u )
+                                      : (FLAGS&(PENDING|ATTEMPTED)))) return;
+    } else if (!c2_context() || !(FLAGS&PENDING)) return;
+    if (!STATE) {
+        struct loader temp;
+        uint32_t allocation,address,raw;
+        FLAGS|=ATTEMPTED;
+        if (!c2_locate(&temp,live)) {
+            /* No valid boot opt-in: one probe, manual JPEG still available. */
+            if(!live)fail();
+            return;
+        }
+        if(temp.file_bytes!=PAIRED_BYTES || !header(temp.sector)){fail();return;}
+        allocation=WORK_OFFSET+WORK_BYTES+CORE_LIMIT;
+        /* Stock malloc grows its verified 30KiB arena in 2KiB units. Prime
+         * the remaining arena through malloc/free so its existing free list
+         * can coalesce the tail with alignment slack. No private heap writes
+         * or memory outside that arena: the temporary block is freed first. */
+        raw=WORD(0x17dd780);
+        raw=raw?0x17faca0u-raw:30720u;
+        if(raw>=2048u && raw<=30720u) {
+            raw=FN(0xd8ab4,uint32_t (*)(uint32_t))(raw-16u);
+            if(raw)FN(0xd8ad8,void (*)(void *))((void *)(uintptr_t)raw);
+        }
+        raw=FN(0xd8ab4,uint32_t (*)(uint32_t))(allocation+31u);
+        if (!raw) {fail();return;}
+        address=(raw+31u)&~31u;
+        /* Verify that the allocator returned a fully contained heap block. */
+        if ((raw&7u) || raw<0x17f34a0u || address>0x17faca0u-allocation) {
+            FLAGS=(FLAGS&~PENDING)|FAILED;return;
+        }
+        /* Leave a whole contiguous Olympus encoder request available.
+         * Stop before READY and give the allocation back on pressure. */
+        uint32_t test=FN(0xd8ab4,uint32_t (*)(uint32_t))(4096u);
+        if (!test) {
+            FN(0xd8ad8,void (*)(void *))((void *)(uintptr_t)raw);
+            fail();return;
+        }
+        FN(0xd8ad8,void (*)(void *))((void *)(uintptr_t)test);
+        s=(struct loader *)(uintptr_t)address;
+        for (uint32_t i=0;i<sizeof(temp);i++) ((uint8_t *)s)[i]=((uint8_t *)&temp)[i];
+        s->loaded=0;s->raw_allocation=raw;s->up_down=live?32u:0u;state_set(address);
+    }
+    s=(struct loader *)(uintptr_t)STATE;
+    if (s->loaded<s->sectors) {
+        uint32_t offset=s->loaded*512u,n=s->file_bytes-offset;
+        if (n>512) n=512;
+        if (!c2_read(s->file_lba[s->loaded],s->sector)) {fail();return;}
+        for (uint32_t i=0;i<n;i++) s->file[offset+i]=s->sector[i];
+        s->loaded++;return; /* At most one payload sector per idle callback. */
+    }
+    if(!header(s->file) || !publish(s)){fail();return;}
+    for(unsigned i=0;i<64;i++)s->file_lba[i]=0;
+    for(unsigned i=0;i<HEADER_BYTES;i++)s->header[i]=0;
+    s->crc=PAIRED_CRC;s->memory_bytes=13600;s->image_bytes=PAIRED_IMAGE;
+    s->entry=PAIRED_ENTRY;s->relocs=PAIRED_RECORDS;
+    s->shoot.paired=1;s->pool.version=POOL_VERSION;
+    FN(0x11e30,void (*)(void))();
+    FN(0x11e08,void (*)(void))();
+    FLAGS|=READY;
+    c2_core(EXS_INIT);c2_core(EXS_BIND);c2_core(EXS_BIND_EXT);
+}
+
+
+/* Only the paired, armed capture callback has this synchronous path.
+ * Prevent a stale request from using the scanner as a read destination.
+ * The paired Core additionally checks the file and each exact extent. */
+int raw_valid(const struct loader *s,uint32_t at,uint32_t p,uint32_t n,uint32_t target) {
+    uint32_t lo=(uintptr_t)s->file+HEADER_BYTES;
+    if (STATE!=(uintptr_t)s || (FLAGS&28)!=READY || s->crc!=PAIRED_CRC ||
+        !n || n>32 || (p&3) || at<s->v.base || at>262144u-n ||
+        at+n>s->v.base+s->v.total)return 0;
+    int resident=p>=lo && 512*n<=WORK_BYTES && p<=lo+WORK_BYTES-512*n;
+    if(target==0x20098)return n<=2 && resident;
+    uint32_t slot=s->shoot.slot;
+    if(target!=0x20174 || slot<s->v.data || at<slot || at-slot>4813u-n)return 0;
+    if(resident)return n==1 && at==slot;
+    if(at==slot)return 0;
+    return
+        (p>=0x10ae800 && p<=0x11db800-512*n) ||
+        (p>=0x11dd800 && p<=0x130a000-512*n);
+}
