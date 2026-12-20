@@ -8,7 +8,7 @@
 
 ## Firmware V3.0.1 + Core V1.0.1
 
-**Firmware V3.0.1 and Core V1.0.1 were tested together on real Olympus C-2 hardware.** The pair was reported “rock solid” in use.
+**Firmware V3.0.1 and Core V1.0.1 were tested together on real Olympus C-2 hardware.** In testing, the camera was as stable as it was with the original Olympus firmware. Photography worked flawlessly both on its own and with EXSpark’s extra features enabled. The extra features also worked as expected, with no crashes or hangs throughout testing.
 
 Firmware V3.0.1 lets you load compatible Core updates from SmartMedia without reflashing the camera. Core V1.0.1 adds **MISC** after **SCRIPTS** and lets Lua scripts display the battery level. Manual exposure, 10-bit RAW + JPEG, saved settings and **512 KiB of dedicated RAM** remain available.
 
