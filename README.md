@@ -8,7 +8,7 @@
 
 ## Firmware V3.0.1 + Core V1.0.1
 
-**Camera-tested on the Olympus C-2.** The V3.0.1 + V1.0.1 pair was reported “rock solid” in use.
+**Firmware V3.0.1 and Core V1.0.1 were tested together on real Olympus C-2 hardware.** The pair was reported “rock solid” in use.
 
 Firmware V3.0.1 lets you load compatible Core updates from SmartMedia without reflashing the camera. Core V1.0.1 adds **MISC** after **SCRIPTS** and lets Lua scripts display the battery level. Manual exposure, 10-bit RAW + JPEG, saved settings and **512 KiB of dedicated RAM** remain available.
 
@@ -20,7 +20,7 @@ Find your installed firmware in the first column. **Install Firmware V3.0.1 befo
 
 | Firmware | Supported Core versions | Compatibility notes |
 | --- | --- | --- |
-| [**V3.0.1**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0.1-core-v1.0.1) | **V1.0.1**, V1.0 | V1.0.1 tested on the C-2. V1.0 verified in emulation. |
+| [**V3.0.1**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0.1-core-v1.0.1) | **V1.0.1**, V1.0 | **V1.0.1 tested on real hardware** (Olympus C-2). V1.0 verified in emulation. |
 | [V3.0](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0) | V1.0 only | Camera-tested as RC2-V3.0 + RC2-V1.0. The loader rejects V1.0.1. |
 | [V2.4](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.4-core-v0.11) | V0.11 | AUTO, A, S and M with manual ISO. |
 | [V2.3 Build 3](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v2.3-build3-core-v0.10) | V0.10 | Four RAW slots and manual ISO. |
