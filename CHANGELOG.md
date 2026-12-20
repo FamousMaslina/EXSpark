@@ -1,5 +1,18 @@
 # Changelog
 
+## [Firmware V3.1 / Core V1.1](versions/fw-v3.1-core-v1.1/README.md) - 20 December 2026
+
+- Tested together on the Olympus C-2 with solid results. The release Core displays V1.1-BUILD3.
+- Check four sensor distributions after capture with RAW Histogram. Standard and Histogram saves preserve the original RAW samples.
+- Keep existing scripts and settings. MISC contains Experimental Shutter Speeds, Memory Monitor, RAW Histogram and Debug Console.
+- Load larger Cores in sections from SmartMedia. EXSAPI V1.0 provides a native C interface for graphics, controls, events, image processing and memory allocation.
+- V3.1 also runs V1.0.1 and V1.0. Install V3.1 before using V1.1.
+
+## [Firmware V3.0.1 / Core V1.0.1](versions/fw-v3.0.1-core-v1.0.1/RELEASE-NOTES.md) - 19 December 2026
+
+- Load compatible format 3 Core updates from SmartMedia. Select experimental shutter speeds and memory monitoring in MISC.
+- Show a battery percentage from Lua. The C-2 remained stable during photography with and without EXSpark features enabled.
+
 ## [Firmware V3.0 / Core V1.0](versions/fw-v3.0-core-v1.0/README.md) - 19 December 2026
 
 - Run user-written Lua scripts in live view with fixed slots, a right column or custom coordinates.

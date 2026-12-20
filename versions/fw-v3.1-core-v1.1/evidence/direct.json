@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "firmware": "9957b062175d8c4671c94ef0834c18f51d148faa4977ba3f14f094ae908e9442",
+  "core": "bb9af76454da753e3ede9570188961c73d7e3d8bb9dd343e681bebe21746043a",
+  "harness": "EXS-Harness Full 3.5 NativeBlocks",
+  "offline": true,
+  "scope": "Exercise Build3 with the saved BATTERY selection, Film bit, scripts and blank slots.\nArchived contents only. Synthetic FAT12, sensor, display, clock and card controller.\n",
+  "saved_mask": 4,
+  "loaded_mask": 0,
+  "shots": [
+    {
+      "slot": 1,
+      "transfers": 152,
+      "reads": 9653,
+      "header_last": true,
+      "source_equal": true,
+      "other_files_unchanged": true,
+      "after": "RAW:2",
+      "sha256": "19e8ddfe63ca09737d384046f220a9744ea90fd8540efe9efcb786ecd6156978"
+    },
+    {
+      "slot": 2,
+      "transfers": 152,
+      "reads": 9641,
+      "header_last": true,
+      "source_equal": true,
+      "other_files_unchanged": true,
+      "after": "RAW:3",
+      "sha256": "b4c327b9485a28d22a1fb29d16e276c9b60d4fd0013a6cf2b516ed7d40cf64c0"
+    }
+  ],
+  "bins_verified": 64,
+  "chart_pixels": 1920
+}

@@ -1,0 +1,182 @@
+{
+  "status": "passed",
+  "firmware": "9957b062175d8c4671c94ef0834c18f51d148faa4977ba3f14f094ae908e9442",
+  "core": "bb9af76454da753e3ede9570188961c73d7e3d8bb9dd343e681bebe21746043a",
+  "harness": "EXS-Harness Full 3.5 NativeBlocks",
+  "offline": true,
+  "scope": "Direct entry to the same compiled functions used by callbacks. The CPU\nexecutes format 4 activation and relocations. Host supplies borrowed test\nbuffers in a budgeted allocation and the foreground frame bit. No timing\ninference for C-2. Stack high water is a lower bound from a byte canary.",
+  "max_payload": 349148,
+  "before": {
+    "total": 524288,
+    "free": 349184,
+    "largest": 349184,
+    "used": 0,
+    "peak": 0,
+    "failures": 0,
+    "holes": 0,
+    "owned": 0,
+    "limit": 524288
+  },
+  "after": {
+    "total": 524288,
+    "free": 349184,
+    "largest": 349184,
+    "used": 0,
+    "peak": 349184,
+    "failures": 105,
+    "holes": 0,
+    "owned": 0,
+    "limit": 524288
+  },
+  "cycles": 100,
+  "compiled_info": [
+    2,
+    196609,
+    65537,
+    65536,
+    8,
+    0,
+    1,
+    0,
+    50,
+    4294967295,
+    10,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    28
+  ],
+  "benchmarks": {
+    "gain": {
+      "median_wall_us": 575.0,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 1104
+    },
+    "black": {
+      "median_wall_us": 574.2,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 1104
+    },
+    "lut": {
+      "median_wall_us": 469.4,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 3152
+    },
+    "contrast": {
+      "median_wall_us": 472.3,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 1104
+    },
+    "clamp": {
+      "median_wall_us": 463.8,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 1104
+    },
+    "defect": {
+      "median_wall_us": 683.1,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 1104
+    },
+    "smooth": {
+      "median_wall_us": 1061.4,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 1104
+    },
+    "noise": {
+      "median_wall_us": 1488.3,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 1104
+    },
+    "grain": {
+      "median_wall_us": 1367.9,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 1104
+    },
+    "rgb_matrix": {
+      "median_wall_us": 2766.3,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 3152
+    },
+    "box2": {
+      "median_wall_us": 216.4,
+      "stack_bytes_touched_below_sp": 36,
+      "working_bytes": 1104
+    },
+    "pixel": {
+      "median_wall_us": 18.2,
+      "stack_bytes_touched_below_sp": 0,
+      "working_bytes": 1080
+    },
+    "line": {
+      "median_wall_us": 78.6,
+      "stack_bytes_touched_below_sp": 0,
+      "working_bytes": 1080
+    },
+    "outline": {
+      "median_wall_us": 450.0,
+      "stack_bytes_touched_below_sp": 16,
+      "working_bytes": 1080
+    },
+    "fill": {
+      "median_wall_us": 1471.3,
+      "stack_bytes_touched_below_sp": 16,
+      "working_bytes": 1080
+    },
+    "circle": {
+      "median_wall_us": 183.6,
+      "stack_bytes_touched_below_sp": 12,
+      "working_bytes": 1080
+    },
+    "text": {
+      "median_wall_us": 298.0,
+      "stack_bytes_touched_below_sp": 0,
+      "working_bytes": 1080
+    },
+    "bitmap": {
+      "median_wall_us": 1602.7,
+      "stack_bytes_touched_below_sp": 16,
+      "working_bytes": 1369
+    },
+    "progress": {
+      "median_wall_us": 556.1,
+      "stack_bytes_touched_below_sp": 16,
+      "working_bytes": 1080
+    },
+    "checkbox": {
+      "median_wall_us": 590.4,
+      "stack_bytes_touched_below_sp": 16,
+      "working_bytes": 1080
+    },
+    "measure": {
+      "median_wall_us": 35.4,
+      "stack_bytes_touched_below_sp": 0,
+      "working_bytes": 1080
+    },
+    "pack": {
+      "median_wall_us": 38.1,
+      "stack_bytes_touched_below_sp": 8,
+      "working_bytes": 49
+    },
+    "unpack": {
+      "median_wall_us": 32.9,
+      "stack_bytes_touched_below_sp": 8,
+      "working_bytes": 49
+    },
+    "statistics": {
+      "median_wall_us": 53.5,
+      "stack_bytes_touched_below_sp": 8,
+      "working_bytes": 16453
+    }
+  },
+  "storage": {
+    "source": "LIVE.LUA",
+    "read": 8,
+    "log_sector": 641
+  },
+  "guard_fault": "latched"
+}
