@@ -31,7 +31,7 @@ Find your installed firmware in the first column. **Install Firmware V3.1 before
 | [V1.3](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1.1) | V0.1.1, V0.1 | First SmartMedia Core loader. |
 | [V0.1 dumper](https://github.com/FamousMaslina/EXSpark/releases/tag/v0.1) | No Core | Standalone RAM and NOR dumper. |
 
-V3.0.1 accepts compatible format 3 Cores. V3.1 also accepts format 4, used by Core V1.1. The table lists documented pairings. A higher Core version alone does not guarantee compatibility.
+V3.0.1 accepts compatible format 3 Cores. V3.1 also accepts format 4, used by Core V1.1. The table lists documented pairings. See [Core formats 0–4](docs/CORE_FORMATS.md) for the differences between loaders and how to identify a `CORE.BIN` file.
 
 ### V3.0.1 + V1.0.1 camera results
 
@@ -183,7 +183,7 @@ On an Olympus C-2 / SR973 running Global v973u-75, [prepare a fresh card](versio
 
 V3.1 makes room for larger applications on the C-2. The camera loads sections of the Core from SmartMedia as needed. A developer can build new screens, camera tools and image-processing features into a compatible `CORE.BIN` and replace that file without reflashing the camera.
 
-The [EXSAPI V1.0 C SDK](versions/fw-v3.1-core-v1.1/source/core-v1.1-build3/sdk) includes graphics, menu controls, events and managed memory. See the [custom panel example](versions/fw-v3.1-core-v1.1/source/core-v1.1-build3/examples/panel.c) and [build instructions](versions/fw-v3.1-core-v1.1/README.md#rebuild). Native code currently compiles into Core. Existing Lua scripts keep the same language and limits.
+The [EXSAPI V1.0 C SDK](versions/fw-v3.1-core-v1.1/source/core-v1.1-build3/sdk) includes graphics, menu controls, events and managed memory. See the [custom panel example](versions/fw-v3.1-core-v1.1/source/core-v1.1-build3/examples/panel.c) and [build instructions](versions/fw-v3.1-core-v1.1/README.md#rebuild). Native code currently compiles into Core. The [format 4 walkthrough](docs/CORE_FORMATS.md#format-4) shows how the six V1.1 banks fit in memory. Existing Lua scripts keep the same language and limits.
 
 ## How V3.0 fits on the C-2
 

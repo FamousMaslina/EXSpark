@@ -41,8 +41,8 @@
       "sha256": "fbf1e96da3223c2f1224afa79c2cd217193759828352d16c55ef843a1ae7fb7e"
     },
     "README.md": {
-      "bytes": 24882,
-      "sha256": "b94127c2e09b41c31194a9fd48e342b09c8a15eea117317be68007bc25ef2f0f"
+      "bytes": 25044,
+      "sha256": "ddb6434fa06e6f378717e6a89d17535a0ab68f69e5f7909bc1503c0a0281501f"
     },
     "assets/exspark-wordmark.png": {
       "bytes": 433646,
@@ -4555,6 +4555,10 @@
     "versions/fw-v3.1-core-v1.1/tools/rebuild.py": {
       "bytes": 2893,
       "sha256": "f8575afe3aa8ec2e51b3f720d7f61a17a6c6755858573617c12633e84a9a9c81"
+    },
+    "docs/CORE_FORMATS.md": {
+      "bytes": 19864,
+      "sha256": "bbbbaf6c5de7291a3466af8a2ab8dc680042707e244d3a7fd134993b8262e7ba"
     }
   },
   "firmware_version": "3.1",
