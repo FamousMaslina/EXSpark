@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "firmware": "d40ca995facaceadb7b01aab3c2cf18bfb9b7f1d2b336cd32167ee794d2fa4d0",
+  "core": "f4aa490a4482e5a95fbb0e25332fdd7e15728a2dc661ad4b285486103ce1d345",
+  "scope": "Synthetic FAT12, native paired UI, cooperative media reads and header writes\nthrough the stock wrappers with NAND dispatch scripted. Synchronous capture\njobs substitute the read/write wrappers. Test images never reach a card.",
+  "controls": [
+    {
+      "case": "skip",
+      "status": "RAW:2",
+      "header_writes": []
+    },
+    {
+      "case": "duplicate",
+      "status": "CHECK RAW SLOTS",
+      "header_writes": []
+    },
+    {
+      "case": "overlap",
+      "status": "SLOTS OVERLAP",
+      "header_writes": []
+    },
+    {
+      "case": "crc",
+      "status": "BAD RAW HEADER",
+      "header_writes": []
+    },
+    {
+      "case": "badfat",
+      "status": "NEED CONTIGUOUS SLOT",
+      "header_writes": []
+    },
+    {
+      "case": "changed",
+      "status": "SLOT MISSING",
+      "header_writes": []
+    },
+    {
+      "case": "cancel",
+      "status": "JPEG ONLY",
+      "header_writes": []
+    },
+    {
+      "case": "context",
+      "status": "JPEG ONLY",
+      "header_writes": []
+    },
+    {
+      "case": "old",
+      "status": "RAW:1",
+      "header_writes": [
+        19169,
+        24289,
+        29409,
+        34529
+      ]
+    },
+    {
+      "case": "corrupt",
+      "status": "RAW:3",
+      "header_writes": [
+        19169,
+        24289,
+        29409,
+        34529
+      ]
+    },
+    {
+      "case": "partial",
+      "status": "BAD RAW HEADER",
+      "header_writes": [
+        19169
+      ]
+    }
+  ],
+  "cycle": [
+    {
+      "slot": 1,
+      "next": 2,
+      "status": "RAW:2",
+      "sha256": "a5f0529d66c8e76b96adae5dfbd2ebf115f5e04e3498822dc631b211131b5fed",
+      "reads": 9653,
+      "writes": 4813
+    },
+    {
+      "slot": 2,
+      "next": 3,
+      "status": "RAW:3",
+      "sha256": "5d9160d549627b32dd89e2dca7877db6addccad30a7570047fff19bd70eee1ee",
+      "reads": 9641,
+      "writes": 4813
+    },
+    {
+      "slot": 3,
+      "next": 4,
+      "status": "RAW:4",
+      "sha256": "8267ff9ea6e0bf167e9e75a06320beaaf247f5f92b3ad1b3c2a9aca8909b10d1",
+      "reads": 9653,
+      "writes": 4813
+    },
+    {
+      "slot": 4,
+      "next": 0,
+      "status": "RAW VERIFIED",
+      "sha256": "7c5383f02f1ba8a8341186814f587489f6f9444320b0a8b1ffb0c5a453cbaedf",
+      "reads": 9641,
+      "writes": 4813
+    },
+    {
+      "slot": 1,
+      "next": 2,
+      "status": "RAW:2",
+      "sha256": "a5f0529d66c8e76b96adae5dfbd2ebf115f5e04e3498822dc631b211131b5fed",
+      "reads": 9653,
+      "writes": 4813
+    }
+  ],
+  "fifth_no_io": true,
+  "flush_only_headers": true
+}

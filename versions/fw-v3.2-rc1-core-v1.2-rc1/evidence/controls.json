@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "firmware": "d40ca995facaceadb7b01aab3c2cf18bfb9b7f1d2b336cd32167ee794d2fa4d0",
+  "core": "f4aa490a4482e5a95fbb0e25332fdd7e15728a2dc661ad4b285486103ce1d345",
+  "harness": "EXS-Harness Full 3.5 NativeBlocks",
+  "offline": true,
+  "tabs": [
+    "Features",
+    "AF",
+    "Scripts",
+    "Misc"
+  ],
+  "af": "one of three",
+  "manual": "A/S/M",
+  "legacy_input": true,
+  "range_limits": true,
+  "mirror_roundtrip": true,
+  "iso_cancel": true,
+  "quick_ok_undo": true
+}

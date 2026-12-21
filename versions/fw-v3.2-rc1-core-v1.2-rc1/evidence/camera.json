@@ -1,0 +1,56 @@
+{
+  "firmware": "V3.2-RC1",
+  "core": "V1.2-RC1",
+  "firmware_package_sha256": "d40ca995facaceadb7b01aab3c2cf18bfb9b7f1d2b336cd32167ee794d2fa4d0",
+  "core_sha256": "f4aa490a4482e5a95fbb0e25332fdd7e15728a2dc661ad4b285486103ce1d345",
+  "installed_firmware_readback": false,
+  "stability": "No crashes reported during C-2 testing. Stability was described as comparable to the original Olympus firmware.",
+  "manual": "Normal MF100 to 116 and Macro MF117 to 140 observed in JPEG targets. Macro MF124 repeated.",
+  "autofocus": [
+    {
+      "range": "Macro",
+      "score": "Combined",
+      "target": 112
+    },
+    {
+      "range": "Auto",
+      "score": "Combined",
+      "target": 112
+    },
+    {
+      "range": "Auto",
+      "score": "Primary",
+      "target": 111
+    },
+    {
+      "range": "Macro",
+      "score": "Primary",
+      "target": 111
+    }
+  ],
+  "samples": [
+    {
+      "file": "samples/MF140-7.7cm.JPG",
+      "sha256": "b82a376a78dc62bd8d7b975963fdf8a42a438337b2ca21329b43b2b9d454cacb",
+      "approx_ribbon_cm": 7.7,
+      "f_number": 2.8,
+      "iso": 100,
+      "exposure": "1/20",
+      "maker_note_result": "FFFF008C",
+      "median_edge_20_80_pixels": 4.402,
+      "stripe_percent": 8.5
+    },
+    {
+      "file": "samples/MF140-9.8cm.JPG",
+      "sha256": "2bef220e4f4848f028b29771acd3c627ac0e598a5f1a8a502a19f3d19ad6d913",
+      "approx_ribbon_cm": 9.8,
+      "f_number": 2.8,
+      "iso": 100,
+      "exposure": "1/15",
+      "maker_note_result": "FFFF008C",
+      "median_edge_20_80_pixels": 2.598,
+      "stripe_percent": 5.85
+    }
+  ],
+  "scope": "Approximate distances to a curved ribbon, one photograph per distance. AF coverage and the exact near limit are unverified."
+}

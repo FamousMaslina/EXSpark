@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "firmware": "d40ca995facaceadb7b01aab3c2cf18bfb9b7f1d2b336cd32167ee794d2fa4d0",
+  "core": "f4aa490a4482e5a95fbb0e25332fdd7e15728a2dc661ad4b285486103ce1d345",
+  "harness": "EXS-Harness Full 3.5 NativeBlocks",
+  "offline": true,
+  "control": [
+    {
+      "exposure": 0,
+      "range": 0,
+      "target": null,
+      "stop": "0x5f800",
+      "latch": 0
+    },
+    {
+      "exposure": 0,
+      "range": 0,
+      "target": null,
+      "stop": "0x5f800",
+      "latch": 0
+    },
+    {
+      "exposure": 1,
+      "range": 0,
+      "target": 109,
+      "stop": "0x5a790",
+      "latch": 1
+    },
+    {
+      "exposure": 1,
+      "range": 0,
+      "target": 109,
+      "stop": "0x5a790",
+      "latch": 1
+    },
+    {
+      "exposure": 2,
+      "range": 0,
+      "target": 110,
+      "stop": "0x5a790",
+      "latch": 2
+    },
+    {
+      "exposure": 2,
+      "range": 0,
+      "target": 110,
+      "stop": "0x5a790",
+      "latch": 2
+    },
+    {
+      "exposure": 3,
+      "range": 0,
+      "target": 111,
+      "stop": "0x5a790",
+      "latch": 3
+    },
+    {
+      "exposure": 3,
+      "range": 0,
+      "target": 111,
+      "stop": "0x5a790",
+      "latch": 3
+    },
+    {
+      "exposure": 3,
+      "range": 1,
+      "target": 123,
+      "stop": "0x5a790",
+      "latch": 3
+    },
+    {
+      "exposure": 3,
+      "range": 1,
+      "target": 123,
+      "stop": "0x5a790",
+      "latch": 3
+    },
+    {
+      "exposure": 3,
+      "range": 2,
+      "target": null,
+      "stop": "0x5c128",
+      "latch": 3
+    },
+    {
+      "exposure": 3,
+      "range": 2,
+      "target": null,
+      "stop": "0x5c128",
+      "latch": 3
+    }
+  ],
+  "legacy_firmware": "9957b062175d8c4671c94ef0834c18f51d148faa4977ba3f14f094ae908e9442",
+  "legacy_af_unavailable": true,
+  "safe_and_corrupt_stock": true,
+  "scope": "One loaded guest across the menu, key events, native still latch and AF decision.\nSkip AE setup. Stop Auto before the scan, MF before first native position call.\nRestore the saved CPU context after the fragment and test the original caller exit.\n"
+}

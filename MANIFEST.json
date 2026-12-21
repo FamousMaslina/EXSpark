@@ -1,6 +1,6 @@
 {
   "project": "EXSpark",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "creator": "FamousMaslina",
   "license": "GPL-2.0-only with the additional permission in LICENSE-EXCEPTION; Olympus material excluded",
   "files": {
@@ -13,8 +13,8 @@
       "sha256": "7da08ccebcb8ce66ca42fb2d530906a9900bcf33111038740e233c2d622bd593"
     },
     "CHANGELOG.md": {
-      "bytes": 6705,
-      "sha256": "c12b1dfa4157fe6bc42cab3d3245d1051509c8dbeacc10185ab5d3a7947b6340"
+      "bytes": 7393,
+      "sha256": "c8c9a50f21fe14aaf09af122635a663b89e810060e84a449fa99ef8d5a3c3890"
     },
     "CONTRIBUTING.md": {
       "bytes": 884,
@@ -41,8 +41,8 @@
       "sha256": "fbf1e96da3223c2f1224afa79c2cd217193759828352d16c55ef843a1ae7fb7e"
     },
     "README.md": {
-      "bytes": 25044,
-      "sha256": "ddb6434fa06e6f378717e6a89d17535a0ab68f69e5f7909bc1503c0a0281501f"
+      "bytes": 27918,
+      "sha256": "914ccaffedea10f37d68218028b8c51ca552528222422d45f2fe4ff14c59783c"
     },
     "assets/exspark-wordmark.png": {
       "bytes": 433646,
@@ -205,8 +205,8 @@
       "sha256": "8dade8625644dd1eeb1bd3806da3b24b7f689bcb84e363489b8e7c8e3d87a1f5"
     },
     "versions/README.md": {
-      "bytes": 910,
-      "sha256": "7c961826cbdbc2dccd2abab2c76606558db377534ba75f9d8ace8b9210b329e0"
+      "bytes": 1047,
+      "sha256": "d3f97047d9e7401a577fdef23a24a0f9375a59812da7952205c20ee8e2ae0d59"
     },
     "versions/fw-v1.3.1/COPYRIGHT": {
       "bytes": 719,
@@ -4557,14 +4557,499 @@
       "sha256": "f8575afe3aa8ec2e51b3f720d7f61a17a6c6755858573617c12633e84a9a9c81"
     },
     "docs/CORE_FORMATS.md": {
-      "bytes": 19864,
-      "sha256": "bbbbaf6c5de7291a3466af8a2ab8dc680042707e244d3a7fd134993b8262e7ba"
+      "bytes": 20346,
+      "sha256": "5a9659b85304a9e69ba4c11590ca08e69e7f9176732ac743000426ec083f6de7"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/COPYRIGHT": {
+      "bytes": 733,
+      "sha256": "aff60440d42664325f93d29944bf9e669975621d69f8667c85bb569aee5401f2"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/Firmware/firmware.bin": {
+      "bytes": 950156,
+      "sha256": "d40ca995facaceadb7b01aab3c2cf18bfb9b7f1d2b336cd32167ee794d2fa4d0"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/LICENSE": {
+      "bytes": 17984,
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/LICENSE-EXCEPTION": {
+      "bytes": 1443,
+      "sha256": "6651c71007d024cbc662e9d9e01ffba3c2012ace93f88e18cd49380581879c3a"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/MANIFEST.json": {
+      "bytes": 17918,
+      "sha256": "d012d1fcf7b4bc9ae932db3b216ea621d2ef4f21d74442860b6f65eda2783902"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/NOTICE": {
+      "bytes": 1326,
+      "sha256": "8c9ddd75625c76ad76412dafe5aa2de349caf0b6d1ce908b3bdb0ab35076f4c0"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/README.md": {
+      "bytes": 8030,
+      "sha256": "1c20e637b917bad3dfc5480ecfd2cf2867a17eb29d46cd63bfbbf086ec710867"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/RELEASE-NOTES.md": {
+      "bytes": 3705,
+      "sha256": "71fa5d5c5a9a9d8ecd9b7ba5897659a82196c62d4540363613bc63251ab8c3d1"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/card/EXSPARK/CORE/CORE.BIN": {
+      "bytes": 42960,
+      "sha256": "f4aa490a4482e5a95fbb0e25332fdd7e15728a2dc661ad4b285486103ce1d345"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/a.png": {
+      "bytes": 1179,
+      "sha256": "9f1b88c430d2ffe98f61d8f5e7376f58ded99755389e1f4cf570e1e8b1bbd35c"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/af.png": {
+      "bytes": 21247,
+      "sha256": "7358b674e4fa29dccb1ad0401b89b82609e2a22bd00d06f480e6e5c1bdbf5f7d"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/apps.json": {
+      "bytes": 642,
+      "sha256": "c27d8c391ec66a89f28dece58a09b00a7a6e24ec248dcc12827facd6817c2d95"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/audit.json": {
+      "bytes": 4825,
+      "sha256": "62a4aa9484b39363faf28ee45accc57d4f2fcf8a160d7c5746a88bd0c4288b24"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/banks.json": {
+      "bytes": 11332,
+      "sha256": "dfbfcc304ed52df3a6e8b16c9ef3b2486eb2be59ffe931fbac18e90388d16056"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/camera.json": {
+      "bytes": 1708,
+      "sha256": "9bc3c7f37ef1f6fff421a040dfff00086b5673e139a87cfaabeade20421ff131"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/controls.json": {
+      "bytes": 491,
+      "sha256": "317b536c6ac6a3bc55e39292a8dc414062772360d031ceb01e2a700aef90d633"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/direct.json": {
+      "bytes": 1094,
+      "sha256": "ba119a75627deef9b60a5a9fa05f37cfc2adcbba8f6fd42e81c7e81ef395773f"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/disabled.png": {
+      "bytes": 62772,
+      "sha256": "93bb4f8ae760b5dda6ab876ba0783d0c593866a4ac66a624ee1df96fb433277b"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/focus.json": {
+      "bytes": 184468,
+      "sha256": "c261096c3eb42d34093ab2ff11fb55bb341bd33020b98ae32dbc578c69eefd38"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/handoff.json": {
+      "bytes": 2077,
+      "sha256": "891538fb275f82b850f1b39b9c966bb0f215a394b784bf44e0757fa8d66bea87"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/infinity.png": {
+      "bytes": 19873,
+      "sha256": "eadad2e5aebf6a3c09b81d7f64b0d20fd6fe448481018a4186045fce649852cb"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/m-edit.png": {
+      "bytes": 1268,
+      "sha256": "c108a365c638293bdf0c46106a4bb4e2b7ff33423871963c4b47fb31ab91b8f3"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/macro.png": {
+      "bytes": 1274,
+      "sha256": "0b1fa6a5a2eaaab4fb8d873f0bb7415958e690935b37ad4514e83ad0e3b7b18d"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/modes.json": {
+      "bytes": 6889,
+      "sha256": "191040771b2fb4357e0a8537e1871e687cd0fba6aeb823cd018ec74397bb824a"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/pressure.json": {
+      "bytes": 1861,
+      "sha256": "bfaca5081c4d4fac63cfddf0f56f10d39bf50b0719446a3720955601b8bac125"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/regression.json": {
+      "bytes": 339,
+      "sha256": "d8b86dc8faa301b411cd06335a84893e342b84ffd4ca00da72fdd75cab18d940"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/s.png": {
+      "bytes": 1185,
+      "sha256": "1dd456e67b191067bbc2f34c10f8120d7258533ccc6e7b37d6c76216ad004300"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/slots.json": {
+      "bytes": 2701,
+      "sha256": "1848027de47f431ee0e360d90cc56632a622000cd1bd14448c9f04ab55dc0e7b"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/updater.json": {
+      "bytes": 8619,
+      "sha256": "f5e825a2b12c3337ccf81a3173498e4d92cb23c954202a46646ff5e11df040df"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/evidence/upgrade.json": {
+      "bytes": 20577,
+      "sha256": "4d11ab6d2dcbacd992096e26479f339365dd74bc7c0c0670db1c42b605c37749"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/examples/SCRIPTS/BATTERY.LBC": {
+      "bytes": 214,
+      "sha256": "53103ebb5e547897d9cc314600086ff2cc6dad7ae057ccb71a42ec99686b4c7a"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/examples/SCRIPTS/BATTERY.LUA": {
+      "bytes": 220,
+      "sha256": "be7c1ff58e93eab4b75db12e662f09c8fde020274762bbcbc136e7ef777f74ec"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/patch-map.json": {
+      "bytes": 63342,
+      "sha256": "bb62357bf9085bbbf54eedfd92799054b03af6c662abd14a8849ec0f20044e5f"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/samples/MF140-7.7cm.JPG": {
+      "bytes": 358318,
+      "sha256": "b82a376a78dc62bd8d7b975963fdf8a42a438337b2ca21329b43b2b9d454cacb"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/samples/MF140-9.8cm.JPG": {
+      "bytes": 359446,
+      "sha256": "2bef220e4f4848f028b29771acd3c627ac0e598a5f1a8a502a19f3d19ad6d913"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/build_core.py": {
+      "bytes": 4112,
+      "sha256": "8bd3a87b4f75a2f8f481945204b97315209b019e2f290890c422362cb5120cbf"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/core.c": {
+      "bytes": 21008,
+      "sha256": "d489d3cd8c8ccadb43649d466850d19b50cb8fef6e3dc4733107be8c625ca99a"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/core.ld": {
+      "bytes": 1961,
+      "sha256": "1e724034a3d7fdfd8ed8ba7edaa5fdc7d81d14e900b83b1331deb1bd1117eae8"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/exposure.c": {
+      "bytes": 2950,
+      "sha256": "4974b6a8d377c3e5bed50796a2c75d5d8d5a5f9cc3b27af07210ccdd6514d158"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/exposure.h": {
+      "bytes": 358,
+      "sha256": "998ad7f97a1820bdc45ca1a6271326782ef8add514c06273f43868d9f88e8d08"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/layout.c": {
+      "bytes": 2114,
+      "sha256": "d61491c24ac2f31d04421cf848d02976e996782198b5f1713dccfef30e99a0d8"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/library.c": {
+      "bytes": 8213,
+      "sha256": "54816bfb5637a0dd5fc3c75974e2a6faec2c85ae29104e2c850d9e97178190ab"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/lua.c": {
+      "bytes": 5981,
+      "sha256": "08eb48da4c732d92de936d89996c008862a4e3c1b64e79b162de2657c009978c"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/make_font.py": {
+      "bytes": 1447,
+      "sha256": "30aca3529a4a4b9b056b85a14689266a5a25db7469546c9069a77f536af512e4"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/memory.c": {
+      "bytes": 314,
+      "sha256": "163bb27007a9307df4638accf1933f9fd0c0d70b6bde7cacf74326527dd9a2a0"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/monitor.c": {
+      "bytes": 4039,
+      "sha256": "7ef15a5ac9de03bf30e8dec4deb0a5731d2500083b5400aa277c395cfb8d6bd7"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/osd_memory.c": {
+      "bytes": 2595,
+      "sha256": "88ae419edd60d8a890523f03cc9304c02b64a4d7c38ac3dc8d4265eb10d0a23a"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/osd_memory.h": {
+      "bytes": 969,
+      "sha256": "c8308b86c88d1803d1fbc9343c13c401c60a15081a3ad630527b9c55eecdada8"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/paint.c": {
+      "bytes": 1658,
+      "sha256": "cbee782cdb360a084bbabf0c9aad8c4d5b67fc2fbe4e9dac5031a3f3a42c7284"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/prepare_card.py": {
+      "bytes": 14286,
+      "sha256": "06a12257fd56ecbf9de4723b5e589203cb6ac0ea7bb6a61f586975ce20f91dae"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/raw.c": {
+      "bytes": 13529,
+      "sha256": "0599c3c278f23455e8e559c396614c80d5b0522972351106193490782511f19d"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.0.1/raw.h": {
+      "bytes": 3384,
+      "sha256": "451a56c14e89f6fa9a8cea39a535ac2bf585c18f6be7cdb8e00070917bd71ae4"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/allocator.c": {
+      "bytes": 3770,
+      "sha256": "6b1bd6a8589f9cffc1f5d2cbe6f66889b6682414426393557237dee1332651fa"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/apps.c": {
+      "bytes": 5446,
+      "sha256": "b87930c1598c1ddd80a92140fc084d20ffe40f5898d257d62887fe5c3f50c0f6"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/bank.ld": {
+      "bytes": 335,
+      "sha256": "7a3ccb3070ce8cf4b94e9604e61dd9abc85f82b9f88257f6aa1f6341632876a4"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/build_core.py": {
+      "bytes": 6568,
+      "sha256": "0ec80f1a3a3517af9ed797946cd9f3cc59a5e6ffccea634f3601eb64e2c8a6cc"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/capture.h": {
+      "bytes": 1691,
+      "sha256": "eb28ec92a1c7f7638b87386346c38129ec5e378248dafc2e4efba9424e512134"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/core.c": {
+      "bytes": 17752,
+      "sha256": "27be62ebc1a43e70ac90a3a26164837cdef207dc2a2c14bdedcdd495837f9409"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/events.c": {
+      "bytes": 6530,
+      "sha256": "d4f05a010f01922c09b25c362d5f1559992b6a80166158860d4ce1d01336f42c"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/examples/panel.c": {
+      "bytes": 1644,
+      "sha256": "e58c0caea4824e48233b0b7174b056db5dd72f9e5f97e8b2d22f403bab16cd09"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/examples/sequence.c": {
+      "bytes": 2557,
+      "sha256": "ec7532efb9d085fc4d931b053ef382add66dad6d8b78bf04fc485b03b5de6afb"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/exposure.h": {
+      "bytes": 360,
+      "sha256": "864acc4547aec5c1cba4d18f43a86af19781ad643bf25b3d26190d69b01625b1"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/firmware.sha256": {
+      "bytes": 65,
+      "sha256": "5c3f56cf3eae05e594f8d54e0187a34fa4001d5201df5b2868089528b1a47ca9"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/graphics.c": {
+      "bytes": 2917,
+      "sha256": "f70dae2a2fc962b1691ed801ed08eaabe6c717b113b33b248f703c9440b2443d"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/image.c": {
+      "bytes": 2858,
+      "sha256": "15ae224750edbfb31561f2a8a9a31fbe6cd651613dfc830f00140faa32f4a103"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/internal.h": {
+      "bytes": 1923,
+      "sha256": "6e54f8f1fc65492385a2ea8dd126b1a7caff5228acfa8e17e20deca5b397703a"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/library.c": {
+      "bytes": 10208,
+      "sha256": "e7dd755c3aeb221db3e8426da6c46760b7ab82583a77a4f2a1d4611cf722aab9"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/make_font.py": {
+      "bytes": 1447,
+      "sha256": "30aca3529a4a4b9b056b85a14689266a5a25db7469546c9069a77f536af512e4"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/memory.c": {
+      "bytes": 429,
+      "sha256": "66c9f5a1d5e5bbc7d6139fdee1667bbb2655129c7ab6527fd870b4ede993b248"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/menu.c": {
+      "bytes": 4413,
+      "sha256": "51d87ded0aba2211e166ae677e40b1e2a72302afe2a4c66e5e2aef2cd26f6781"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/menu.h": {
+      "bytes": 628,
+      "sha256": "f970f5bb339287db50b38f31bf93ae62650f3fdf2818bff87e1486b1c34aa344"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/native.c": {
+      "bytes": 2507,
+      "sha256": "ea6c684f3a695718fa9d94c679704d88b1780013489182c70eb0e156af65e586"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/osd_memory.h": {
+      "bytes": 971,
+      "sha256": "af617a866bbc4a9e5aac1ad93b2fd469580169b8b998ef4017509d1a5704b6b2"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/pixels.c": {
+      "bytes": 1559,
+      "sha256": "b8246deedbd9a31d20ef13d3a192f01ecdd5166b182193f8f764448077dbc1ef"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/prepare_card.py": {
+      "bytes": 14286,
+      "sha256": "06a12257fd56ecbf9de4723b5e589203cb6ac0ea7bb6a61f586975ce20f91dae"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/processing.c": {
+      "bytes": 2095,
+      "sha256": "50498ee6571539b8b35cb08b645819aff7bbcf99b33a4dd0f3469d82fa1cb077"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/raw.c": {
+      "bytes": 10472,
+      "sha256": "066c5479a4adb7027f0c89d5574bf9c041463a84548c46c5d9e4c527d88fa4f9"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/raw.h": {
+      "bytes": 3388,
+      "sha256": "262bb40bd23f0597e659242b36cb5dd0d670ee8cc9868ccd58a2a91405eb6e13"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/sdk/application.c": {
+      "bytes": 2922,
+      "sha256": "ec5078c285684e4c5e74fc572c3d1d1979f4d9733e9c92260f625435b89736cb"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/sdk/application.h": {
+      "bytes": 469,
+      "sha256": "f3f8ef8d391d46314c93edd9f81cb96d3e1b484e91efbcce46ef5133afc5ec4c"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/sdk/exsapi.h": {
+      "bytes": 4616,
+      "sha256": "296b56f4ba0df5c93b07f58ac7c3ff0f65542485b5d7be8a129076612cd80005"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/sdk/files.h": {
+      "bytes": 634,
+      "sha256": "1d2e927530724ba449847695f5b1a17d1f4bb8d95c8315789e7adcf9e812ead0"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/sdk/image.h": {
+      "bytes": 709,
+      "sha256": "e0b4b16450a83679eabb5cb78ca91d0ad2526352d5395f5827b25f9bd172653c"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/sdk/screen.h": {
+      "bytes": 594,
+      "sha256": "946b7f206b0fd4d87298f69e518f8bd8977dcc9221459afd1eeb0460746d43a8"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/sdk/ui.c": {
+      "bytes": 4420,
+      "sha256": "570f592ac0d39aa987de1e9cc8b0e1d30e2502e835160627593a2330fcc62091"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/sdk/ui.h": {
+      "bytes": 1139,
+      "sha256": "308338a97e287bf91569f516e5dcecae6aa6a460e9db08abeeef6f95a0738b45"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/core-v1.2-rc1/storage.c": {
+      "bytes": 3723,
+      "sha256": "6bf476dd15e297d37a56f3e33b0a054a98be42f293064433b7240a228173bfb2"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/abi.h": {
+      "bytes": 3312,
+      "sha256": "1c2522b3e152129b57ce03f56685117b50eeb0d06cc1fd6bc93a488a87590339"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/bridge.h": {
+      "bytes": 4499,
+      "sha256": "6195f3efaeededac4fa8f9039676ece7c8b6938afa1e909d498c64e27ef0c74b"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/bridge.ld": {
+      "bytes": 2119,
+      "sha256": "e0e8a20ed52e17c126e3270a0f9dcbfce6ec61e3d2f806ce4a9d19d200caddf5"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/build.py": {
+      "bytes": 9603,
+      "sha256": "64ff898f0bcf7d487d50fa6b083dbcd319b0ae987356c12994a579faf045c303"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/fat.c": {
+      "bytes": 6100,
+      "sha256": "8cb9092b81625451fdb9c1bac1be4118aabae29c5dcb2943639be08f769e3721"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/hooks.c": {
+      "bytes": 6523,
+      "sha256": "44082b7ca5e90dd064055fd13cb271c66ee279e2e1cb220eb4c7411840309089"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/imaging.S": {
+      "bytes": 7991,
+      "sha256": "270ccc124601840ec3f7ee34778743a8eddca12c414d13961e439d2ec1201fec"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/live.c": {
+      "bytes": 811,
+      "sha256": "1ade229789380535676cd13c184a48c08d67edc432be140505fd94ae15652ea8"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/loader.c": {
+      "bytes": 14662,
+      "sha256": "16c2b9aadbf75eff81c27605b1ca48839248784a61d6b0f44cde4600b4cb2de0"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/marker.S": {
+      "bytes": 1325,
+      "sha256": "82beecd42a7fd56773ab80534bbcffa8afde7c1fa3ff10a883c9213406e45929"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/partition.c": {
+      "bytes": 2261,
+      "sha256": "9d5d4b2769fc99edfd1c5a71b4bf89dc06950f90ee900decd469c082b3cdc2d2"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/partition.h": {
+      "bytes": 1297,
+      "sha256": "f56ef65043a9fc6bf7cc2ade657bd2547aeaa7a4768289c46c348bc2fd758abc"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/raw.S": {
+      "bytes": 7612,
+      "sha256": "59b594ead67bc52a0f5d5d3144c753cf2545a6227160ddd531d1bf31c8da34c0"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/repaint.S": {
+      "bytes": 795,
+      "sha256": "573bf51161e7aa0da381ff6f481723a2046322315bbad8197a5d8d37e974658e"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.0.1/sector.S": {
+      "bytes": 878,
+      "sha256": "ed0854550e0e26eecdb5051307408d66cb800d8cc1ed188a29dd3cc40e048ead"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/abi.h": {
+      "bytes": 3558,
+      "sha256": "71125d57c70fde237411853ee2e9b656f70589f31a5f15227283d1ebe9551f9c"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/bridge.h": {
+      "bytes": 5420,
+      "sha256": "aa97dd01241a4db7202c9dbf6ac6a2a10cf311d4debc3937edb9fbd5ff3e4a50"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/bridge.ld": {
+      "bytes": 2862,
+      "sha256": "92450f4ef9f89fc813d13ff2da201d9b5709805406631b13d7f932b1195a5403"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/build.py": {
+      "bytes": 10144,
+      "sha256": "0a35cb777dbceeda622ccf3fd7be54de657124a0955b4950695369830d4f158b"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/candidate.py": {
+      "bytes": 15342,
+      "sha256": "7a1c33e935c1a28e96df07e5db6ae369fa92d9e288cf1a59cebd048626298f75"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/fat.c": {
+      "bytes": 6672,
+      "sha256": "a792c719466ffb761d6a9fe8ad1665b048d2a398f655d87d9711328301ccfd86"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/hooks.c": {
+      "bytes": 6523,
+      "sha256": "44082b7ca5e90dd064055fd13cb271c66ee279e2e1cb220eb4c7411840309089"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/imaging.S": {
+      "bytes": 7989,
+      "sha256": "815119d1303da6cf1f076f98c73dea61d868ea7f12840c4baff2e92c35719f37"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/live.c": {
+      "bytes": 811,
+      "sha256": "1ade229789380535676cd13c184a48c08d67edc432be140505fd94ae15652ea8"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/loader.c": {
+      "bytes": 19882,
+      "sha256": "e0ae0e54aeed3184e28f55c62196b3f450f47c73cffb3fa5ac51e13c32db0f1a"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/marker.S": {
+      "bytes": 1325,
+      "sha256": "82beecd42a7fd56773ab80534bbcffa8afde7c1fa3ff10a883c9213406e45929"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/partition.c": {
+      "bytes": 2310,
+      "sha256": "9af6f52bd6a291a2642c8edf8867bf2c0f8d3159941587176eacf7e644d90eae"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/partition.h": {
+      "bytes": 1299,
+      "sha256": "625d6fd8d9cab7160c6bdc4d982322416a2d1138d9e580c6d8fc2af1379fbaa5"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/raw.S": {
+      "bytes": 10381,
+      "sha256": "5f9ff58c3c4f5987d00e6338a09ae3482af064c8c24b398c2c4721c72a821352"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/repaint.S": {
+      "bytes": 795,
+      "sha256": "573bf51161e7aa0da381ff6f481723a2046322315bbad8197a5d8d37e974658e"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/source/fw-v3.2-rc1/sector.S": {
+      "bytes": 878,
+      "sha256": "ed0854550e0e26eecdb5051307408d66cb800d8cc1ed188a29dd3cc40e048ead"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/tools/prepare_card.py": {
+      "bytes": 14286,
+      "sha256": "06a12257fd56ecbf9de4723b5e589203cb6ac0ea7bb6a61f586975ce20f91dae"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/tools/raw.py": {
+      "bytes": 4722,
+      "sha256": "ff49b894fff3710db05acf763da70042b567d3ee9e8ab70cb07e37d56e5e26bf"
+    },
+    "versions/fw-v3.2-rc1-core-v1.2-rc1/tools/rebuild.py": {
+      "bytes": 2905,
+      "sha256": "faf0b9b2520eed2723eeb79003aa8abaca3b98d3731a0bcf660e325cef73cde0"
     }
   },
-  "firmware_version": "3.1",
-  "core_version": "1.1",
+  "firmware_version": "3.2-RC1",
+  "core_version": "1.2-RC1",
   "legacy_dumper_version": "0.1",
-  "firmware_sha256": "9957b062175d8c4671c94ef0834c18f51d148faa4977ba3f14f094ae908e9442",
-  "core_sha256": "bb9af76454da753e3ede9570188961c73d7e3d8bb9dd343e681bebe21746043a",
-  "core_build": 3
+  "firmware_sha256": "d40ca995facaceadb7b01aab3c2cf18bfb9b7f1d2b336cd32167ee794d2fa4d0",
+  "core_sha256": "f4aa490a4482e5a95fbb0e25332fdd7e15728a2dc661ad4b285486103ce1d345",
+  "core_build": 1,
+  "prerelease": true
 }

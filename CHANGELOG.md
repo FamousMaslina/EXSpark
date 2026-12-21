@@ -1,5 +1,12 @@
 # Changelog
 
+## [Firmware V3.2-RC1 / Core V1.2-RC1](versions/fw-v3.2-rc1-core-v1.2-rc1/README.md) · Prerelease · 21 December 2026
+
+- Choose a manual lens step in A, S and M. AUTO keeps autofocus. Olympus Infinity keeps its fixed position.
+- Test Combined and Primary for Center and Spot AF research. Stock stays available and selected by default.
+- Compare [two original MF140 Macro photographs](versions/fw-v3.2-rc1-core-v1.2-rc1/README.md#macro-samples) at approximately 7.7 and 9.8 cm.
+- Convert RC1 RAW captures with [RAWSpark V0.2.6 Build 0013](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.2.6-b0013). Wait for SAVED before leaving playback to avoid the known SESSION ONLY issue.
+
 ## [Firmware V3.1 / Core V1.1](versions/fw-v3.1-core-v1.1/README.md) - 20 December 2026
 
 - Tested together on the Olympus C-2 with solid results. The release Core displays V1.1-BUILD3.

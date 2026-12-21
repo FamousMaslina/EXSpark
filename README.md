@@ -6,7 +6,27 @@
 
 # EXSpark for the Olympus C-2
 
-## Firmware V3.1 + Core V1.1
+## Prerelease · Firmware V3.2-RC1 + Core V1.2-RC1
+
+**Manual focus comes to the Olympus C-2.** Choose a lens step in A, S or M, or test two autofocus settings from the new **AF** tab. Camera testing covered 41 manual positions from MF100 through MF140. No crashes were reported, and stability was described as comparable to the original Olympus firmware.
+
+[**Download the prerelease**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-rc1-core-v1.2-rc1) · [Controls and setup](versions/fw-v3.2-rc1-core-v1.2-rc1/README.md) · [Stable V3.1 + V1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.1-core-v1.1) · [RAWSpark for RC1](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.2.6-b0013)
+
+### Macro at 7.7 cm and 9.8 cm
+
+At about 7.7 cm, MF140 resolved the ribbon weave roughly **2 cm inside** the [documented 10 cm Macro autofocus limit](https://upload.cyfrowe.pl/cyfrowe/instrukcje/aparaty/olympus/instrukcja_olympus_c2_en.pdf#page=14). The 9.8 cm frame shows finer detail across the front. Manual focus uses the existing Olympus lens travel. The exact nearest usable distance still depends on the subject and the sharpness you need.
+
+| About 7.7 cm · 1/20 s | About 9.8 cm · 1/15 s |
+| :---: | :---: |
+| [![MF140 at 7.7 cm, showing the woven ribbon](versions/fw-v3.2-rc1-core-v1.2-rc1/samples/MF140-7.7cm.JPG)](versions/fw-v3.2-rc1-core-v1.2-rc1/samples/MF140-7.7cm.JPG) | [![MF140 at 9.8 cm, showing sharper ribbon threads](versions/fw-v3.2-rc1-core-v1.2-rc1/samples/MF140-9.8cm.JPG)](versions/fw-v3.2-rc1-core-v1.2-rc1/samples/MF140-9.8cm.JPG) |
+
+Both are original Olympus C-2 JPEGs at MF140, f/2.8 and ISO 100. Distances are approximate and measured to the ribbon. Open either image for the full 1600 × 1200 frame.
+
+### Center and Spot AF testing
+
+**Combined** tests a wider central response and **Primary** tests a narrower one. These are experimental score choices. Exact boundaries remain unknown. In a scene with targets at several distances, Combined chose step 112 in both Auto and Macro. Primary chose 111 in both. Stock remains the default.
+
+## Stable · Firmware V3.1 + Core V1.1
 
 **Firmware V3.1 and Core V1.1 were tested together on a real Olympus C-2. The pair was solid in use.** The camera shows `V1.1-BUILD3` for this release.
 
@@ -16,10 +36,11 @@ Shoot **10-bit RAW + JPEG** in **AUTO, A, S or M** with manual ISO, a half-press
 
 ## Firmware and Core compatibility
 
-Find your installed firmware in the first column. **Install Firmware V3.1 before switching to Core V1.1.** If V3.1 is already installed, replace only `EXSPARK/CORE/CORE.BIN`. Each firmware link opens its release.
+For the new focus controls, use [both RC1 files](versions/fw-v3.2-rc1-core-v1.2-rc1/RELEASE-NOTES.md#installing-the-pair). For the stable release, find your installed firmware in the first column. **Install Firmware V3.1 before switching to Core V1.1.** If V3.1 is already installed, replace only `EXSPARK/CORE/CORE.BIN`. Each firmware link opens its release.
 
 | Firmware | Supported Core versions | Compatibility notes |
 | --- | --- | --- |
+| [**V3.2-RC1**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-rc1-core-v1.2-rc1) | **V1.2-RC1**, V1.1 Build3, V1.0.1, V1.0 | **Prerelease.** Focus tested on a C-2. Earlier Cores loaded in emulation with stock AF. |
 | [**V3.1**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.1-core-v1.1) | **V1.1**, V1.0.1, V1.0 | **V1.1 tested on a physical Olympus C-2.** V1.0.1 also passed camera tests, including RAW and scripts. V1.0 passed in emulation. |
 | [V3.0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0.1-core-v1.0.1) | **V1.0.1**, V1.0 | **V1.0.1 tested on real hardware** (Olympus C-2). V1.0 verified in emulation. Core V1.1 requires V3.1. |
 | [V3.0](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0) | V1.0 only | Camera-tested as RC2-V3.0 + RC2-V1.0. The loader rejects V1.0.1. |
@@ -151,6 +172,8 @@ Download the original conversions to compare at full resolution. [Grayscale DNG]
 
 ## Get started
 
+**RC1** · Use the [prerelease guide](versions/fw-v3.2-rc1-core-v1.2-rc1/README.md) for focus controls and RC1 RAW support. The following steps cover the stable release.
+
 On an Olympus C-2 / SR973 running Global v973u-75, [prepare a fresh card](versions/fw-v3.1-core-v1.1/README.md#fresh-card) if needed. [Install Firmware V3.1 before Core V1.1](versions/fw-v3.1-core-v1.1/RELEASE-NOTES.md#installing-the-pair). Open the marked launcher photo in playback. UP shows or hides the welcome panel. Press **OK/MENU** to enter, **LEFT/RIGHT** to switch tabs, **UP/DOWN** to navigate and **OK** to change an option. Wait for **SAVED** and press **DISPLAY** to close.
 
 > [!WARNING]
@@ -168,6 +191,7 @@ On an Olympus C-2 / SR973 running Global v973u-75, [prepare a fresh card](versio
 
 | Date | Release |
 | --- | --- |
+| 21 Dec 2026 | [Firmware V3.2-RC1 / Core V1.2-RC1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-rc1-core-v1.2-rc1) · Manual focus in A/S/M, Macro samples and experimental Center and Spot AF tests. |
 | 20 Dec 2026 | [Firmware V3.1 / Core V1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.1-core-v1.1) · Camera-tested on the C-2. Adds RAW Histogram, a debug console and native C development with EXSAPI V1.0. |
 | 19 Dec 2026 | [Firmware V3.0.1 / Core V1.0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0.1-core-v1.0.1) · Camera-tested on the C-2. Adds compatible Core updates from SmartMedia, a MISC tab and battery level support for Lua scripts. |
 | 19 Dec 2026 | [Firmware V3.0 / Core V1.0](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0-core-v1.0) · Dedicated 512 KiB, user Lua scripts, custom OSD slots, saved preferences and autostart |
