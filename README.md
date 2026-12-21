@@ -247,10 +247,14 @@ The [memory map](versions/fw-v3.0-core-v1.0/MEMORY.md) separates the photo buffe
 
 ## Other potential EXSpark candidates
 
-### Next target — Konica Minolta DiMAGE Z2
+### Next target — Olympus CAMEDIA C-720 Ultra Zoom
 
-Work will begin once a physical Z2 is available for testing.
-Compatibility is still unconfirmed.
+Work will begin once a physical C720UZ is available for testing.
+Compatibility is still unconfirmed. It will shift the EXSpark dev significantly due
+to its unusual ST20 architecture. Next updates will be focused on EXSpark Core
+interchangeability as well as EXSAPI. After C-2's AF work is done [+Manual WB], I consider the C-2
+kinda complete. The only thing thats still needed is the scripting engine. [but that would most likely
+be again interchangeable]
 
 ### Research candidates
 
