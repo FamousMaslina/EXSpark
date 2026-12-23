@@ -298,7 +298,7 @@ The **C-720UZ** uses an ST20 processor, so its firmware requires a different app
 
 ## Credits & licence
 
-Created by [FamousMaslina](https://github.com/FamousMaslina) · [Project credits](CREDITS.md)
+Created by [FamousMaslina](https://github.com/FamousMaslina) · Vibecoded with 6.3 Astra · [Project credits](CREDITS.md)
 
 EXSpark code and tools use [GPL-2.0-only](LICENSE) with the [Olympus firmware combination exception](LICENSE-EXCEPTION). Olympus firmware remains separate third-party material. See [NOTICE](NOTICE) and [COPYRIGHT](COPYRIGHT).
 
