@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/exspark-wordmark.png" alt="EXSpark" width="800"></p>
+
 # EXSpark
 
 Custom firmware to mod old Olympus cameras
