@@ -5,6 +5,7 @@ original artifacts and labels; canonical mappings appear in current documentatio
 
 | Package | Firmware / Core | Status |
 | --- | --- | --- |
+| [Custom white balance and AF Visualization](fw-v3.2-rc2-core-v1.2-rc2-b3/README.md) | V3.2-RC2 / V1.2-RC2-B3 | Prerelease · B3 verified offline |
 | [Manual focus and experimental AF](fw-v3.2-rc1-core-v1.2-rc1/README.md) | V3.2-RC1 / V1.2-RC1 | Prerelease tested on the Olympus C-2 |
 | [10-bit CMYG RAW and Exposure OSD](fw-v2.2-build1-core-v0.8/README.md) | V2.2 Build 1 / V0.8 | Camera tested on the Olympus C-2, RAW and JPEG verified |
 | [Navigator](fw-v1.4.2-core-v0.2.2/README.md) | V1.4.2 / V0.2.2 | Camera-confirmed working, including corrected GUI buttons |

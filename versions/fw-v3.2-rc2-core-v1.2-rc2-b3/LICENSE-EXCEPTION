@@ -1,0 +1,25 @@
+EXSpark exception for combination with Olympus C-2 firmware
+
+As an additional permission to GNU GPL version 2, the copyright holder of the
+EXSpark program code permits combining that code with the proprietary Olympus
+C-2 SR973 Global v973u-75 firmware identified in NOTICE, and distributing the
+resulting combined image, provided that:
+
+1. The corresponding source for all covered EXSpark code and its modifications,
+   including scripts controlling its compilation and packaging, is available
+   under GNU GPL version 2 as required by that license.
+2. Existing EXSpark copyright, attribution, license and modification notices
+   are preserved.
+3. The proprietary Olympus portions are clearly identified as third-party
+   material outside the license grant made by the EXSpark copyright holder.
+
+This permission does not require the proprietary Olympus firmware's source
+code to be supplied under the EXSpark license. It grants no copyright,
+trademark, patent or redistribution permission on behalf of Olympus or any
+other third party. Any rights needed for the third-party material must be
+obtained separately. It supplies no warranty or recovery guarantee.
+
+You may extend this additional permission to your modifications of the
+EXSpark code, but you are not obliged to do so. If you do not extend it,
+remove the exception notice from your modified version and identify that
+change. The underlying GNU GPL version 2 terms remain applicable.

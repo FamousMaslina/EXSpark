@@ -1,5 +1,12 @@
 # Changelog
 
+## [Firmware V3.2-RC2 / Core V1.2-RC2-B3](versions/fw-v3.2-rc2-core-v1.2-rc2-b3/README.md) · Prerelease · 23 December 2026
+
+- Set white balance from paper, choose a preset or adjust gains and colour shifts in the new WB tab.
+- Display the estimated autofocus check region during half-press.
+- Use [RAWSpark V0.2.7 Build 0014](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.2.7-b0014) for RC2-B3 RAW files.
+- White Paper worked on camera in B2. B3 adds Reset WB and the separate tab, verified offline.
+
 ## [Firmware V3.2-RC1 / Core V1.2-RC1](versions/fw-v3.2-rc1-core-v1.2-rc1/README.md) · Prerelease · 21 December 2026
 
 - Choose a manual lens step in A, S and M. AUTO keeps autofocus. Olympus Infinity keeps its fixed position.

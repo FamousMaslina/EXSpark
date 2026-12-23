@@ -1,0 +1,854 @@
+{
+  "scope": "Offline EXS-Harness Full 3.6. Some test labels retain the previous harness version.",
+  "reproduction": {
+    "firmware_version": "3.2-RC2",
+    "core_version": "1.2-RC2-B3",
+    "scope": "Source and binary reproduction only",
+    "firmware_sha256": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+    "core_sha256": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+    "status": "passed",
+    "byte_identical_to_published_pair": true
+  },
+  "patch_spans": 143,
+  "protected_ranges": 8,
+  "modeled_stock_restore": true,
+  "b3": {
+    "apps": {
+      "status": "passed",
+      "firmware": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "core": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+      "harness": "EXS-Harness Full 3.5 NativeBlocks",
+      "offline": true,
+      "scope": "Four MISC controls, offline menu, persistence, retired masks and save-mode control.",
+      "misc_rows": 4,
+      "debug_log": true,
+      "monitor_session": true,
+      "monitor_fault": true,
+      "safe_boot": true,
+      "saved_mask_after_change": 2,
+      "loaded_masks": {
+        "1": 0,
+        "8": 0,
+        "13": 0,
+        "31": 18
+      },
+      "save_modes": [
+        "original"
+      ],
+      "edit_and_pair_refused": true
+    },
+    "audit": {
+      "status": "passed",
+      "retired_bytes": 28996,
+      "mov_incoming": [
+        {
+          "site": "0xdeab0",
+          "target": "0xc80a0",
+          "kind": "aligned_word_candidate"
+        },
+        {
+          "site": "0xc85b4",
+          "target": "0xc94c8",
+          "kind": "direct_call"
+        },
+        {
+          "site": "0xdf6a0",
+          "target": "0xcaa55",
+          "kind": "aligned_word_candidate"
+        },
+        {
+          "site": "0xe02a8",
+          "target": "0xcaa96",
+          "kind": "aligned_word_candidate"
+        },
+        {
+          "site": "0xe1edc",
+          "target": "0xcaa96",
+          "kind": "aligned_word_candidate"
+        },
+        {
+          "site": "0xe202c",
+          "target": "0xcaa96",
+          "kind": "aligned_word_candidate"
+        },
+        {
+          "site": "0xe25b4",
+          "target": "0xcaa55",
+          "kind": "aligned_word_candidate"
+        },
+        {
+          "site": "0xe49d4",
+          "target": "0xca89a",
+          "kind": "aligned_word_candidate"
+        },
+        {
+          "site": "0xe58d8",
+          "target": "0xcaa56",
+          "kind": "aligned_word_candidate"
+        }
+      ],
+      "patch_count": 143,
+      "candidate_sha256": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "dpof_bytes": 10912,
+      "total_code_and_data_bytes": 39908,
+      "changed_application_bytes": 37732,
+      "disabled_mode_stores": [
+        "0x29ed0",
+        "0x29ee4",
+        "0x29f34",
+        "0xa10c0",
+        "0xa10fc",
+        "0xa2168",
+        "0xa3af8",
+        "0xa3b08",
+        "0xa9d3c",
+        "0xa9d64",
+        "0xaa1dc",
+        "0xaa230",
+        "0xb47ec",
+        "0xb47fc",
+        "0xb6374",
+        "0xb69e8",
+        "0xb69f8",
+        "0xb6ac8",
+        "0xb6b10",
+        "0xb6d40",
+        "0xb6d70",
+        "0xc5d00"
+      ],
+      "everything_outside_listed_spans_identical_to_stock": true,
+      "ELF_allocated_sections_match_raw_export": [
+        {
+          "address": "0x86d94",
+          "bytes": 7672,
+          "flags": 6
+        },
+        {
+          "address": "0x88b8c",
+          "bytes": 240,
+          "flags": 6
+        },
+        {
+          "address": "0x88c80",
+          "bytes": 378,
+          "flags": 2
+        },
+        {
+          "address": "0x88dfc",
+          "bytes": 52,
+          "flags": 6
+        },
+        {
+          "address": "0x8ab3c",
+          "bytes": 2564,
+          "flags": 6
+        },
+        {
+          "address": "0xc406c",
+          "bytes": 844,
+          "flags": 6
+        },
+        {
+          "address": "0xc4b6c",
+          "bytes": 812,
+          "flags": 6
+        },
+        {
+          "address": "0xc72a8",
+          "bytes": 788,
+          "flags": 6
+        },
+        {
+          "address": "0xb9e1c",
+          "bytes": 272,
+          "flags": 6
+        },
+        {
+          "address": "0xba1e0",
+          "bytes": 260,
+          "flags": 6
+        },
+        {
+          "address": "0xba440",
+          "bytes": 376,
+          "flags": 6
+        },
+        {
+          "address": "0xba700",
+          "bytes": 964,
+          "flags": 6
+        },
+        {
+          "address": "0xbabe0",
+          "bytes": 240,
+          "flags": 6
+        },
+        {
+          "address": "0xbad64",
+          "bytes": 148,
+          "flags": 6
+        },
+        {
+          "address": "0xbb21c",
+          "bytes": 1260,
+          "flags": 6
+        }
+      ],
+      "undefined_symbols": false,
+      "formatter_incoming_references": [
+        {
+          "site": "0x8b020",
+          "target": "0x86d8c",
+          "kind": "direct_call"
+        }
+      ],
+      "writer_incoming_references": [
+        {
+          "site": "0x96bc8",
+          "target": "0x8ab34",
+          "kind": "direct_call"
+        },
+        {
+          "site": "0x96bf4",
+          "target": "0x8ab34",
+          "kind": "direct_call"
+        },
+        {
+          "site": "0x97350",
+          "target": "0x8ab34",
+          "kind": "direct_call"
+        },
+        {
+          "site": "0x9737c",
+          "target": "0x8ab34",
+          "kind": "direct_call"
+        },
+        {
+          "site": "0xae720",
+          "target": "0x8ab34",
+          "kind": "direct_call"
+        },
+        {
+          "site": "0xaebfc",
+          "target": "0x8ab34",
+          "kind": "direct_call"
+        },
+        {
+          "site": "0xaf250",
+          "target": "0x8ab34",
+          "kind": "direct_call"
+        },
+        {
+          "site": "0xaf788",
+          "target": "0x8ab34",
+          "kind": "direct_call"
+        },
+        {
+          "site": "0xafd80",
+          "target": "0x8ab34",
+          "kind": "direct_call"
+        }
+      ],
+      "materialized_formatter_references": [],
+      "reused_flag_original_references": [
+        {
+          "site": "0x8ab38",
+          "access": "0x8ab3c"
+        },
+        {
+          "site": "0x8ac24",
+          "access": "0x8ac28"
+        },
+        {
+          "site": "0x8afc8",
+          "access": "0x8afcc"
+        },
+        {
+          "site": "0x8afd4",
+          "access": "0x8afd8"
+        },
+        {
+          "site": "0x8afdc",
+          "access": "0x8afe0"
+        }
+      ],
+      "startup_record": [
+        "0x17dc000",
+        0,
+        84121
+      ],
+      "native_startup_clear_and_flag_zero": true,
+      "native_DPOF_stubs": [
+        {
+          "entry": "0x86d8c",
+          "return": "0xffffffff",
+          "native_return": true
+        },
+        {
+          "entry": "0x8ab34",
+          "return": "0x1",
+          "native_return": true
+        }
+      ],
+      "native_errno_pointer_helper": "0x17f0608",
+      "scope": "static direct branches, aligned words and adjacent sethi/immediate idioms; not a proof against arbitrary computed pointers or physical boot"
+    },
+    "color": {
+      "status": "passed",
+      "firmware": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "core": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+      "harness": "EXS-Harness Full 3.5 NativeBlocks",
+      "offline": true,
+      "safe_start": true,
+      "presets": 6,
+      "scope": "RC2 offline SPARC, synthetic FAT, controller replies, monitor grids and OSD.",
+      "samples": 3,
+      "red": 320,
+      "blue": 200,
+      "automatic_mode_calls": 0,
+      "ok_restored": true,
+      "live_writes": 0,
+      "substitutions": [
+        "0xb18b0",
+        "0xdd66c"
+      ],
+      "coefficients": "6419c through 641a8, seeded dispatch context, unsigned division by 100",
+      "focus": "seeded completion plus separate native scans",
+      "manual": true,
+      "roundtrip": true,
+      "invalid_preserved": true
+    },
+    "controls": {
+      "status": "passed",
+      "firmware": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "core": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+      "harness": "EXS-Harness Full 3.5 NativeBlocks",
+      "offline": true,
+      "tabs": [
+        "Features",
+        "AF",
+        "WB",
+        "Scripts",
+        "Misc"
+      ],
+      "af": "one of three",
+      "manual": "A/S/M",
+      "legacy_input": true,
+      "range_limits": true,
+      "mirror_roundtrip": true,
+      "iso_cancel": true,
+      "quick_ok_undo": true
+    },
+    "direct": {
+      "status": "passed",
+      "firmware": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "core": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+      "harness": "EXS-Harness Full 3.5 NativeBlocks",
+      "offline": true,
+      "scope": "Exercise Build3 with the saved BATTERY selection, Film bit, scripts and blank slots.\nArchived contents only. Synthetic FAT12, sensor, display, clock and card controller.\n",
+      "saved_mask": 4,
+      "loaded_mask": 0,
+      "shots": [
+        {
+          "slot": 1,
+          "transfers": 152,
+          "reads": 9653,
+          "header_last": true,
+          "source_equal": true,
+          "other_files_unchanged": true,
+          "after": "RAW:2",
+          "sha256": "63c5bcae4a221d4dc8dfd9ed0f18fa8f5bd5f149a2ddc1248f499b8f91e73b77"
+        },
+        {
+          "slot": 2,
+          "transfers": 152,
+          "reads": 9641,
+          "header_last": true,
+          "source_equal": true,
+          "other_files_unchanged": true,
+          "after": "RAW:3",
+          "sha256": "b515d648342ad8f2be039ef1fc01526809156d39ec71a556555b33650a2d8220"
+        }
+      ],
+      "bins_verified": 64,
+      "chart_pixels": 1920
+    },
+    "dispatcher": {
+      "status": "passed",
+      "firmware": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "core": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+      "harness": "EXS-Harness Full 3.6 NativeBlocks",
+      "scope": "RC2 monitor transfers, preset dispatch and still WB on Full 3.6. Offline only.",
+      "monitor": "54bf8 x2, 4f830 to 4f954",
+      "still": "54554 to 54560, operation 0, stock preset 1",
+      "results": [
+        {
+          "red": 256,
+          "blue": 256,
+          "coefficients": [
+            144,
+            272,
+            144,
+            240
+          ]
+        },
+        {
+          "red": 283,
+          "blue": 258,
+          "coefficients": [
+            159,
+            300,
+            145,
+            241
+          ]
+        },
+        {
+          "red": 320,
+          "blue": 200,
+          "coefficients": [
+            180,
+            340,
+            112,
+            187
+          ]
+        },
+        {
+          "red": 128,
+          "blue": 511,
+          "coefficients": [
+            72,
+            136,
+            287,
+            479
+          ]
+        },
+        {
+          "red": 283,
+          "blue": 258,
+          "coefficients": [
+            159,
+            300,
+            145,
+            241
+          ]
+        }
+      ],
+      "assumptions": "Synthetic MMIO, 3 grids, live context, calibration and selector. Unsigned division by 100, 292 or 307 replaced. No sensor, scanout or JPEG."
+    },
+    "interruptions": {
+      "status": "passed",
+      "firmware": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "core": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+      "scope": "Additional RC2 refusal, timing and OSD tests on synthetic state. Full 3.6.",
+      "declines": [
+        "toggle off",
+        "timeout",
+        "receiver cancellation"
+      ],
+      "overlay": [
+        "Infinity",
+        "unsupported palette",
+        "occupied pixels",
+        "position mismatch",
+        "stock changes during hold"
+      ]
+    },
+    "iso": {
+      "status": "passed",
+      "firmware": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "core": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+      "scope": "Paired native SPARC tests on synthetic SDRAM, display and MCU inputs.\nModel the still worker at its entry/return. Run selected stock AE and gain\nfragments separately while the actual selector override is active.",
+      "denied": [
+        [
+          "0x17dd84c",
+          18
+        ],
+        [
+          "0x17dd84c",
+          19
+        ],
+        [
+          "0x17dd84c",
+          1
+        ],
+        [
+          "0x17dd84c",
+          114
+        ],
+        [
+          "0x17dd84c",
+          59
+        ],
+        [
+          "0x17f078b",
+          0
+        ],
+        [
+          "0x17f078c",
+          1
+        ],
+        [
+          "0x17f078d",
+          1
+        ],
+        [
+          "0x17f07ff",
+          1
+        ],
+        [
+          "0x17e1dda",
+          1
+        ],
+        [
+          "0x17dd8c8",
+          1
+        ],
+        [
+          "0x17dd8c9",
+          6
+        ],
+        [
+          "0x17f07d1",
+          1
+        ],
+        [
+          "0x17f0821",
+          1
+        ],
+        [
+          "0x17f088f",
+          1
+        ],
+        [
+          "0x17f07da",
+          6
+        ],
+        [
+          "0x17ef8b0",
+          1
+        ],
+        [
+          "0x17f07c8",
+          1
+        ],
+        [
+          "0x17f073f",
+          1
+        ],
+        [
+          "0x17e1cec",
+          0
+        ],
+        [
+          "0x17dd904",
+          0
+        ],
+        [
+          "0x17f3618",
+          0
+        ],
+        [
+          "0x17ef8d0",
+          0
+        ]
+      ],
+      "stock": [
+        {
+          "selector": 0,
+          "seed": 100,
+          "synthetic_gain": 100,
+          "registers": [
+            [
+              2,
+              36
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              36
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              44
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              63
+            ],
+            [
+              3,
+              15
+            ]
+          ]
+        },
+        {
+          "selector": 5,
+          "seed": 100,
+          "synthetic_gain": 100,
+          "registers": [
+            [
+              2,
+              36
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              36
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              44
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              63
+            ],
+            [
+              3,
+              15
+            ]
+          ]
+        },
+        {
+          "selector": 1,
+          "seed": 141,
+          "synthetic_gain": 198,
+          "registers": [
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              44
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              63
+            ],
+            [
+              3,
+              15
+            ]
+          ]
+        },
+        {
+          "selector": 2,
+          "seed": 200,
+          "synthetic_gain": 300,
+          "registers": [
+            [
+              2,
+              44
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              44
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              44
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              63
+            ],
+            [
+              3,
+              15
+            ]
+          ]
+        },
+        {
+          "selector": 3,
+          "seed": 283,
+          "synthetic_gain": 398,
+          "registers": [
+            [
+              2,
+              14
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              2,
+              14
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              2,
+              44
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              63
+            ],
+            [
+              3,
+              15
+            ]
+          ]
+        },
+        {
+          "selector": 4,
+          "seed": 400,
+          "synthetic_gain": 500,
+          "registers": [
+            [
+              2,
+              52
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              2,
+              52
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              2,
+              44
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              63
+            ],
+            [
+              3,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    "meter": {
+      "scope": "Synthetic SPARC replay of separated ISO seed, metering and report fragments.\nThe selector and previous report are distinct. No camera data or sensor model.",
+      "firmware": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "core": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+      "harness": "Full 3.5 NativeBlocks",
+      "assumptions": "Initial previous ISO 302 is synthetic. Pinned 1/80 f/2.8. Separated fragments, scripted MCU completion, modeled still return. No gain, final EXIF or full AE execution.",
+      "rows": [
+        {
+          "selected": 100,
+          "working": 100,
+          "previous_report": 302,
+          "osd": "1/80 F/2.8 ISO100",
+          "late_report": 100
+        },
+        {
+          "selected": 141,
+          "working": 141,
+          "previous_report": 100,
+          "osd": "1/80 F/2.8 ISO141",
+          "late_report": 141
+        },
+        {
+          "selected": 200,
+          "working": 200,
+          "previous_report": 141,
+          "osd": "1/80 F/2.8 ISO200",
+          "late_report": 200
+        },
+        {
+          "selected": 283,
+          "working": 283,
+          "previous_report": 200,
+          "osd": "1/80 F/2.8 ISO283",
+          "late_report": 283
+        },
+        {
+          "selected": 400,
+          "working": 400,
+          "previous_report": 283,
+          "osd": "1/80 F/2.8 ISO400",
+          "late_report": 400
+        }
+      ],
+      "status": "passed"
+    },
+    "reset": {
+      "status": "passed",
+      "firmware": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "core": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+      "scope": "RC2-B3 GUI and mirror regression. Full 3.6 with synthetic storage.",
+      "divider_tabs": 5,
+      "default_no": true,
+      "tab_cancel": true,
+      "reset_persisted": true,
+      "preserved": [
+        "AF Primary",
+        "AF Visualization",
+        "RAW flags"
+      ],
+      "flush_separate": true
+    }
+  }
+}

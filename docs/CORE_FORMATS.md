@@ -14,7 +14,7 @@ A Core format tells the firmware **how to load the program** in `EXSPARK/CORE/CO
 | [1](#format-1) | Load one program with a smaller address table. | V0.3 through the V0.14 diagnostics | Each adjustment takes 4 bytes. More space is available for code. |
 | [2](#format-2) | Put the program at one predetermined RAM address. | RC2-V1.0 trials a3 and a4 | Experimental fixed image. No address table. Never shipped as the V3.0 release. |
 | [3](#format-3) | Keep a small program in RAM and call shared routines installed in firmware. | V1.0 and V1.0.1 | A 32-byte identifier ties the card program to the firmware routines it expects. |
-| [4](#format-4) | Split a larger program into sections called banks. Load one bank at a time into the same RAM window. | V1.1, including Build 3, and V1.2-RC1 | The entire program no longer has to fit in the active code window. |
+| [4](#format-4) | Split a larger program into sections called banks. Load one bank at a time into the same RAM window. | V1.1, including Build 3, V1.2-RC1 and V1.2-RC2-B3 | The entire program no longer has to fit in the active code window. |
 
 The original loader called the last header word reserved and required zero. This guide calls that layout **format 0**. Format 2 was a development branch. The public releases went directly from format 1 to format 3. The earlier V0.1 standalone dumper had **no card Core**. Core V0.1 came later with Firmware V1.3.
 
@@ -78,6 +78,7 @@ The table describes the loader's file reader. Use the [compatibility chart](../R
 | RC2 experimental a3 and a4 | 2 | Each trial has its own matching loader and header. |
 | V3.0, released from RC2 | 3 | Pins the V1.0 header. V1.0.1 uses the same format but is refused. |
 | V3.0.1 | 3 | Recognizes the V1.0 and V1.0.1 helper sets and checks the interface and layout. |
+| V3.2-RC2 | 3, 4 | Adds WB and AF Visualization for V1.2-RC2-B3. |
 | V3.2-RC1 | 3, 4 | Adds the optional focus controls for Core V1.2-RC1. |
 | V3.1 | 3, 4 | Retains the format 3 reader. Format 4 requires the current helper set and supported EXSAPI. |
 
@@ -99,6 +100,7 @@ The table uses the files distributed with the corresponding releases. Core V0.1.
 | [V1.0.1](../versions/fw-v3.0.1-core-v1.0.1/card/EXSPARK/CORE/CORE.BIN) | V3.0.1 | 3 | 7,580 | `DDFE7DA8` |
 | [V1.1 (Build 3)](../versions/fw-v3.1-core-v1.1/card/EXSPARK/CORE/CORE.BIN) | V3.1 | 4 | 39,588 | `56989334` |
 | [V1.2-RC1](../versions/fw-v3.2-rc1-core-v1.2-rc1/card/EXSPARK/CORE/CORE.BIN) | V3.2-RC1 | 4 | 42,960 | `26CBEA16` |
+| [V1.2-RC2-B3](../versions/fw-v3.2-rc2-core-v1.2-rc2-b3/card/EXSPARK/CORE/CORE.BIN) | V3.2-RC2 | 4 | 50,784 | `C06DF66E` |
 
 Core V1.2-RC1 uses seven banks and loader ABI 1. Its focus controls require V3.2-RC1. It also loaded on V3.1 in emulation with focus controls unavailable. [RAWSpark V0.2.6 Build 0013](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.2.6-b0013) recognizes this Core.
 
