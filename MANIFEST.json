@@ -1,6 +1,6 @@
 {
   "project": "EXSpark",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "creator": "FamousMaslina",
   "license": "GPL-2.0-only with the additional permission in LICENSE-EXCEPTION; Olympus material excluded",
   "files": {
@@ -13,8 +13,8 @@
       "sha256": "7da08ccebcb8ce66ca42fb2d530906a9900bcf33111038740e233c2d622bd593"
     },
     "CHANGELOG.md": {
-      "bytes": 7908,
-      "sha256": "bd02ed1008647caf5cd439f90cf79ac2f5e7505fa7e4e25723ff4bcb13891f8f"
+      "bytes": 8589,
+      "sha256": "e7f6c1e98607dac618b63e96ad6384545996680422952607a71d47aa9d3b2bfa"
     },
     "CONTRIBUTING.md": {
       "bytes": 884,
@@ -37,12 +37,12 @@
       "sha256": "6651c71007d024cbc662e9d9e01ffba3c2012ace93f88e18cd49380581879c3a"
     },
     "NOTICE": {
-      "bytes": 2076,
-      "sha256": "fbf1e96da3223c2f1224afa79c2cd217193759828352d16c55ef843a1ae7fb7e"
+      "bytes": 2662,
+      "sha256": "b1b1d7e62ac67580b564d1b65db8575481771fb44afcd8945fc877b0d3a567ef"
     },
     "README.md": {
-      "bytes": 21069,
-      "sha256": "e615006d6ac3ba10c9d9bfc006000853f60120860ea17d3230c22cb0fd0eb815"
+      "bytes": 22911,
+      "sha256": "d100badf7a26ee47e877aefc26d535f3fa05c7e0d987833f3c26f8ea6dc8c5fe"
     },
     "assets/exspark-wordmark.png": {
       "bytes": 433646,
@@ -5463,6 +5463,58 @@
     "versions/fw-v3.2-rc2-core-v1.2-rc2-b3/tools/rebuild.py": {
       "bytes": 2914,
       "sha256": "676f37c5368d14588142552eccfed1fd33514dc61c31969405a3f179c00e2c35"
+    },
+    "versions/c720uz-fw-v0.1/README.md": {
+      "bytes": 3720,
+      "sha256": "fe3f3821c77f82a1cc3b9b8dddf111943262288577b627437a3e115c28056890"
+    },
+    "versions/c720uz-fw-v0.1/RELEASE-NOTES.md": {
+      "bytes": 4631,
+      "sha256": "dacb0818eb5f238595100a53c22804a85f225c44dfc621ad428301622e6f3a23"
+    },
+    "versions/c720uz-fw-v0.1/patch-map.json": {
+      "bytes": 10560,
+      "sha256": "8f457afe6d4efd796354848fdb0e04b1e4a012082d8eb6af3650714058dcc733"
+    },
+    "versions/c720uz-fw-v0.1/release.json": {
+      "bytes": 1297,
+      "sha256": "3d2fe142e5f1409ee193f21b244342f73d82639a4bb6d3945945fa4a0f60c25e"
+    },
+    "versions/c720uz-fw-v0.1/source/asm.py": {
+      "bytes": 5395,
+      "sha256": "c557f1b302aa2c01754cf2dcb88309e2eabb5f0b67996cc006b02d6b566bf89b"
+    },
+    "versions/c720uz-fw-v0.1/source/badge.py": {
+      "bytes": 708,
+      "sha256": "06ce7accc05f5700fda11a94847bcc1f7d1207724795c52b5893a120e4eb98a2"
+    },
+    "versions/c720uz-fw-v0.1/source/common.py": {
+      "bytes": 671,
+      "sha256": "1de527cfcb90e08276095711e07383b711be627e60026fcbff9c4da84c8cbeee"
+    },
+    "versions/c720uz-fw-v0.1/source/layout.py": {
+      "bytes": 843,
+      "sha256": "d6ce9b475ebad2b853375a946d8f470156395d973631352c8e5fb511a8580e66"
+    },
+    "versions/c720uz-fw-v0.1/source/partition.s": {
+      "bytes": 3991,
+      "sha256": "0cc0155ed3640e75fd138efc002e1eb507176ce697c6a63803d29fcba52bb857"
+    },
+    "versions/c720uz-fw-v0.1/source/playback.s": {
+      "bytes": 2718,
+      "sha256": "4e0ba2de9f0ef354833eaba55ff236ab541ab0c84f3e7857c89cbfef5f021a8d"
+    },
+    "versions/c720uz-fw-v0.1/source/raw.s": {
+      "bytes": 7639,
+      "sha256": "b43806cf6d88f9474b8490a184bc74b6e6e66eb14fab284738a1bedf144abf63"
+    },
+    "versions/c720uz-fw-v0.1/source/rebuild.py": {
+      "bytes": 5418,
+      "sha256": "5aa9ccef3f2ff3f94b66d471d7ad60398b8e415b88396ec408cd12226607e609"
+    },
+    "versions/c720uz-fw-v0.1/source/usb.s": {
+      "bytes": 3849,
+      "sha256": "61977d1e9286b470664a8b907d0a4b897e78d6741a8f6a191e91bb2723bec592"
     }
   },
   "firmware_version": "3.2-RC2",
@@ -5471,5 +5523,23 @@
   "firmware_sha256": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
   "core_sha256": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
   "core_build": 3,
-  "prerelease": true
+  "prerelease": true,
+  "cameras": {
+    "C-2 / D-230": {
+      "firmware_version": "3.2-RC2",
+      "core_version": "1.2-RC2-B3",
+      "firmware_sha256": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+      "core_sha256": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+      "prerelease": true
+    },
+    "C-720 Ultra Zoom": {
+      "firmware_version": "0.1",
+      "core_version": null,
+      "core_sha256": null,
+      "firmware_sha256": "04d88f6096ce467b61d89e25786917f1384f3453a09a80343e401bd9fb6f4a87",
+      "trigger_sha256": "85a0d6c30bea8ef0161cce379e423587436153a2c5cd85b2a440c91e935a8967",
+      "prerelease": true,
+      "metadata": "versions/c720uz-fw-v0.1/release.json"
+    }
+  }
 }

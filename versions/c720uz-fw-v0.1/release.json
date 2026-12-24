@@ -1,0 +1,51 @@
+{
+  "camera": "Olympus CAMEDIA C-720 Ultra Zoom",
+  "firmware": "V0.1",
+  "core": null,
+  "core_sha256": null,
+  "stock_boot": "S0031000",
+  "stock_user": "E0031030",
+  "tag": "c720uz-fw-v0.1",
+  "date": "2026-12-24",
+  "prerelease": true,
+  "firmware_sha256": "04d88f6096ce467b61d89e25786917f1384f3453a09a80343e401bd9fb6f4a87",
+  "assets": [
+    {
+      "name": "E0031030.bin",
+      "sha256": "04d88f6096ce467b61d89e25786917f1384f3453a09a80343e401bd9fb6f4a87",
+      "bytes": 1769472
+    },
+    {
+      "name": "P1010010.JPG",
+      "sha256": "85a0d6c30bea8ef0161cce379e423587436153a2c5cd85b2a440c91e935a8967",
+      "bytes": 634744
+    }
+  ],
+  "user_code_bytes": 917504,
+  "user_data_bytes": 851968,
+  "raw": {
+    "width": 2016,
+    "height": 1500,
+    "bytes": 6048000,
+    "order": "little-endian",
+    "shift_right": 6,
+    "stored_bits": 10,
+    "paired_jpeg": false
+  },
+  "trigger": {
+    "marker": "EXSPARK7RAW1ONCE",
+    "offset": 13632,
+    "public_copy": "Serial field blanked. Unchanged pixel data. Tested with modeled playback."
+  },
+  "validation": {
+    "camera_captures": 3,
+    "checks_per_capture": 3024000,
+    "distinct_sample_codes": [
+      1015,
+      1013,
+      1008
+    ],
+    "offline_update_and_restore_blocks_each": 27,
+    "hardware_recovery_tested": false
+  }
+}

@@ -2,13 +2,28 @@
 
 # EXSpark
 
-Custom firmware to mod old Olympus cameras
+Custom firmware for the Olympus CAMEDIA **C-720 Ultra Zoom** and **C-2 / D-230**.
 
-### Olympus CAMEDIA C-2 / D-230
+## New camera · Olympus C-720 Ultra Zoom
+
+**EXSpark C-720UZ Firmware V0.1 enables 10-bit RAW.** Open the leaf picture in playback, look for **RAW ARMED** and take the next shot. The camera saves a 2,016 × 1,500 sensor mosaic to SmartMedia. Open the `.RAW` in [RAWSpark V0.3](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.3-b0015) for a native Bayer DNG.
+
+[**Get the C-720UZ firmware and leaf trigger**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.1) · [Installation and checksums](versions/c720uz-fw-v0.1/RELEASE-NOTES.md) · [Camera results and source](versions/c720uz-fw-v0.1/README.md)
+
+> [!IMPORTANT]
+> **Choose the release for your camera.** C-720UZ V0.1 has its own version sequence and runs without a Core. It targets BOOT 1.000 / USER 1.030 only. This experimental build replaces normal USB card browsing with diagnostic RAM reads. Use a card reader for files and connect the camera only to trusted computers.
+
+| Camera | Firmware | Core | RAW capture |
+| --- | --- | --- | --- |
+| **C-720 Ultra Zoom** | [**V0.1** prerelease](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.1) | None | One-shot 10-bit `.RAW` |
+| **C-2 / D-230** | [V3.1 stable](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.1-core-v1.1) | V1.1 | RAW + JPEG |
+| **C-2 / D-230** | [V3.2-RC2 prerelease](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-rc2-core-v1.2-rc2-b3) | V1.2-RC2-B3 | RAW + JPEG |
+
+## Olympus CAMEDIA C-2 / D-230
 
 **10-bit RAW · Manual Exposure · Manual Focus · Custom White Balance · Lua Scripting**
 
-## Latest releases
+### C-2 releases
 
 | Feature | 🟢 Stable | 🟠 RC2 prerelease |
 | :--- | :---: | :---: |
@@ -114,7 +129,7 @@ The C-2 already has three apertures and a lens that can focus closer than its pu
 
 *Screens rendered in emulation with Core V1.0 and V1.2-RC1.*
 
-## Getting started
+## Getting started with the C-2
 
 > **Compatibility** · Olympus C-2 / D-230, Global SR973 v973u-75 only. Back up SmartMedia and use reliable power. An interrupted update can leave the camera unusable. Normal stock rollback worked on a C-2 with an earlier release. USB recovery remains unverified.
 
@@ -203,13 +218,15 @@ Reset turns off White Paper, restores both inactive manual gains to 256 and clea
 
 ## RAWSpark
 
+**For the C-720UZ**, use [RAWSpark V0.3 Build 0015](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.3-b0015). Select the `.RAW` file for a native Bayer DNG. The following BIN instructions apply to the C-2.
+
 Open a completed `.BIN` in [RAWSpark for Windows](https://github.com/FamousMaslina/RAWSpark). The default export produces **Natural Color** and **Grayscale** DNGs. Use [Build 0011](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.2.5-b0011) for stable or [Build 0013](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.2.6-b0013) for RC1. For **RC2-B3**, use [RAWSpark V0.2.7 Build 0014](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.2.7-b0014).
 
 Native CMYG is experimental. Avoid opening it in darktable 5.6.2, which can crash on these files.
 
 **RC2-B3** uses EXR1 producer `C06DF66E`. Keep the original BIN and its JPEG. The JPEG shows the camera’s white balance. RAWSpark develops the sensor data independently. The [standalone extractor](versions/fw-v3.2-rc2-core-v1.2-rc2-b3/tools/raw.py) is also available.
 
-## Lua scripting
+## Lua scripting · C-2
 
 Add a battery reading or a live counter to the camera display. This example counts preview intervals in the middle slot on the right.
 
@@ -226,7 +243,7 @@ end
 
 [Prepare the matching LUA and LBC files](versions/fw-v3.0-core-v1.0/SCRIPTING.md#prepare-a-script), copy them to `SCRIPTS` and enable **Lua Scripting**. Select a script with **OK**. Press **OK** again to stop it. [Battery example](versions/fw-v3.1-core-v1.1/examples/SCRIPTS/BATTERY.LUA)
 
-## Under the hood
+## Under the hood · C-2
 
 Firmware loads the Core from SmartMedia. A compatible Core update can change the menus, tools and scripts without another firmware flash. [Core formats and loader compatibility](docs/CORE_FORMATS.md)
 
@@ -236,7 +253,7 @@ The loader requests **14,647 bytes** from the shared 30 KiB heap. A separate **5
 
 ## Research & development
 
-[EXS-Harness](https://github.com/FamousMaslina/EXS-Harness) runs Olympus SPARC firmware offline. It replays button presses, renders menus and tests memory allocation and card access. Camera trials then show what happens at the lens and sensor.
+[EXS-Harness](https://github.com/FamousMaslina/EXS-Harness) runs C-2 SPARC and C-720UZ ST20 firmware routines offline. It replays button presses, renders menus and tests memory allocation and card access. Camera trials then show what happens at the lens and sensor.
 
 The MF140 close-ups show how far the existing lens can travel. Current experiments include AF area visualisation and a [possible USB recovery mode](docs/USB_RECOVERY.md). Hardware recovery remains unproven.
 
@@ -246,9 +263,9 @@ The MF140 close-ups show how far the existing lens can travel. Current experimen
 - Measure extended shutter timing and investigate exposure bracketing.
 - Extend the Lua scripting engine and make Core and EXSAPI easier to reuse across cameras.
 
-### Next target · Olympus CAMEDIA C-720 Ultra Zoom
+### C-720UZ research
 
-The **C-720UZ** uses an ST20 processor, so its firmware requires a different approach from the SPARC-based C-2. The first hardware priority is to preserve the original firmware. Further work will identify which Core features can carry over and which display, button and storage routines need camera-specific support.
+The C-720UZ uses an ST20 processor. Its RAW capture uses the original shutter and media workers with two adjacent sensor buffers. Next steps include colour calibration and physical testing of the live shooting workspace. [See the V0.1 results](versions/c720uz-fw-v0.1/README.md).
 
 ### Potential EXSpark cameras
 
@@ -272,12 +289,14 @@ The **C-720UZ** uses an ST20 processor, so its firmware requires a different app
 
 </details>
 
-**Do not install C-2 firmware on any of these cameras.** Each model needs independent hardware checks and a compatible build. No port has been confirmed.
+**Do not install C-2 firmware on any of these cameras.** Each model needs independent hardware checks and a compatible build.
 
 ## Release history
 
+**C-720 Ultra Zoom** · 24 December 2026 · [Firmware V0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.1) · First camera release with one-shot RAW. No Core.
+
 <details>
-<summary><strong>Browse previous releases and compatible Core versions</strong></summary>
+<summary><strong>Browse C-2 releases and compatible Core versions</strong></summary>
 
 | Date | Firmware | Supported Core versions | Compatibility notes |
 | --- | --- | --- | --- |
@@ -300,7 +319,7 @@ The **C-720UZ** uses an ST20 processor, so its firmware requires a different app
 
 Created by [FamousMaslina](https://github.com/FamousMaslina) · Vibecoded with 6.3 Astra · [Project credits](CREDITS.md)
 
-EXSpark code and tools use [GPL-2.0-only](LICENSE) with the [Olympus firmware combination exception](LICENSE-EXCEPTION). Olympus firmware remains separate third-party material. See [NOTICE](NOTICE) and [COPYRIGHT](COPYRIGHT).
+EXSpark code and tools use [GPL-2.0-only](LICENSE) with the [C-2 firmware combination exception](LICENSE-EXCEPTION). Olympus firmware remains separate third-party material. See [NOTICE](NOTICE) and [COPYRIGHT](COPYRIGHT).
 
 <!-- cfh-qKEX86OWAAqMFGjA020KKmb94xQ3NqrH -->
 

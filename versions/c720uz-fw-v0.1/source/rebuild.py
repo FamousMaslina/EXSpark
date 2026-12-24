@@ -1,0 +1,123 @@
+"""Reproduce the exact EXSpark C-720UZ V0.1 USER update. No device I/O."""
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+import struct
+
+import asm
+from badge import badge
+from layout import STOCK
+
+HERE = Path(__file__).resolve().parent
+BASE = 0x40020000
+EXT = 0x400b0000
+LANES = (1, 3, 0, 2, 6, 4, 7, 5, 11, 10, 9, 8, 13, 14, 12, 15)
+INVERT = bytes(reversed(range(256)))
+META = json.loads((HERE.parent / "release.json").read_bytes())
+MAP = json.loads((HERE.parent / "patch-map.json").read_bytes())
+
+
+def require(ok, msg):
+    if not ok:
+        raise ValueError(msg)
+
+
+def digest(data):
+    return sha256(data).hexdigest()
+
+
+def transform(data, encode=False):
+    result = bytearray(data)
+    for i, j in enumerate(LANES):
+        dst, src = (j, i) if encode else (i, j)
+        result[16+dst:-16:16] = data[16+src:-16:16].translate(INVERT)
+    return bytes(result)
+
+
+def word_sum(data):
+    return sum(word for word, in struct.iter_unpack("<I", data)) & 0xffffffff
+
+
+def rebuild(data):
+    # With a release download, undo just the mapped spans in memory. Check
+    # the exact reconstructed base before using it as assembler input.
+    release_hash = META["firmware_sha256"]
+    stock_hash = MAP["original_e_sha256"]
+    require(len(data) == 0x1b0000 and digest(data) in (stock_hash, release_hash),
+            "Expected the original E0031030 or the V0.1 release, never a full NOR dump")
+    code = bytearray(transform(data[:0xe0000]))
+    tail = data[0xe0000:]
+    user_data = transform(tail)
+    require(not word_sum(code) and not word_sum(user_data), "Invalid USER sum")
+    require(digest(user_data) == MAP["user_data_decoded_sha256"], "Unexpected USER data")
+    spans = MAP["spans"]
+    used = set()
+    for p in spans:
+        i = int(p["decoded_offset"], 16)
+        j = i + p["size"]
+        require(BASE+i == int(p["address"], 16) and 16 <= i < j <= len(code)-12,
+                "Invalid coordinates")
+        require(not used.intersection(range(i, j)), "Overlapping patches")
+        used.update(range(i, j))
+        if digest(data) == release_hash:
+            require(digest(code[i:j]) == p["after_sha256"], "Unexpected release bytes")
+            original = (bytes.fromhex(p["original_fill"]) * (j-i) if "original_fill" in p
+                        else bytes.fromhex(p["before"]))
+            require(len(original) == j-i, "Invalid original span")
+            code[i:j] = original
+        require(digest(code[i:j]) == p["before_sha256"], "Unexpected original bytes")
+    require(digest(transform(code, True)+tail) == stock_hash, "Base identity mismatch")
+    original = bytes(code)
+    units = [(HERE/name).read_text(encoding="utf-8") for name in
+             ("usb.s", "partition.s", "playback.s", "raw.s")]
+    marker = META["trigger"]["marker"].encode("ascii")
+    units.append(".align 4\nmarker: .hex "+marker.hex()+"\nbitmap: .hex "+badge().hex())
+    extension, symbols, _ = asm.link(units, EXT, STOCK)
+    extension += b"EXSpark C720UZ FW V0.1 / no Core\0"
+    jumps = {"command","live_frame","live_stop","live_end","bayer","adjust",
+             "resolved","dynamic","playback","wait_event","driver"}
+    for p in spans:
+        addr, n, label = int(p["address"],16), p["size"], p["purpose"]
+        if label == "EXSpark":
+            require(addr == EXT, "Wrong extension address")
+            patch = extension
+        elif label == "USER sum":
+            require(addr == 0x400ffff0 and p == spans[-1], "Checksum must be last")
+            prev, = struct.unpack_from("<I", original, addr-BASE)
+            patch = struct.pack("<I", (prev-word_sum(code)) & 0xffffffff)
+        elif label == "64 B USER state":
+            patch = struct.pack("<I", 0x228+64)
+        elif label == "BSS end":
+            patch = struct.pack("<I", STOCK["state"]+64)
+        elif label == "isolate adjustment mode":
+            patch = asm.encode(12, -1)
+        else:
+            patch = asm.encode(0 if label in jumps else 9, symbols[label]-addr-n).rjust(n,b"\x20")
+        require(len(patch) == n and digest(patch) == p["after_sha256"], "Mismatch at "+p["address"])
+        code[addr-BASE:addr-BASE+n] = patch
+    require(not word_sum(code) and code[0xc0000:0xd0000] == original[0xc0000:0xd0000],
+            "Unexpected sum or modified reserved sector")
+    require(sum(a!=b for a,b in zip(code,original)) == MAP["changed_bytes"], "Unexpected diff")
+    result = transform(code, True) + tail
+    require(digest(result) == release_hash == MAP["modified_e_sha256"], "Wrong release hash")
+    return result
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("update", type=Path)
+    parser.add_argument("--trigger", type=Path, help="verify the exact public leaf JPEG")
+    parser.add_argument("--out", type=Path, help="optional new output file on the PC")
+    args = parser.parse_args()
+    image = rebuild(args.update.read_bytes())
+    if args.trigger:
+        jpg = args.trigger.read_bytes()
+        asset = next(a for a in META["assets"] if a["name"]=="P1010010.JPG")
+        require(len(jpg)==634744 and digest(jpg)==asset["sha256"], "Wrong leaf JPEG")
+        require(jpg[0x3540:0x3550]==b"EXSPARK7RAW1ONCE", "Missing trigger")
+        print("Leaf JPEG verified", digest(jpg))
+    if args.out:
+        with args.out.open("xb") as f:
+            f.write(image)
+    print("C-720UZ V0.1 verified", digest(image))

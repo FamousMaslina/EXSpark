@@ -1,5 +1,12 @@
 # Changelog
 
+## [C-720 Ultra Zoom Firmware V0.1](versions/c720uz-fw-v0.1/README.md) · Prerelease · 24 December 2026
+
+- EXSpark adds a second camera with independent firmware numbering. The C-720UZ runs V0.1 without a separate Core.
+- Open the [leaf trigger](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.1) in playback to arm the next shot. The camera writes a 6,048,000-byte RAW to SmartMedia.
+- Convert the full 10-bit mosaic in [RAWSpark V0.3](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.3-b0015).
+- Read the [compatibility and USB privacy warning](versions/c720uz-fw-v0.1/RELEASE-NOTES.md) before installation. The existing C-2 releases are unchanged.
+
 ## [Firmware V3.2-RC2 / Core V1.2-RC2-B3](versions/fw-v3.2-rc2-core-v1.2-rc2-b3/README.md) · Prerelease · 23 December 2026
 
 - Set white balance from paper, choose a preset or adjust gains and colour shifts in the new WB tab.

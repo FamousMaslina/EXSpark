@@ -35,3 +35,12 @@ Its stock-original-v973u-75.bin is the same Olympus stock package identified
 above. Raw stock instruction ranges in its offline evidence and retained Olympus
 bytes in the combined image remain Olympus material; the EXSpark license and
 exception do not grant rights to them. Core V0.1.1 is unchanged, SHA-256 eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29.
+
+Olympus CAMEDIA C-720 Ultra Zoom, EXSpark Firmware V0.1
+The E0031030.bin release asset combines EXSpark and Olympus USER 1.030.
+  Stock USER update SHA-256 e125e9d5d10f7fec39396c882787eb18630bf51b3e65dde72bbe645b60f58f3d
+  Combined update SHA-256 04d88f6096ce467b61d89e25786917f1384f3453a09a80343e401bd9fb6f4a87
+The release includes no BOOT image. The retained Olympus bytes in the
+update and patch map are third-party material. The existing C-2 exception
+is specific to the C-2. No additional rights to Olympus code are claimed.
+The supplied leaf JPEG is a separate playback trigger.
