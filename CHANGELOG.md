@@ -4,6 +4,7 @@
 
 - EXSpark adds a second camera with independent firmware numbering. The C-720UZ runs V0.1 without a separate Core.
 - Open the [leaf trigger](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.1) in playback to arm the next shot. The camera writes a 6,048,000-byte RAW to SmartMedia.
+- The leaf trigger worked on a physical C-720UZ. The resulting RAW converted to DNG with all 3,024,000 samples intact.
 - Convert the full 10-bit mosaic in [RAWSpark V0.3](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.3-b0015).
 - Read the [compatibility and USB privacy warning](versions/c720uz-fw-v0.1/RELEASE-NOTES.md) before installation. The existing C-2 releases are unchanged.
 
@@ -12,7 +13,7 @@
 - Set white balance from paper, choose a preset or adjust gains and colour shifts in the new WB tab.
 - Display the estimated autofocus check region during half-press.
 - Use [RAWSpark V0.2.7 Build 0014](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.2.7-b0014) for RC2-B3 RAW files.
-- White Paper worked on camera in B2. B3 adds Reset WB and the separate tab, verified offline.
+- White Paper worked on camera in B2. B3 adds Reset WB and the separate tab. Both builds were tested on a physical C-2.
 
 ## [Firmware V3.2-RC1 / Core V1.2-RC1](versions/fw-v3.2-rc1-core-v1.2-rc1/README.md) · Prerelease · 21 December 2026
 

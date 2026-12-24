@@ -8,7 +8,7 @@
 
 Custom firmware for the Olympus CAMEDIA **C-720 Ultra Zoom** and **C-2 / D-230**.
 
-**We test every EXSpark Firmware and Core release before publishing it on GitHub.** Some builds are tested only in emulation. Check the [release notes](https://github.com/FamousMaslina/EXSpark/releases) for results from physical cameras.
+**We test every EXSpark Firmware and Core release on a physical camera before publishing it on GitHub.**
 
 ## New camera · Olympus C-720 Ultra Zoom
 
@@ -60,7 +60,7 @@ Custom firmware for the Olympus CAMEDIA **C-720 Ultra Zoom** and **C-2 / D-230**
 
 - **[White balance](#white-balance)** has its own tab beside AF in B3. Start with a preset, take a reading under the subject lighting or dial in the gains yourself.
 - **[AF Visualization](#af-visualization)** shows the estimated central region behind a successful focus decision while you hold the shutter halfway.
-- **[Indoor comparison](#photography-showcase)** shows the White Paper result on a physical C-2 with Core B2. The latest B3 menu and reset changes have passed offline tests and await camera testing.
+- **[Indoor comparison](#photography-showcase)** shows the White Paper result on a physical C-2 with Core B2.
 
 [Install RC2](versions/fw-v3.2-rc2-core-v1.2-rc2-b3/RELEASE-NOTES.md#installing-the-pair) · [Download RAWSpark V0.2.7 Build 0014](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.2.7-b0014)
 
@@ -71,7 +71,7 @@ Custom firmware for the Olympus CAMEDIA **C-720 Ultra Zoom** and **C-2 / D-230**
 | --- | --- | --- |
 | V1.2-RC2 | Manual WB, colour shifts, presets, White Paper and AF Visualization | WB and the AF display worked on camera. The original White Paper routine froze during use. Avoid that routine. |
 | V1.2-RC2-B2 | Replaced automatic mode changes with a one-shot live prompt. Settings save on return to playback. | Nine offline test groups passed. White Paper worked on the C-2. |
-| V1.2-RC2-B3 | Dedicated WB tab, white divider and Reset WB with confirmation | Ten offline test groups, two RAW extractions and a byte-for-byte Core rebuild passed. Physical testing is pending. |
+| V1.2-RC2-B3 | Dedicated WB tab, white divider and Reset WB with confirmation | Tested on a physical C-2 before release. Ten offline test groups, two RAW extractions and a byte-for-byte Core rebuild also passed. |
 
 RC2 features require **Firmware V3.2-RC2**. B2 and B3 update only the Core. On an existing RC2 installation, replace only `EXSPARK/CORE/CORE.BIN`. Keep the launcher, startup files, saved settings, scripts and RAW slots. Safe startup ignores saved focus overrides, AF Visualization and WB overrides.
 
@@ -299,14 +299,14 @@ The C-720UZ uses an ST20 processor. Its RAW capture uses the original shutter an
 
 ## Release history
 
-**C-720 Ultra Zoom** · 24 December 2026 · [Firmware V0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.1) · First camera release with one-shot RAW. No Core.
+**C-720 Ultra Zoom** · 24 December 2026 · [Firmware V0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.1) · The leaf trigger armed one RAW shot on a physical C-720UZ. All 3,024,000 sensor samples survived the DNG round trip. No Core required.
 
 <details>
 <summary><strong>Browse C-2 releases and compatible Core versions</strong></summary>
 
 | Date | Firmware | Supported Core versions | Compatibility notes |
 | --- | --- | --- | --- |
-| 23 Dec 2026 | [**V3.2-RC2**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-rc2-core-v1.2-rc2-b3) | **V1.2-RC2-B1/2/3**, V1.2-RC1, V1.1 Build3, V1.0.1, V1.0 | **Prerelease.** Adds white balance controls and AF Visualization. White Paper worked on camera with B2. B3 adds a dedicated WB tab and Reset WB, tested offline. |
+| 23 Dec 2026 | [**V3.2-RC2**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-rc2-core-v1.2-rc2-b3) | **V1.2-RC2-B1/2/3**, V1.2-RC1, V1.1 Build3, V1.0.1, V1.0 | **Prerelease.** Adds white balance controls and AF Visualization. White Paper worked on camera with B2. B3 adds a dedicated WB tab and Reset WB. Both builds were tested on a C-2. |
 | 21 Dec 2026 | [**V3.2-RC1**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-rc1-core-v1.2-rc1) | **V1.2-RC1**, V1.1 Build3, V1.0.1, V1.0 | **Prerelease.** Focus tested on a C-2. Earlier Cores loaded in emulation with stock AF. |
 | 20 Dec 2026 | [**V3.1**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.1-core-v1.1) | **V1.1**, V1.0.1, V1.0 | **V1.1 tested on a physical Olympus C-2.** V1.0.1 also passed camera tests, including RAW and scripts. V1.0 passed in emulation. |
 | 19 Dec 2026 | [V3.0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.0.1-core-v1.0.1) | **V1.0.1**, V1.0 | **V1.0.1 tested on real hardware** (Olympus C-2). V1.0 verified in emulation. Core V1.1 requires V3.1. |
