@@ -9,7 +9,7 @@
 Custom firmware for the Olympus CAMEDIA **C-720 Ultra Zoom** and **C-2 / D-230**.
 
 **Every EXSpark Firmware and Core release are tested on a physical camera before publishing it on GitHub.**
-
+As of 24 December 2026, FW V3.1/Core V1.1 and FW V3.2-RC2/Core V1.2-RC2 for the Olympus C-2 were tested on a physical camera. FW V0.1 for the Olympus C-720 UZ was also physically tested on a camera
 ## New camera · Olympus C-720 Ultra Zoom
 
 **EXSpark C-720UZ Firmware V0.1 enables 10-bit RAW.** Open the leaf picture in playback, look for **RAW ARMED** and take the next shot. The camera saves a 2,016 × 1,500 sensor mosaic to SmartMedia. Open the `.RAW` in [RAWSpark V0.3](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.3-b0015) for a native Bayer DNG.
