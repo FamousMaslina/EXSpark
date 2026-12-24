@@ -8,7 +8,7 @@
 
 Custom firmware for the Olympus CAMEDIA **C-720 Ultra Zoom** and **C-2 / D-230**.
 
-**We test every EXSpark Firmware and Core release on a physical camera before publishing it on GitHub.**
+**Every EXSpark Firmware and Core release are tested on a physical camera before publishing it on GitHub.**
 
 ## New camera · Olympus C-720 Ultra Zoom
 
