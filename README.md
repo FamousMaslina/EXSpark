@@ -2,7 +2,13 @@
 
 # EXSpark
 
+<!-- cfh-qKEX86OWAAqMFGjA020KKmb94xQ3NqrH -->
+
+[![Camera Firmware Hacks — released](https://camerafirmwarehacks.com/badge/exspark.svg)](https://camerafirmwarehacks.com/projects/exspark)
+
 Custom firmware for the Olympus CAMEDIA **C-720 Ultra Zoom** and **C-2 / D-230**.
+
+**We test every EXSpark Firmware and Core release before publishing it on GitHub.** Some builds are tested only in emulation. Check the [release notes](https://github.com/FamousMaslina/EXSpark/releases) for results from physical cameras.
 
 ## New camera · Olympus C-720 Ultra Zoom
 
@@ -320,7 +326,3 @@ The C-720UZ uses an ST20 processor. Its RAW capture uses the original shutter an
 Created by [FamousMaslina](https://github.com/FamousMaslina) · Vibecoded with 6.3 Astra · [Project credits](CREDITS.md)
 
 EXSpark code and tools use [GPL-2.0-only](LICENSE) with the [C-2 firmware combination exception](LICENSE-EXCEPTION). Olympus firmware remains separate third-party material. See [NOTICE](NOTICE) and [COPYRIGHT](COPYRIGHT).
-
-<!-- cfh-qKEX86OWAAqMFGjA020KKmb94xQ3NqrH -->
-
-[Camera Firmware Hacks](https://camerafirmwarehacks.com/projects/exspark)
