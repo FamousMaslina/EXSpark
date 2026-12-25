@@ -5,6 +5,9 @@ original artifacts and labels; canonical mappings appear in current documentatio
 
 | Package | Firmware / Core | Status |
 | --- | --- | --- |
+| [Shared Core, film recipes and manual controls](core-v1.3/README.md) | C-2 V3.2 / Core V1.3 | Camera tested |
+| [Live EXSGUI and RAW toggle](core-v1.3/README.md) | C-720UZ V0.2 / Core V1.3 | Camera tested |
+| [One-shot RAW](c720uz-fw-v0.1/README.md) | C-720UZ V0.1 / no Core | Prerelease |
 | [Custom white balance and AF Visualization](fw-v3.2-rc2-core-v1.2-rc2-b3/README.md) | V3.2-RC2 / V1.2-RC2-B3 | Prerelease · B3 verified offline |
 | [Manual focus and experimental AF](fw-v3.2-rc1-core-v1.2-rc1/README.md) | V3.2-RC1 / V1.2-RC1 | Prerelease tested on the Olympus C-2 |
 | [10-bit CMYG RAW and Exposure OSD](fw-v2.2-build1-core-v0.8/README.md) | V2.2 Build 1 / V0.8 | Camera tested on the Olympus C-2, RAW and JPEG verified |

@@ -1,0 +1,29 @@
+{
+  "firmware": "9739dbc9fe71e62c202635e3451035d44008d0a7ea2236fa67d4cb1ffe36b02a",
+  "core": "7bb8a15043e6a8047b944db8c8883dc269ae08b22292dabc220859294ea0994b",
+  "hardware": false,
+  "tabs": [
+    "FEATURES",
+    "DISPLAY",
+    "STATUS",
+    "HELP"
+  ],
+  "rows": 20,
+  "services": 263,
+  "reduced_masks": [
+    261,
+    262
+  ],
+  "optional_page_hidden": true,
+  "cursor_recall": true,
+  "theme": true,
+  "wrap": true,
+  "display_requests": 0,
+  "large_layout_bytes": 1338,
+  "large_layout_rows": 32,
+  "fragmentation": [
+    12,
+    16
+  ],
+  "scope": "EXC5 GUI tests using the C1 guest, native mapper and synthetic media."
+}

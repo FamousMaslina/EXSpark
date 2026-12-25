@@ -1,0 +1,10 @@
+/* EXSpark hardware abstraction layer V1.1 */
+#pragma once
+#include "hal.h"
+extern unsigned raw_get(void);
+extern unsigned raw_set(unsigned);
+static inline unsigned hal_model(void){return HAL_C720;}
+const volatile unsigned exs_services=HAL_C720_SERVICES;
+static inline unsigned hal_caps(void){return exs_services;}
+static inline unsigned hal_raw(void){return raw_get();}
+static inline int hal_toggle_raw(void){return raw_set(!hal_raw());}

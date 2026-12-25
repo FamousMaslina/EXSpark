@@ -1,12 +1,14 @@
-# EXSpark CORE.BIN formats 0–4
+# EXSpark CORE.BIN formats 0–5
 
-**Developer guide · Olympus C-2 / SR973 Global v973u-75**
+**[Format 5 · EXC5](../versions/core-v1.3/FORMAT.md)** is used by C-2 V3.2 and C-720UZ V0.2. Check for the four-byte EXC5 signature first. Its directory and section checksums replace the file-level header below. The SPBE section retains the native format 4 bank layout.
+
+**Historical developer guide · Olympus C-2 / SR973 Global v973u-75**
 
 A Core format tells the firmware **how to load the program** in `EXSPARK/CORE/CORE.BIN`. The Core version tells you **which release you have**. For example, public Core V1.1 uses format 4, runs on Firmware V3.1, and still uses loader ABI 1. Its on-camera label is `V1.1-BUILD3`.
 
-[Firmware and Core compatibility](../README.md#firmware-and-core-compatibility) · [Identify a file](#identify-a-core) · [Released builds](#released-builds) · [Header layout](#shared-80-byte-header)
+[Firmware and Core compatibility](../README.md#latest-releases) · [Identify a file](#identify-a-core) · [Released builds](#released-builds) · [Header layout](#shared-80-byte-header)
 
-## The five formats at a glance
+## Historical formats 0–4 at a glance
 
 | Format | How it works | Example Core | What changed |
 | ---: | --- | --- | --- |
@@ -33,6 +35,8 @@ The first two loaders kept the whole program in the shared camera heap. Format 2
 An image is the program code and data loaded together. The example file sizes also include the header and any directory, address records or helper identifier.
 
 ## Identify a Core
+
+Check for the EXC5 signature first. On format 5 files, use the [Core V1.3 inspector](../versions/core-v1.3/tools/bundle.py) instead of the legacy offsets below.
 
 Read the four bytes at **file offset 76** (hex `0x4C`) as one unsigned big-endian number. For example, `00 00 00 04` means format 4. Check the first eight bytes for `EXSPK1` followed by two zero bytes. The `1` in the magic does not select the format.
 
@@ -69,7 +73,7 @@ For the public V1.1 release, the first line reads `Format 4   ABI 1   39,588 byt
 
 ### Which firmware can load it?
 
-The table describes the loader's file reader. Use the [compatibility chart](../README.md#firmware-and-core-compatibility) to choose an actual pair. Two files can share a format while requiring different firmware services.
+The table describes the loader's file reader. Use the [compatibility chart](../README.md#latest-releases) to choose an actual pair. Two files can share a format while requiring different firmware services.
 
 | Firmware | Formats its reader handles | Important limit |
 | --- | --- | --- |

@@ -1,5 +1,13 @@
 # Changelog
 
+## [Core V1.3 · C-2 V3.2 · C-720 Ultra Zoom V0.2](versions/core-v1.3/README.md) · 25 December 2026
+
+- Both cameras use one EXC5 card file. HAL V1.1 exposes model-specific services.
+- C-2 V3.2 adds manual focus, experimental AF choices and visualisation, custom WB and experimental FILM recipes to the stable line.
+- C-720UZ V0.2 adds a live four-tab menu and a remappable rear Flash gesture. RAW remains enabled across shots until disabled or restarted.
+- The [Windows USB monitor](tools/c720uz-usb/README.md) reads status and Flash contacts and supports rolling captures on C-720UZ V0.2.
+- Release labels correspond to the camera-tested V3.2-RC4, V0.2-RC1 and V1.3-RC1 binaries. No reinstall is needed for those exact builds.
+
 ## [C-720 Ultra Zoom Firmware V0.1](versions/c720uz-fw-v0.1/README.md) · Prerelease · 24 December 2026
 
 - EXSpark adds a second camera with independent firmware numbering. The C-720UZ runs V0.1 without a separate Core.

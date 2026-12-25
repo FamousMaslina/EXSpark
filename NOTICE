@@ -44,3 +44,14 @@ The release includes no BOOT image. The retained Olympus bytes in the
 update and patch map are third-party material. The existing C-2 exception
 is specific to the C-2. No additional rights to Olympus code are claimed.
 The supplied leaf JPEG is a separate playback trigger.
+
+25 December 2026. EXSpark Core V1.3 and camera firmware
+The combined C-2 Global v973u-75 V3.2 image at
+versions/core-v1.3/Firmware/firmware.bin has SHA-256
+e77281340d86c57d12a71465651cd251d38c39b088d4bdfd9d971f6aa1823322.
+The C-720UZ V0.2 E0031030.bin release asset has SHA-256
+9739dbc9fe71e62c202635e3451035d44008d0a7ea2236fa67d4cb1ffe36b02a.
+The C-720UZ USER baseline is unchanged from the V0.1 entry above.
+Olympus portions of these updates and patch maps remain third-party material.
+The repository combination exception covers the specified C-2 firmware only.
+The shared EXSpark Core and the Windows USB client are distributed separately.

@@ -1,0 +1,11 @@
+{
+  "version": "V1.1",
+  "interface": "0x0101",
+  "files": {
+    "c2.h": "343a7e79bb2969edb4398a93ca033533146475b35e458003bbe43c90fc730783",
+    "c720.h": "1ab2a82a4965870af61c114bdd14d48d7a58356434a8b7fc4fbcc275e2461516",
+    "c720_osd.h": "b239305f470cc3fe3b17e95f562fc559c3b2be8744e0285ed46f87351c60b45c",
+    "c720_storage.h": "c9023882985f8b6ec26693ea39186c8d9cbe7386fd4a1a7790f10075c33ead77",
+    "hal.h": "6e7f93e91ae138a765ab7ff1348ca8cdddfbdbd6106cc9cb1129b316cebc6673"
+  }
+}

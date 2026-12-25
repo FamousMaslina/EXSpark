@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "firmware": "e77281340d86c57d12a71465651cd251d38c39b088d4bdfd9d971f6aa1823322",
+  "core": "7bb8a15043e6a8047b944db8c8883dc269ae08b22292dabc220859294ea0994b",
+  "harness": "EXS-Harness Full 3.6 NativeBlocks",
+  "offline": true,
+  "cases": [
+    {
+      "withheld": 0,
+      "right": [
+        3,
+        4,
+        5,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "withheld": 8,
+      "right": [
+        4,
+        5,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "withheld": 16,
+      "right": [
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "withheld": 32,
+      "right": [
+        3,
+        4,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "withheld": 64,
+      "right": [
+        3,
+        4,
+        5,
+        2,
+        0
+      ]
+    },
+    {
+      "withheld": 120,
+      "right": [
+        2,
+        0
+      ]
+    }
+  ],
+  "scope": "Run the exact guest with service bits withheld in the simulated ROM."
+}

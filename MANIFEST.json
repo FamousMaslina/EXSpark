@@ -1,6 +1,6 @@
 {
   "project": "EXSpark",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "creator": "FamousMaslina",
   "license": "GPL-2.0-only with the additional permission in LICENSE-EXCEPTION; Olympus material excluded",
   "files": {
@@ -13,8 +13,8 @@
       "sha256": "7da08ccebcb8ce66ca42fb2d530906a9900bcf33111038740e233c2d622bd593"
     },
     "CHANGELOG.md": {
-      "bytes": 8733,
-      "sha256": "46ed95cabc813db74c2bd8e93484b7cf95c3c7654166c08f1c027e5e910c69a8"
+      "bytes": 9464,
+      "sha256": "502cd93bcf8c4824113f396fcc512991daa047fe5aaeb33de22f4c49bb2266ed"
     },
     "CONTRIBUTING.md": {
       "bytes": 884,
@@ -37,12 +37,12 @@
       "sha256": "6651c71007d024cbc662e9d9e01ffba3c2012ace93f88e18cd49380581879c3a"
     },
     "NOTICE": {
-      "bytes": 2662,
-      "sha256": "b1b1d7e62ac67580b564d1b65db8575481771fb44afcd8945fc877b0d3a567ef"
+      "bytes": 3307,
+      "sha256": "087ef540a887758dfd1bef4a1643ffe3a44ccfb6ade144ca25ed217313b96ec9"
     },
     "README.md": {
-      "bytes": 23116,
-      "sha256": "2114026f4e038924fe219ea788726919b6ba1cd01e406c566b4fa020ef63ac2a"
+      "bytes": 18991,
+      "sha256": "4222357561f85811c23af69225be6ed70791e31cd8e1852159006f5b462d71fd"
     },
     "assets/exspark-wordmark.png": {
       "bytes": 433646,
@@ -205,8 +205,8 @@
       "sha256": "8dade8625644dd1eeb1bd3806da3b24b7f689bcb84e363489b8e7c8e3d87a1f5"
     },
     "versions/README.md": {
-      "bytes": 1196,
-      "sha256": "8262d97d6fd13fd84b1143c383e237f59efb2c01c6c4048348efa8d4203b2f52"
+      "bytes": 1488,
+      "sha256": "8aedb9d92eab8f91fd85c03b1851c07d1b84e794f97e8be7d6217f8b4d3c0b2d"
     },
     "versions/fw-v1.3.1/COPYRIGHT": {
       "bytes": 719,
@@ -4557,8 +4557,8 @@
       "sha256": "f8575afe3aa8ec2e51b3f720d7f61a17a6c6755858573617c12633e84a9a9c81"
     },
     "docs/CORE_FORMATS.md": {
-      "bytes": 20550,
-      "sha256": "72d1b27a54d02ae3d4aec83e5191795c248478d8c7e160ac2c7d0af3fa5018c8"
+      "bytes": 20971,
+      "sha256": "7b9ada73cb8f859f063e0cbd88f7866772673d9c14b69444f593602b25dfb8d1"
     },
     "versions/fw-v3.2-rc1-core-v1.2-rc1/COPYRIGHT": {
       "bytes": 733,
@@ -5515,31 +5515,606 @@
     "versions/c720uz-fw-v0.1/source/usb.s": {
       "bytes": 3849,
       "sha256": "61977d1e9286b470664a8b907d0a4b897e78d6741a8f6a191e91bb2723bec592"
+    },
+    "tools/c720uz-usb/.gitignore": {
+      "bytes": 22,
+      "sha256": "d56537a93a9565b3322aa9bc821c9cc30a16303467032cade13b069e394cfddc"
+    },
+    "tools/c720uz-usb/README.md": {
+      "bytes": 5568,
+      "sha256": "f486a8517f7b5e9ede7fa5e22be5aa42ec4904dab02481b34051a559d83c06eb"
+    },
+    "tools/c720uz-usb/camera_usb.py": {
+      "bytes": 5854,
+      "sha256": "a4be7871b4ca136d2f6e1f5757d60bce9db3b30f14f21caa5f7246dc612bb448"
+    },
+    "tools/c720uz-usb/monitor.py": {
+      "bytes": 13344,
+      "sha256": "8bda0a59d842b991ea184563177bac7237a9bf441790afee3a895b76e5621444"
+    },
+    "tools/c720uz-usb/test_monitor.py": {
+      "bytes": 3480,
+      "sha256": "f32eb31191b10e569e9c44f3bd6b1f7b829d13e1bbf2d80dc7054f9c2860af5e"
+    },
+    "versions/core-v1.3/CHROME64.FLM": {
+      "bytes": 67,
+      "sha256": "f1c203bd4c67f5041db7b3844ca5fd779416580fdf84e3444658bd84cd4a1554"
+    },
+    "versions/core-v1.3/FORMAT.md": {
+      "bytes": 7978,
+      "sha256": "4c8acf3cb89eac265dcac63fe8141df9b89adc139a0fb56e48c413fda5dc70c1"
+    },
+    "versions/core-v1.3/Firmware/firmware.bin": {
+      "bytes": 950156,
+      "sha256": "e77281340d86c57d12a71465651cd251d38c39b088d4bdfd9d971f6aa1823322"
+    },
+    "versions/core-v1.3/INSTALL.md": {
+      "bytes": 5908,
+      "sha256": "30a9833f7d55fecb129270b3cc22c2fe7a01ddec81bccf37ae3421d13f167b47"
+    },
+    "versions/core-v1.3/MANIFEST.json": {
+      "bytes": 20700,
+      "sha256": "7c69ace175a5e6883ff0f4512d01c474ad5efd444bfacee157693f8f9371c7ae"
+    },
+    "versions/core-v1.3/MEMORY.md": {
+      "bytes": 4714,
+      "sha256": "924e2059557cad5ad0ecd247ea04193d511a8ed30a40bf262699ce3dcfb5b281"
+    },
+    "versions/core-v1.3/README.md": {
+      "bytes": 5795,
+      "sha256": "1004ab6ddbbb42fd6594efa7e859d9544a3409ff59d5ba1923dfb9e9fa8b0960"
+    },
+    "versions/core-v1.3/RELEASE-NOTES.md": {
+      "bytes": 2386,
+      "sha256": "13ca673dc2ad771628f2a9d741c4c97ee34b1457000be77dba6ebb29b3396e84"
+    },
+    "versions/core-v1.3/c720uz/RELEASE-NOTES.md": {
+      "bytes": 2906,
+      "sha256": "563ea8413e7dc8a20c03a03804ade72054bbcd5f69e5a91b12d857a715bca4ae"
+    },
+    "versions/core-v1.3/c720uz/patch-map.json": {
+      "bytes": 11668,
+      "sha256": "ec820e76bfb218682c9ed36492246cf636edbb98860576641dda407af1f0b449"
+    },
+    "versions/core-v1.3/c720uz/release.json": {
+      "bytes": 1530,
+      "sha256": "c1e778905cc026746375b93f2d9f7f2808bea7b87e4383d313b786a07c2430c2"
+    },
+    "versions/core-v1.3/c720uz/source/asm.py": {
+      "bytes": 5395,
+      "sha256": "c557f1b302aa2c01754cf2dcb88309e2eabb5f0b67996cc006b02d6b566bf89b"
+    },
+    "versions/core-v1.3/c720uz/source/backend.py": {
+      "bytes": 18341,
+      "sha256": "637f8a3d8fa0f47840e1d1e42d4bc65bddd165d228d69964e34e1eb26022ddf7"
+    },
+    "versions/core-v1.3/c720uz/source/badge.py": {
+      "bytes": 708,
+      "sha256": "06ce7accc05f5700fda11a94847bcc1f7d1207724795c52b5893a120e4eb98a2"
+    },
+    "versions/core-v1.3/c720uz/source/buttons.s": {
+      "bytes": 4377,
+      "sha256": "724b8de9ff8c83ea1c062e9768caaa0849b55d07b9a28a0d33e7e37458600f80"
+    },
+    "versions/core-v1.3/c720uz/source/common.py": {
+      "bytes": 736,
+      "sha256": "5a442183b78f81cd8f0a320b785f6e170a81238a56322e7eab34114def209867"
+    },
+    "versions/core-v1.3/c720uz/source/frontend.py": {
+      "bytes": 3926,
+      "sha256": "f0d82917a4b7b3903747af0f3ed1065c71ad2d39fd5758049c453738bf38691e"
+    },
+    "versions/core-v1.3/c720uz/source/layout.py": {
+      "bytes": 1916,
+      "sha256": "d9b643504bf7f56267efafe1f9bc2e698db158c1cf7eb39f227befc2bf1fe2d3"
+    },
+    "versions/core-v1.3/c720uz/source/partition.s": {
+      "bytes": 3991,
+      "sha256": "0cc0155ed3640e75fd138efc002e1eb507176ce697c6a63803d29fcba52bb857"
+    },
+    "versions/core-v1.3/c720uz/source/playback.s": {
+      "bytes": 3004,
+      "sha256": "65cc8ab8d7de235d1e96002d6f66f67ca1195fa001cc2ac4ed6b4435fb77e647"
+    },
+    "versions/core-v1.3/c720uz/source/present.s": {
+      "bytes": 1981,
+      "sha256": "488f040285f57946bcc2a119a9683e8892c08af1bf61756d9850706113f24cef"
+    },
+    "versions/core-v1.3/c720uz/source/raw.s": {
+      "bytes": 7711,
+      "sha256": "332c422dc63b8682167c6daf6f6bd364018fb6fdc0f95d2f4d65619d2ff9f49c"
+    },
+    "versions/core-v1.3/c720uz/source/rebuild.py": {
+      "bytes": 5847,
+      "sha256": "5f132436ccdf07b6bf469f630ddd7ed8aa1e61b375e04ec7c86f568343b73fe5"
+    },
+    "versions/core-v1.3/c720uz/source/runtime.c": {
+      "bytes": 14324,
+      "sha256": "bcb1b9e07d9a0106aabeb766ab088c3ab2e9e70cf71d82183739c6153da27b71"
+    },
+    "versions/core-v1.3/c720uz/source/usb.s": {
+      "bytes": 3849,
+      "sha256": "61977d1e9286b470664a8b907d0a4b897e78d6741a8f6a191e91bb2723bec592"
+    },
+    "versions/core-v1.3/card/EXSPARK/CORE/CORE.BIN": {
+      "bytes": 56696,
+      "sha256": "7bb8a15043e6a8047b944db8c8883dc269ae08b22292dabc220859294ea0994b"
+    },
+    "versions/core-v1.3/card/EXSPARK/FILM/CHROME64.FLM": {
+      "bytes": 67,
+      "sha256": "f1c203bd4c67f5041db7b3844ca5fd779416580fdf84e3444658bd84cd4a1554"
+    },
+    "versions/core-v1.3/evidence/banks.json": {
+      "bytes": 14318,
+      "sha256": "e17a1b1432a3450201992f7901694a2221443090f3acfb0a56803c125c40cacd"
+    },
+    "versions/core-v1.3/evidence/c2-regression.json": {
+      "bytes": 476,
+      "sha256": "408aebfa019b2105d9063cd6f55a88de1f949f68ee82dfda4e6e9830155bb6fd"
+    },
+    "versions/core-v1.3/evidence/capabilities.json": {
+      "bytes": 1004,
+      "sha256": "0fc25129b602b8d4a9b5dd9c0974f91f90521c754f0e884e1c8f84eaf9d4d7d0"
+    },
+    "versions/core-v1.3/evidence/gui.json": {
+      "bytes": 630,
+      "sha256": "3024cf30fe0a08dac9621ccee65b7400851559b0a0c5c9279f26911cdd2007d9"
+    },
+    "versions/core-v1.3/optional-defaults/C7200.CFG": {
+      "bytes": 512,
+      "sha256": "bb12e0c282326a1fe88fa2ca5bb0d53aafb177e15fd0659a282521bbe443e137"
+    },
+    "versions/core-v1.3/optional-defaults/C7201.CFG": {
+      "bytes": 512,
+      "sha256": "38c8ac084b07941f813e527104cbff3c64401e99d96c78cc86238a22fe6d4816"
+    },
+    "versions/core-v1.3/patch-map.json": {
+      "bytes": 64580,
+      "sha256": "7763a0c34e149b00d66641167a1eb5427ec569eb2b4dffcdfee81328e8fefa0a"
+    },
+    "versions/core-v1.3/release.json": {
+      "bytes": 1253,
+      "sha256": "e20b45344c370bb1ca006ba209442806b71eb0f825be6616f74d0670b26a272a"
+    },
+    "versions/core-v1.3/screens/c2-af.png": {
+      "bytes": 21882,
+      "sha256": "3d8e557a7028c331eebe5b6f1060cab25bf6384a154d7035ac24e97ac9db8626"
+    },
+    "versions/core-v1.3/screens/c2-features.png": {
+      "bytes": 20435,
+      "sha256": "6b1bc077c23d5799ca175f24f8fd025e70bb620de03425cd50c7091a6f9b4993"
+    },
+    "versions/core-v1.3/screens/c2-film.png": {
+      "bytes": 20398,
+      "sha256": "9a2ebc2ffa0144add2d35e6842c6c294be41c7baeb654209f9386bf051181161"
+    },
+    "versions/core-v1.3/screens/c2-set-wb.png": {
+      "bytes": 1119,
+      "sha256": "8896507a494001f14c09b9fd8679f9785aaa6d12ec940aa1212db04334f88980"
+    },
+    "versions/core-v1.3/screens/c720-display.png": {
+      "bytes": 1157,
+      "sha256": "341ec44fffbb5b076d683632f485d11608f749979f5c4cbdf94e8a4cdf2098f2"
+    },
+    "versions/core-v1.3/screens/c720-features.png": {
+      "bytes": 1136,
+      "sha256": "f26f60ba23dbc36bc148d9a12fc07cd1c92fc7628c481a8af91681203840d279"
+    },
+    "versions/core-v1.3/screens/c720-help.png": {
+      "bytes": 1103,
+      "sha256": "5be9bb3df65e6289a59d30da5653ab5c51203194e81508436d818bede37ee81b"
+    },
+    "versions/core-v1.3/screens/c720-status.png": {
+      "bytes": 1262,
+      "sha256": "53e384ef22b124fc9dbf05c6541c485d75bd84b7e7aaf956c39c469dd5e1cc31"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/build_core.py": {
+      "bytes": 4112,
+      "sha256": "8bd3a87b4f75a2f8f481945204b97315209b019e2f290890c422362cb5120cbf"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/core.c": {
+      "bytes": 21008,
+      "sha256": "d489d3cd8c8ccadb43649d466850d19b50cb8fef6e3dc4733107be8c625ca99a"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/core.ld": {
+      "bytes": 1961,
+      "sha256": "1e724034a3d7fdfd8ed8ba7edaa5fdc7d81d14e900b83b1331deb1bd1117eae8"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/exposure.c": {
+      "bytes": 2950,
+      "sha256": "4974b6a8d377c3e5bed50796a2c75d5d8d5a5f9cc3b27af07210ccdd6514d158"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/exposure.h": {
+      "bytes": 358,
+      "sha256": "998ad7f97a1820bdc45ca1a6271326782ef8add514c06273f43868d9f88e8d08"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/layout.c": {
+      "bytes": 2114,
+      "sha256": "d61491c24ac2f31d04421cf848d02976e996782198b5f1713dccfef30e99a0d8"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/library.c": {
+      "bytes": 8213,
+      "sha256": "54816bfb5637a0dd5fc3c75974e2a6faec2c85ae29104e2c850d9e97178190ab"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/lua.c": {
+      "bytes": 5981,
+      "sha256": "08eb48da4c732d92de936d89996c008862a4e3c1b64e79b162de2657c009978c"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/make_font.py": {
+      "bytes": 1447,
+      "sha256": "30aca3529a4a4b9b056b85a14689266a5a25db7469546c9069a77f536af512e4"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/memory.c": {
+      "bytes": 314,
+      "sha256": "163bb27007a9307df4638accf1933f9fd0c0d70b6bde7cacf74326527dd9a2a0"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/monitor.c": {
+      "bytes": 4039,
+      "sha256": "7ef15a5ac9de03bf30e8dec4deb0a5731d2500083b5400aa277c395cfb8d6bd7"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/osd_memory.c": {
+      "bytes": 2595,
+      "sha256": "88ae419edd60d8a890523f03cc9304c02b64a4d7c38ac3dc8d4265eb10d0a23a"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/osd_memory.h": {
+      "bytes": 969,
+      "sha256": "c8308b86c88d1803d1fbc9343c13c401c60a15081a3ad630527b9c55eecdada8"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/paint.c": {
+      "bytes": 1658,
+      "sha256": "cbee782cdb360a084bbabf0c9aad8c4d5b67fc2fbe4e9dac5031a3f3a42c7284"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/prepare_card.py": {
+      "bytes": 14286,
+      "sha256": "06a12257fd56ecbf9de4723b5e589203cb6ac0ea7bb6a61f586975ce20f91dae"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/raw.c": {
+      "bytes": 13529,
+      "sha256": "0599c3c278f23455e8e559c396614c80d5b0522972351106193490782511f19d"
+    },
+    "versions/core-v1.3/source/core-v1.0.1/raw.h": {
+      "bytes": 3384,
+      "sha256": "451a56c14e89f6fa9a8cea39a535ac2bf585c18f6be7cdb8e00070917bd71ae4"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/allocator.c": {
+      "bytes": 3770,
+      "sha256": "6b1bd6a8589f9cffc1f5d2cbe6f66889b6682414426393557237dee1332651fa"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/apps.c": {
+      "bytes": 5423,
+      "sha256": "0660654087115844161350348ab98bee579f2dd0467b52a4ae0de8e91b9fdd18"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/bank.ld": {
+      "bytes": 335,
+      "sha256": "7a3ccb3070ce8cf4b94e9604e61dd9abc85f82b9f88257f6aa1f6341632876a4"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/build_core.py": {
+      "bytes": 6766,
+      "sha256": "4b7f730b49afc3cc8cecf1fcb1309020668bb12248de0d0829def76688815db3"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/bundle.py": {
+      "bytes": 5052,
+      "sha256": "c79d445b289281ea5c3ea2daa067ed9ffac5bbd26b81c7ff6b83f76438d7b836"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/capture.h": {
+      "bytes": 1691,
+      "sha256": "eb28ec92a1c7f7638b87386346c38129ec5e378248dafc2e4efba9424e512134"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/color.c": {
+      "bytes": 7230,
+      "sha256": "b1890fdb48339136d316043e648ae58d9406e9cbee5735d929f16c7480c33e08"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/core.c": {
+      "bytes": 17779,
+      "sha256": "ddf37307952eb937fb49d97602ff739244569637945d1cbabcbf44c2a5ca9ffb"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/events.c": {
+      "bytes": 6530,
+      "sha256": "d4f05a010f01922c09b25c362d5f1559992b6a80166158860d4ce1d01336f42c"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/examples/FILM/CHROME64.FLM": {
+      "bytes": 67,
+      "sha256": "f1c203bd4c67f5041db7b3844ca5fd779416580fdf84e3444658bd84cd4a1554"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/examples/panel.c": {
+      "bytes": 1644,
+      "sha256": "e58c0caea4824e48233b0b7174b056db5dd72f9e5f97e8b2d22f403bab16cd09"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/examples/sequence.c": {
+      "bytes": 2557,
+      "sha256": "ec7532efb9d085fc4d931b053ef382add66dad6d8b78bf04fc485b03b5de6afb"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/exposure.h": {
+      "bytes": 360,
+      "sha256": "a7a76e254af021d2ea7cefd1dcd28db18ef8cac85fc794673ed5c8a1b74491a6"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/film.c": {
+      "bytes": 4727,
+      "sha256": "3b85ffcecaf7469003e60322246ad025fe71c05cb401a422fbb3083282a51248"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/firmware.sha256": {
+      "bytes": 65,
+      "sha256": "c5d7e55e2437a58ee6469095c792d48462d141b729f4ece3dc5227c56045aea5"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/graphics.c": {
+      "bytes": 2917,
+      "sha256": "f70dae2a2fc962b1691ed801ed08eaabe6c717b113b33b248f703c9440b2443d"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/hal/c2.h": {
+      "bytes": 1066,
+      "sha256": "343a7e79bb2969edb4398a93ca033533146475b35e458003bbe43c90fc730783"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/hal/c720.h": {
+      "bytes": 439,
+      "sha256": "1ab2a82a4965870af61c114bdd14d48d7a58356434a8b7fc4fbcc275e2461516"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/hal/c720_osd.h": {
+      "bytes": 815,
+      "sha256": "b239305f470cc3fe3b17e95f562fc559c3b2be8744e0285ed46f87351c60b45c"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/hal/c720_storage.h": {
+      "bytes": 1947,
+      "sha256": "c9023882985f8b6ec26693ea39186c8d9cbe7386fd4a1a7790f10075c33ead77"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/hal/hal.h": {
+      "bytes": 894,
+      "sha256": "6e7f93e91ae138a765ab7ff1348ca8cdddfbdbd6106cc9cb1129b316cebc6673"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/hal/manifest.json": {
+      "bytes": 485,
+      "sha256": "db5e9286e0984b0385750d8c61415a60fcccc41ad3ef544c136024e869c29765"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/image.c": {
+      "bytes": 2858,
+      "sha256": "15ae224750edbfb31561f2a8a9a31fbe6cd651613dfc830f00140faa32f4a103"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/internal.h": {
+      "bytes": 3408,
+      "sha256": "bd7f0ab2b1d1add69ef0d4864336beaa4e12fd6b93e5ff1f235b55c8b558d564"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/library.c": {
+      "bytes": 11499,
+      "sha256": "c181dd39073c117596644d59a75393e4fc3b97aea0d8cf2b7633e422df4f33be"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/make_font.py": {
+      "bytes": 1447,
+      "sha256": "30aca3529a4a4b9b056b85a14689266a5a25db7469546c9069a77f536af512e4"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/memory.c": {
+      "bytes": 429,
+      "sha256": "66c9f5a1d5e5bbc7d6139fdee1667bbb2655129c7ab6527fd870b4ede993b248"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/menu.c": {
+      "bytes": 10211,
+      "sha256": "58ac94f5ada8d88755abfc08428b4ff30863e01adc43def888d24553df783ea6"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/menu.h": {
+      "bytes": 1148,
+      "sha256": "526cf1067d812a71c6fbebf8401b8e150b8bc2e7b151ae34a24657fbf64abe73"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/native.c": {
+      "bytes": 2507,
+      "sha256": "ea6c684f3a695718fa9d94c679704d88b1780013489182c70eb0e156af65e586"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/osd_memory.h": {
+      "bytes": 971,
+      "sha256": "71db05d5a6bfb989d25e71b20a6df95c867bb72c7c7fad1b50a8ed31e74407cd"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/pixels.c": {
+      "bytes": 1559,
+      "sha256": "b8246deedbd9a31d20ef13d3a192f01ecdd5166b182193f8f764448077dbc1ef"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/prepare_card.py": {
+      "bytes": 14286,
+      "sha256": "06a12257fd56ecbf9de4723b5e589203cb6ac0ea7bb6a61f586975ce20f91dae"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/processing.c": {
+      "bytes": 2095,
+      "sha256": "50498ee6571539b8b35cb08b645819aff7bbcf99b33a4dd0f3469d82fa1cb077"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/raw.c": {
+      "bytes": 10472,
+      "sha256": "f94efa6d617ec9d54e73db0b10067203420b31657f1954f7690ad426cc36ae87"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/raw.h": {
+      "bytes": 3388,
+      "sha256": "01a18de0d4e1ddd38fba5938766ef904a759d4937c3af70a873fbd490046c1c7"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/sdk/application.c": {
+      "bytes": 2922,
+      "sha256": "ec5078c285684e4c5e74fc572c3d1d1979f4d9733e9c92260f625435b89736cb"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/sdk/application.h": {
+      "bytes": 469,
+      "sha256": "f3f8ef8d391d46314c93edd9f81cb96d3e1b484e91efbcce46ef5133afc5ec4c"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/sdk/exsapi.h": {
+      "bytes": 4616,
+      "sha256": "296b56f4ba0df5c93b07f58ac7c3ff0f65542485b5d7be8a129076612cd80005"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/sdk/files.h": {
+      "bytes": 634,
+      "sha256": "1d2e927530724ba449847695f5b1a17d1f4bb8d95c8315789e7adcf9e812ead0"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/sdk/image.h": {
+      "bytes": 709,
+      "sha256": "e0b4b16450a83679eabb5cb78ca91d0ad2526352d5395f5827b25f9bd172653c"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/sdk/screen.h": {
+      "bytes": 594,
+      "sha256": "946b7f206b0fd4d87298f69e518f8bd8977dcc9221459afd1eeb0460746d43a8"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/sdk/ui.c": {
+      "bytes": 4420,
+      "sha256": "570f592ac0d39aa987de1e9cc8b0e1d30e2502e835160627593a2330fcc62091"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/sdk/ui.h": {
+      "bytes": 1139,
+      "sha256": "308338a97e287bf91569f516e5dcecae6aa6a460e9db08abeeef6f95a0738b45"
+    },
+    "versions/core-v1.3/source/core-v1.3-rc1/storage.c": {
+      "bytes": 3723,
+      "sha256": "6bf476dd15e297d37a56f3e33b0a054a98be42f293064433b7240a228173bfb2"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/abi.h": {
+      "bytes": 3312,
+      "sha256": "1c2522b3e152129b57ce03f56685117b50eeb0d06cc1fd6bc93a488a87590339"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/bridge.h": {
+      "bytes": 4499,
+      "sha256": "6195f3efaeededac4fa8f9039676ece7c8b6938afa1e909d498c64e27ef0c74b"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/bridge.ld": {
+      "bytes": 2119,
+      "sha256": "e0e8a20ed52e17c126e3270a0f9dcbfce6ec61e3d2f806ce4a9d19d200caddf5"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/build.py": {
+      "bytes": 9603,
+      "sha256": "64ff898f0bcf7d487d50fa6b083dbcd319b0ae987356c12994a579faf045c303"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/fat.c": {
+      "bytes": 6100,
+      "sha256": "8cb9092b81625451fdb9c1bac1be4118aabae29c5dcb2943639be08f769e3721"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/hooks.c": {
+      "bytes": 6523,
+      "sha256": "44082b7ca5e90dd064055fd13cb271c66ee279e2e1cb220eb4c7411840309089"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/imaging.S": {
+      "bytes": 7991,
+      "sha256": "270ccc124601840ec3f7ee34778743a8eddca12c414d13961e439d2ec1201fec"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/live.c": {
+      "bytes": 811,
+      "sha256": "1ade229789380535676cd13c184a48c08d67edc432be140505fd94ae15652ea8"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/loader.c": {
+      "bytes": 14662,
+      "sha256": "16c2b9aadbf75eff81c27605b1ca48839248784a61d6b0f44cde4600b4cb2de0"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/marker.S": {
+      "bytes": 1325,
+      "sha256": "82beecd42a7fd56773ab80534bbcffa8afde7c1fa3ff10a883c9213406e45929"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/partition.c": {
+      "bytes": 2261,
+      "sha256": "9d5d4b2769fc99edfd1c5a71b4bf89dc06950f90ee900decd469c082b3cdc2d2"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/partition.h": {
+      "bytes": 1297,
+      "sha256": "f56ef65043a9fc6bf7cc2ade657bd2547aeaa7a4768289c46c348bc2fd758abc"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/raw.S": {
+      "bytes": 7612,
+      "sha256": "59b594ead67bc52a0f5d5d3144c753cf2545a6227160ddd531d1bf31c8da34c0"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/repaint.S": {
+      "bytes": 795,
+      "sha256": "573bf51161e7aa0da381ff6f481723a2046322315bbad8197a5d8d37e974658e"
+    },
+    "versions/core-v1.3/source/fw-v3.0.1/sector.S": {
+      "bytes": 878,
+      "sha256": "ed0854550e0e26eecdb5051307408d66cb800d8cc1ed188a29dd3cc40e048ead"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/abi.h": {
+      "bytes": 3558,
+      "sha256": "71125d57c70fde237411853ee2e9b656f70589f31a5f15227283d1ebe9551f9c"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/bridge.h": {
+      "bytes": 6128,
+      "sha256": "679695ee1faff3fb6ef5bb7dcde6d78298e10f1c4e427fbdad54e910fe336de4"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/bridge.ld": {
+      "bytes": 2947,
+      "sha256": "42d7e1e7dd0f0d0cd34a92d6ee23d0a1112290064c2a20809b5c4699cf34c8a4"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/build.py": {
+      "bytes": 10307,
+      "sha256": "288238cecca80977c9a285e0a6523f9f6247f5dc180a4d6b97db925c2d841a61"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/candidate.py": {
+      "bytes": 15454,
+      "sha256": "354c965474dd2e587ac3e2976fbe71b6d7b0f0cebeeef4bbd848539e030e2fe4"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/fat.c": {
+      "bytes": 6663,
+      "sha256": "a04e673cbc40eefe7601d923aa2f09290e53b8b9252c9b3120d260ab7012e9e8"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/hooks.c": {
+      "bytes": 7569,
+      "sha256": "87dd9277d3c87779758ecf4a4ddf631312b5c3c8714d73184d5265292a41475f"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/imaging.S": {
+      "bytes": 7989,
+      "sha256": "815119d1303da6cf1f076f98c73dea61d868ea7f12840c4baff2e92c35719f37"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/live.c": {
+      "bytes": 3910,
+      "sha256": "cff886e290bf1f7fefc962ce2725c0ed2c74f2d50f259ab442f4bdd9e6dd2beb"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/loader.c": {
+      "bytes": 20137,
+      "sha256": "323b0685664ceb0d8e97d1b9a95981d599e389eaeb7507a5e473ce89434f4e1d"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/marker.S": {
+      "bytes": 1325,
+      "sha256": "82beecd42a7fd56773ab80534bbcffa8afde7c1fa3ff10a883c9213406e45929"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/partition.c": {
+      "bytes": 2310,
+      "sha256": "9af6f52bd6a291a2642c8edf8867bf2c0f8d3159941587176eacf7e644d90eae"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/partition.h": {
+      "bytes": 1299,
+      "sha256": "037e0fbd54343f2cead5cb15aca345300bb4daba33af08577dfb79defec9edff"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/raw.S": {
+      "bytes": 11448,
+      "sha256": "6e2d18264770d484e5d3d3e340c5b329995e27fff35dd2d834d83171d2d02826"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/repaint.S": {
+      "bytes": 795,
+      "sha256": "573bf51161e7aa0da381ff6f481723a2046322315bbad8197a5d8d37e974658e"
+    },
+    "versions/core-v1.3/source/fw-v3.2-rc4/sector.S": {
+      "bytes": 878,
+      "sha256": "ed0854550e0e26eecdb5051307408d66cb800d8cc1ed188a29dd3cc40e048ead"
+    },
+    "versions/core-v1.3/tools/bundle.py": {
+      "bytes": 5052,
+      "sha256": "c79d445b289281ea5c3ea2daa067ed9ffac5bbd26b81c7ff6b83f76438d7b836"
+    },
+    "versions/core-v1.3/tools/raw.py": {
+      "bytes": 4768,
+      "sha256": "c7c1f08f3480fcf6cfedae7b9c6b1685187da99f9da78e3f5fef376bd47e4868"
+    },
+    "versions/core-v1.3/tools/rebuild.py": {
+      "bytes": 2889,
+      "sha256": "2b6d9b04223f8440fc4f3b97de1a414d6897954520b5c49658790d91c294d40c"
     }
   },
-  "firmware_version": "3.2-RC2",
-  "core_version": "1.2-RC2-B3",
+  "firmware_version": "3.2",
+  "core_version": "1.3",
   "legacy_dumper_version": "0.1",
-  "firmware_sha256": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
-  "core_sha256": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
-  "core_build": 3,
-  "prerelease": true,
+  "firmware_sha256": "e77281340d86c57d12a71465651cd251d38c39b088d4bdfd9d971f6aa1823322",
+  "core_sha256": "7bb8a15043e6a8047b944db8c8883dc269ae08b22292dabc220859294ea0994b",
+  "prerelease": false,
   "cameras": {
     "C-2 / D-230": {
-      "firmware_version": "3.2-RC2",
-      "core_version": "1.2-RC2-B3",
-      "firmware_sha256": "8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
-      "core_sha256": "6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
-      "prerelease": true
+      "firmware_version": "3.2",
+      "core_version": "1.3",
+      "firmware_sha256": "e77281340d86c57d12a71465651cd251d38c39b088d4bdfd9d971f6aa1823322",
+      "core_sha256": "7bb8a15043e6a8047b944db8c8883dc269ae08b22292dabc220859294ea0994b",
+      "prerelease": false,
+      "metadata": "versions/core-v1.3/release.json"
     },
     "C-720 Ultra Zoom": {
-      "firmware_version": "0.1",
-      "core_version": null,
-      "core_sha256": null,
-      "firmware_sha256": "04d88f6096ce467b61d89e25786917f1384f3453a09a80343e401bd9fb6f4a87",
-      "trigger_sha256": "85a0d6c30bea8ef0161cce379e423587436153a2c5cd85b2a440c91e935a8967",
-      "prerelease": true,
-      "metadata": "versions/c720uz-fw-v0.1/release.json"
+      "firmware_version": "0.2",
+      "core_version": "1.3",
+      "firmware_sha256": "9739dbc9fe71e62c202635e3451035d44008d0a7ea2236fa67d4cb1ffe36b02a",
+      "core_sha256": "7bb8a15043e6a8047b944db8c8883dc269ae08b22292dabc220859294ea0994b",
+      "prerelease": false,
+      "metadata": "versions/core-v1.3/release.json"
     }
   }
 }

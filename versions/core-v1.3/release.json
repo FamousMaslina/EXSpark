@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-25",
+  "core": {
+    "path": "card/EXSPARK/CORE/CORE.BIN",
+    "bytes": 56696,
+    "sha256": "7bb8a15043e6a8047b944db8c8883dc269ae08b22292dabc220859294ea0994b",
+    "version": "V1.3",
+    "format": 5,
+    "sections": {
+      "C7UI": {
+        "abi": 2,
+        "offset": 512,
+        "bytes": 906,
+        "crc32": "C558421E"
+      },
+      "C2SP": {
+        "abi": 4,
+        "offset": 1536,
+        "bytes": 55160,
+        "crc32": "891C8100"
+      }
+    },
+    "embedded_label": "V1.3-RC1"
+  },
+  "hal": "V1.1",
+  "firmware": {
+    "C-2": {
+      "path": "Firmware/firmware.bin",
+      "bytes": 950156,
+      "sha256": "e77281340d86c57d12a71465651cd251d38c39b088d4bdfd9d971f6aa1823322",
+      "version": "V3.2",
+      "stock_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8",
+      "services": 507,
+      "embedded_label": "V3.2-RC4"
+    },
+    "C-720UZ": {
+      "version": "V0.2",
+      "embedded_label": "V0.2-RC1",
+      "sha256": "9739dbc9fe71e62c202635e3451035d44008d0a7ea2236fa67d4cb1ffe36b02a",
+      "release_asset": "E0031030.bin",
+      "user_checksum": "B80EFB9B"
+    }
+  },
+  "prerelease": false,
+  "hardware_tested": [
+    "C-2",
+    "C-720UZ"
+  ],
+  "installed_hashes_read_back": false
+}
