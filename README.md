@@ -10,7 +10,7 @@
 
 10-bit RAW · Manual exposure · Film simulation · Lua scripting · Live USB diagnostics
 
-EXSpark adds RAW photography to the **Olympus CAMEDIA C-2 / D-230** and **C-720 Ultra Zoom**. The C-2 gains manual exposure and focus, custom white balance and programmable overlays. On the C-720UZ, use the rear Flash button to switch between JPEG and RAW or open the live shooting menu.
+EXSpark adds RAW photography to the **Olympus CAMEDIA C-2 / D-230** and **C-720 Ultra Zoom**. The C-2 gains manual exposure and focus, custom white balance and programmable overlays. The C-720UZ can save **RAW+JPEG** from one exposure, lock **custom white balance** with white paper and shoot **BULB** exposures up to 60 seconds.
 
 Both cameras now use the same `CORE.BIN` on SmartMedia. Each camera still needs its own firmware.
 
@@ -18,24 +18,24 @@ Both cameras now use the same `CORE.BIN` on SmartMedia. Each camera still needs 
 
 | | Olympus C-2 / D-230 | Olympus C-720 Ultra Zoom |
 | --- | --- | --- |
-| Firmware | [**V3.2**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-core-v1.3) | [**V0.2**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.2) |
+| Firmware | [**V3.2**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-core-v1.3) | [**V1.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v1.0) |
 | Required Olympus version | Global SR973 `v973u-75` | BOOT 1.000 / USER 1.030 |
-| Shared Core | V1.3 · EXC5 | V1.3 · EXC5 |
-| Still capture | JPEG or JPEG + 10-bit CMYG RAW | JPEG or 10-bit Bayer RAW |
+| Shared Core | V1.3.1 · EXC5 | V1.3.1 · EXC5 |
+| Still capture | JPEG or JPEG + 10-bit CMYG RAW | JPEG, 10-bit Bayer RAW or **RAW+JPEG** |
 | EXSGUI | Six tabs in playback | Four tabs in live view |
-| Saved preferences | Shooting, menu and script settings | Flash button assignment |
-| Live USB diagnostics | — | [Windows tools](tools/c720uz-usb/README.md) |
+| Saved preferences | Shooting, menu and script settings | Tap, double tap and hold shortcuts |
+| Live USB diagnostics | — | [Windows tools](versions/c720uz-v1.0/usb/README.md) |
 | **Tested on physical camera** | ✅ Yes | ✅ Yes |
 
-[**Download shared Core V1.3**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.2-core-v1.3/CORE.BIN) · [Installation](versions/core-v1.3/INSTALL.md) · [RAWSpark V0.4](#rawspark) · [Update log](#update-log) · [Release history](https://github.com/FamousMaslina/EXSpark/releases)
+[**Download shared Core V1.3.1**](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v1.0/CORE.BIN) · [Installation](versions/c720uz-v1.0/INSTALL.md) · [RAWSpark V0.4](#rawspark) · [Update log](#update-log) · [Release history](https://github.com/FamousMaslina/EXSpark/releases)
 
 > [!NOTE]
-> **Seeing V3.2-RC4 or V1.3-RC1?** Those are the tested V3.2 firmware and V1.3 Core. The C-720UZ V0.2 build also retains its V0.2-RC1 label. The files are identical. No reinstall is needed.
+> **Why does the C-2 still show V1.3-RC1?** Core V1.3.1 updates the C-720UZ menu. The C-2 program is unchanged and keeps its V1.3-RC1 label. The C-720UZ shows V1.3.1 under **Status**. Firmware V1.0 uses the camera-tested V1.0-B6 image. If you already have that build, no reflash is needed.
 
 > [!IMPORTANT]
-> Match the firmware to the camera and Olympus version above. Back up your card first. Keep only one camera’s updater on the update card. Older firmware cannot load the new Core.
+> **C-720UZ V1.0 requires Core V1.3.1.** If you stay on C-720UZ V0.2, keep Core V1.3. C-2 V3.2 works with both. Match the Olympus version above, back up your card and keep only one camera’s updater on the update card.
 
-Every published EXSpark firmware and Core release is tested on a physical camera. Both cameras were used with Core V1.3. The [test notes](versions/core-v1.3/README.md) distinguish camera results from emulation.
+Both cameras have been tested with Core V1.3.1. See the [camera results and emulation checks](versions/c720uz-v1.0/README.md).
 
 ## One Core, two architectures
 
@@ -43,39 +43,41 @@ The C-2 runs big-endian SPARC code. The C-720UZ runs little-endian ST20 code. **
 
 The C-2 loads native code banks. The C-720UZ reads a menu program that its firmware interprets. Through **HAL V1.1**, each firmware advertises its services. The menu hides unavailable controls and skips empty tabs. Compatible Core updates can change menus without another firmware flash. Adding a new camera service can still require firmware changes.
 
-[Core format and capability flags](versions/core-v1.3/FORMAT.md)
+[Core V1.3.1 format and capability flags](versions/c720uz-v1.0/README.md#shared-core)
 
 ## Olympus CAMEDIA C-720 Ultra Zoom
 
-### Stock C-720UZ vs EXSpark V0.2
+### What V1.0 adds
 
-| Feature | Stock Olympus | EXSpark V0.2 |
+Shoot **RAW+JPEG** to keep an editable Bayer file alongside the camera’s finished JPEG. Match indoor lighting with **white paper** or a **Kelvin preset**, hold the shutter for a **BULB** exposure, or assign your favourite actions to the rear Flash button.
+
+### Stock C-720UZ vs EXSpark V1.0
+
+| Feature | Stock Olympus | EXSpark V1.0 |
 | --- | :---: | :---: |
 | Standard JPEG photography | ✅ | ✅ |
-| 10-bit Bayer RAW on SmartMedia | — | ✅ |
-| Keep RAW enabled across shots | — | ✅ |
-| RAW and JPEG from one exposure | — | — |
-| Live EXSGUI with four tabs | — | ✅ |
-| Remappable rear Flash tap and hold | — | ✅ |
+| 10-bit Bayer RAW on SmartMedia | — | ✅ RAW only or RAW+JPEG |
+| RAW and JPEG from one exposure | — | ✅ One shutter press, two files |
+| White balance | Auto and lighting presets | ✅ Olympus modes, white paper lock and seven Kelvin presets |
+| BULB exposure | — | ✅ Hold the shutter for up to 60 seconds |
+| Rear Flash shortcuts | — | ✅ Tap, double tap and hold |
+| ISO shortcut | Olympus menu | ✅ Opens the Olympus ISO page |
+| Live EXSGUI | — | ✅ Four tabs and eight visible rows |
 | Playback Protect and raised-flash controls | ✅ | ✅ |
 | Read-only USB diagnostics during shooting | — | ✅ |
 | Normal USB card browsing | ✅ | — |
 
-### Switch between JPEG and RAW
+### JPEG, RAW or RAW+JPEG
 
-With the flash head down, **tap the rear Flash button** to toggle RAW. **Hold for one second** to open or close EXSGUI. Swap those actions under **Features → Flash Tap**. With the head raised, the button keeps its Olympus flash function. Playback Protect also stays available.
+**Keep the Olympus JPEG and the 10-bit sensor data from the same exposure.** Set Olympus to single-shot HQ or SHQ. In **Features → RAW**, press **OK** to cycle through **Off**, **RAW** and **RAW+JPEG**. The setting stays active across shots until you change it or restart.
 
-| Features | Display |
-| :---: | :---: |
-| ![RAW and Flash assignments](versions/core-v1.3/screens/c720-features.png) | ![Panel theme, row navigation and cursor recall](versions/core-v1.3/screens/c720-display.png) |
-| **Status** | **Help** |
-| ![Preference availability and RAW dimensions](versions/core-v1.3/screens/c720-status.png) | ![Navigation help](versions/core-v1.3/screens/c720-help.png) |
+| Setting | What goes on the card |
+| --- | --- |
+| Off | The usual Olympus photograph |
+| RAW | One 10-bit `.RAW` file |
+| RAW+JPEG | The `.RAW` file first, then an Olympus `.JPG` with its own file number |
 
-*EXSGUI screens captured in emulation.* Use Left/Right for tabs, Up/Down to scroll and OK to change a setting. The four tabs contain 20 rows, including status and help. The button assignment can survive a restart. Display choices last for the current session.
-
-RAW stays on across shots until you turn it off or restart. The [leaf photo](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v0.1/P1010010.JPG) still arms a single shot from playback.
-
-**An armed exposure writes one `.RAW` file without a companion JPEG.** Switch RAW off to resume ordinary JPEG photography. Wait for the card activity light to finish even if live view has returned.
+Leave space for both files and wait for the card light to finish. If the second write fails, the RAW file can still be intact. The optional [leaf photo](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v1.0/P1010010.JPG) still arms one RAW shot from playback.
 
 | RAW file | C-720UZ |
 | --- | --- |
@@ -84,11 +86,41 @@ RAW stays on across shots until you turn it off or restart. The [leaf photo](htt
 | DNG | Native Bayer mosaic · suggested crop 1,984 × 1,488 |
 | Lightroom AI Denoise | ✅ Tested on a native Bayer DNG converted from C-720UZ RAW |
 
-Two V0.2 camera captures opened in LibRaw. All **6,048,000 samples** matched the originals, and both embedded RAW files were recovered byte for byte. Colour, white balance and crop remain provisional.
+In camera tests at ISO 100 and 400, the paired JPEGs closely matched ordinary Olympus JPEGs of the same scenes. [RAWSpark](#rawspark) preserved all **3,024,000 samples** in each RAW conversion. DNG colour and white balance remain provisional.
+
+### Custom white balance · C-720UZ
+
+Choose **Features → White Bal** for **3000, 3700, 4000, 4500, 5500, 6500 or 7500 K**. To match the light in the room, set Olympus white balance to **Auto**, select **Set WB** and fill the frame with evenly lit white paper. Let the preview settle and press **OK** to lock it. The crosshair helps you aim. The camera uses the whole frame.
+
+| Olympus Auto WB | EXSpark Set WB · white paper | EXSpark 6500 K |
+| :---: | :---: | :---: |
+| [![Warm cast on the white sheet behind the box](versions/c720uz-v1.0/samples/auto-wb.JPG)](versions/c720uz-v1.0/samples/auto-wb.JPG) | [![Nearly neutral sheet after locking white balance](versions/c720uz-v1.0/samples/white-paper.JPG)](versions/c720uz-v1.0/samples/white-paper.JPG) | [![Warmer indoor rendering at 6500 K](versions/c720uz-v1.0/samples/6500K.JPG)](versions/c720uz-v1.0/samples/6500K.JPG) |
+
+*Photographed on the C-720UZ at ISO 400 and f/2.8. Auto and 6500 K used 1/10 s. The paper lock used 1/6 s. Click a photograph for the full-size JPEG.*
+
+Compare the upright sheet behind the white box. Locking white balance removes most of the orange cast. The setting affects live view and JPEGs. RAW retains the original sensor values.
+
+### BULB exposures
+
+Turn on **Features → BULB** and close the menu. With the **BULB** indicator visible and the flash head down, fully press and hold the shutter. Release it to end the exposure. The camera stops automatically at about **60 seconds** even if you keep holding.
+
+BULB has been tested in **P, A and M**. EXIF may show the original shutter speed, even when the exposure lasted several seconds.
+
+### Rear Flash shortcuts and live EXSGUI
+
+With the flash head down, **hold rear Flash for one second** to open EXSGUI with the default settings. A tap toggles RAW and a double tap is unassigned. Set **Flash Tap**, **Double Tap** and **Flash Hold** independently to **EXSGUI**, **RAW**, **RAW+JPEG**, **ISO** or **None**. ISO opens the native Olympus selection page.
+
+| Features | Display |
+| :---: | :---: |
+| ![Capture, Flash gestures, BULB and white balance](versions/c720uz-v1.0/screens/features.png) | ![Panel theme, row navigation and cursor recall](versions/c720uz-v1.0/screens/display.png) |
+| **Status** | **Help** |
+| ![Preference availability and RAW dimensions](versions/c720uz-v1.0/screens/status.png) | ![Gesture timing and navigation](versions/c720uz-v1.0/screens/help.png) |
+
+*EXSGUI screens captured in emulation.* Use Left/Right for tabs, Up/Down to move and OK to change a setting. Look for **KEY SAVED** to confirm that your shortcuts will survive a restart. If you remove every menu shortcut, hold Flash for three seconds to reopen EXSGUI. Raising the flash restores the Olympus controls.
 
 ### Live USB diagnostics
 
-[**Download the Windows USB tools**](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v0.2/EXSpark-C720UZ-USB-V0.2.zip) · [Setup, commands and troubleshooting](tools/c720uz-usb/README.md)
+[**Download the Windows USB tools**](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v1.0/EXSpark-C720UZ-USB-V1.0.zip) · [Setup, commands and troubleshooting](versions/c720uz-v1.0/usb/README.md)
 
 Watch the RAW capture state, check the rear Flash switch and flash head, or record a rolling memory trace while operating the camera by hand. The PC reads diagnostic data. It cannot navigate menus, change settings, stream live video or fire the shutter.
 
@@ -218,16 +250,16 @@ Keep the originals and any matching JPEGs. Existing files are never overwritten.
 
 ### RAM and NOR code space
 
-| Headroom in these builds | C-2 V3.2 | C-720UZ V0.2 |
+| Headroom in these builds | C-2 V3.2 | C-720UZ V1.0 |
 | --- | --- | --- |
 | **EXSpark workspace** | **326 KiB** left in the 512 KiB partition before app allocations | **1 MiB (1,048,576 bytes) reserved and unused during live shooting.** Released for review and playback. |
 | Resident RAM | 14,647 bytes requested from the shared 30 KiB Olympus heap | 20 bytes left in the fixed USER state area |
-| Core limits | **68 bytes** left in the largest stored bank | **438 bytes** left in the menu program cache |
-| Firmware code space in NOR | **3,492 bytes** across 18 regions. Largest gap **396 bytes** | **52,283 bytes** contiguous in the 64 KiB extension |
+| Core limits | **68 bytes** left in the largest stored bank | **222 bytes** left in the menu program cache |
+| Firmware code space in NOR | **3,492 bytes** across 18 regions. Largest gap **396 bytes** | **40,078 bytes** contiguous in the 64 KiB extension |
 
 The C-2 reserves 54 KiB for the native Core image, 100 KiB for display storage and 32 KiB for the monitor. The C-720UZ live workspace yields to Olympus when needed. EXSpark keeps persistent state outside it. The menu cache sits inside the fixed USER area.
 
-These figures describe the [current allocation and linker limits](versions/core-v1.3/MEMORY.md). They exclude BOOT, calibration, updater code and unverified memory.
+These figures describe the [C-2 memory limits](versions/core-v1.3/MEMORY.md) and [C-720UZ V1.0 allocation](versions/c720uz-v1.0/README.md#memory). They exclude BOOT, calibration, updater code and unverified memory.
 
 [EXS-Harness](https://github.com/FamousMaslina/EXS-Harness) runs selected Olympus routines and EXSpark components in emulation. It supports menu rendering, button replay, storage and allocation tests. Physical cameras provide the final check.
 
@@ -241,6 +273,7 @@ These figures describe the [current allocation and linker limits](versions/core-
 
 | Date | Camera | EXSpark firmware | Compatible Core | Highlights |
 | --- | --- | --- | --- | --- |
+| 27 Dec 2026 | C-720UZ | [**V1.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v1.0) | [**V1.3.1**](versions/c720uz-v1.0/README.md) | RAW+JPEG, white paper WB, seven Kelvin presets, BULB and three configurable Flash gestures. |
 | 25 Dec 2026 | C-2 / D-230 | [**V3.2**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-core-v1.3) | [**V1.3**](versions/core-v1.3/README.md) | Shared Core, manual focus, custom white balance and experimental film recipes. |
 | 25 Dec 2026 | C-720UZ | [**V0.2**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.2) | [**V1.3**](versions/core-v1.3/README.md) | Live EXSGUI, RAW toggle across shots and remappable Flash button. |
 | 24 Dec 2026 | C-720UZ | [V0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.1) | No Core | First C-720UZ release. Open the leaf photo to arm one RAW shot. |

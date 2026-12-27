@@ -1,0 +1,66 @@
+{
+  "camera": "Olympus CAMEDIA C-720 Ultra Zoom",
+  "firmware": "V1.0",
+  "embedded_label": "V1.0-B6",
+  "core": "V1.3.1",
+  "core_embedded_label": "V1.3.1",
+  "core_sha256": "4588c56d26c9d5c3e1e17b925d11b6ffda14fc10b086b7d7f598e7010b110237",
+  "stock_boot": "S0031000",
+  "stock_user": "E0031030",
+  "tag": "c720uz-fw-v1.0",
+  "date": "2026-12-27",
+  "prerelease": false,
+  "firmware_sha256": "8006438418e207ad7944bfe92b2bc7bcac913bb964ee780deb66463d98ad85f5",
+  "assets": [
+    {
+      "name": "CORE.BIN",
+      "bytes": 57208,
+      "sha256": "4588c56d26c9d5c3e1e17b925d11b6ffda14fc10b086b7d7f598e7010b110237"
+    },
+    {
+      "name": "E0031030.bin",
+      "bytes": 1769472,
+      "sha256": "8006438418e207ad7944bfe92b2bc7bcac913bb964ee780deb66463d98ad85f5"
+    },
+    {
+      "name": "EXSpark-C720UZ-USB-V1.0.zip",
+      "bytes": 21735,
+      "sha256": "8868c0b63cbe95ed86e44a733caff3f10633f44b01a6dd22aebd28a40265f784"
+    },
+    {
+      "name": "EXSpark-Core-V1.3.1.zip",
+      "bytes": 448354,
+      "sha256": "c2910cd7b1fc4fa139ca2973af7410336586939db6e3d1e99b0d7a821f31f5ba"
+    },
+    {
+      "name": "P1010010.JPG",
+      "bytes": 634744,
+      "sha256": "85a0d6c30bea8ef0161cce379e423587436153a2c5cd85b2a440c91e935a8967"
+    }
+  ],
+  "raw": {
+    "width": 2016,
+    "height": 1500,
+    "bytes": 6048000,
+    "order": "little-endian",
+    "shift_right": 6,
+    "stored_bits": 10,
+    "paired_jpeg": true
+  },
+  "trigger": {
+    "marker": "EXSPARK7RAW1ONCE",
+    "offset": 13632,
+    "public_copy": "Serial field blanked. Unchanged pixel data. Tested with modeled playback."
+  },
+  "user_checksum": "E8CF640E",
+  "hardware_tested": true,
+  "installed_hash_read_back": false,
+  "c2_embedded_label": "V1.3-RC1",
+  "c2": {
+    "firmware": "V3.2",
+    "firmware_sha256": "e77281340d86c57d12a71465651cd251d38c39b088d4bdfd9d971f6aa1823322",
+    "core": "V1.3.1",
+    "hardware_tested": true,
+    "program_sha256": "a8b5329bfc57940724f4bca645c10bac536403e58a39611388ec0f4c5b83825d"
+  }
+}

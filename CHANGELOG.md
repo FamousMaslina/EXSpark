@@ -1,5 +1,11 @@
 # Changelog
 
+## [C-720 Ultra Zoom V1.0 and Core V1.3.1](versions/c720uz-v1.0/README.md) · 27 December 2026
+
+- Save 10-bit RAW and JPEG from one exposure or keep RAW only. Set white balance from paper or seven Kelvin presets. Hold the shutter for BULB exposures up to 60 seconds.
+- Assign tap, double tap and hold separately, including the Olympus ISO page. The live menu now fits eight rows.
+- C-2 V3.2 uses the same Core file and retains its original program and V1.3-RC1 label.
+
 ## [Core V1.3 · C-2 V3.2 · C-720 Ultra Zoom V0.2](versions/core-v1.3/README.md) · 25 December 2026
 
 - Both cameras use one EXC5 card file. HAL V1.1 exposes model-specific services.

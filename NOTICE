@@ -55,3 +55,10 @@ The C-720UZ USER baseline is unchanged from the V0.1 entry above.
 Olympus portions of these updates and patch maps remain third-party material.
 The repository combination exception covers the specified C-2 firmware only.
 The shared EXSpark Core and the Windows USB client are distributed separately.
+
+27 December 2026. C-720UZ V1.0 and Core V1.3.1
+The C-720UZ E0031030.bin release asset has SHA-256
+8006438418e207ad7944bfe92b2bc7bcac913bb964ee780deb66463d98ad85f5.
+The same stock USER baseline and third-party terms apply as for V0.2.
+The combined C-2 firmware remains V3.2. The white balance examples are
+camera photographs with the camera serial field cleared.
