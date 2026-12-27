@@ -5,6 +5,7 @@ original artifacts and labels; canonical mappings appear in current documentatio
 
 | Package | Firmware / Core | Status |
 | --- | --- | --- |
+| [Extended ISO, manual focus and peaking](c720uz-v2.0/README.md) | C-720UZ V2.0 / Core V1.4 · also supports C-2 V3.2 | Camera tested · JPEG Quality experimental |
 | [RAW+JPEG, white balance, BULB and Flash shortcuts](c720uz-v1.0/README.md) | C-720UZ V1.0 / Core V1.3.1 · also supports C-2 V3.2 | Camera tested |
 | [Shared Core, film recipes and manual controls](core-v1.3/README.md) | C-2 V3.2 / Core V1.3 | Camera tested |
 | [Live EXSGUI and RAW toggle](core-v1.3/README.md) | C-720UZ V0.2 / Core V1.3 | Camera tested |

@@ -1,5 +1,12 @@
 # Changelog
 
+## [C-720 Ultra Zoom V2.0 and Core V1.4](versions/c720uz-v2.0/README.md) · 27 December 2026
+
+- Select ISO 100–1600 or H-ISO 1800. Use the native manual exposure meter and keep the JPEG alongside the RAW.
+- Adjust focus with fine or coarse steps, magnify the preview and highlight edges in red or white.
+- Experimental JPEG Quality lets you request a starting quality for HQ or SHQ. Auto retains Olympus adaptive compression.
+- Shared Core V1.4 works on the C-720UZ and C-2. C-2 firmware remains V3.2.
+
 ## [C-720 Ultra Zoom V1.0 and Core V1.3.1](versions/c720uz-v1.0/README.md) · 27 December 2026
 
 - Save 10-bit RAW and JPEG from one exposure or keep RAW only. Set white balance from paper or seven Kelvin presets. Hold the shutter for BULB exposures up to 60 seconds.

@@ -1,0 +1,106 @@
+{
+  "tag": "c720uz-fw-v2.0",
+  "firmware": "V2.0",
+  "core": "V1.4",
+  "target": "C720UZ S0031000 / E0031030",
+  "user_checksum": "CBD748EA",
+  "firmware_sha256": "d1ea10ecef9408347adc6e75cf29aa0ab425693362edf7bd9de4ddcad69165c5",
+  "core_sha256": "3d3ab6bbef2dc72171b7d405a19e0a0393cf66c97024d9bc0ae2775885c48028",
+  "sections": {
+    "C7IQ": {
+      "abi": 3,
+      "offset": 512,
+      "bytes": 1334,
+      "crc32": "8ACA000F"
+    },
+    "C7MF": {
+      "abi": 3,
+      "offset": 2048,
+      "bytes": 1318,
+      "crc32": "DF64D21B"
+    },
+    "C7UI": {
+      "abi": 3,
+      "offset": 3584,
+      "bytes": 1122,
+      "crc32": "60B86728"
+    },
+    "C2SP": {
+      "abi": 4,
+      "offset": 5120,
+      "bytes": 55160,
+      "crc32": "C623C66F"
+    }
+  },
+  "assets": [
+    {
+      "name": "CORE.BIN",
+      "bytes": 60280,
+      "sha256": "3d3ab6bbef2dc72171b7d405a19e0a0393cf66c97024d9bc0ae2775885c48028"
+    },
+    {
+      "name": "E0031030.bin",
+      "bytes": 1769472,
+      "sha256": "d1ea10ecef9408347adc6e75cf29aa0ab425693362edf7bd9de4ddcad69165c5"
+    },
+    {
+      "name": "EXSpark-C720UZ-USB-V2.0.zip",
+      "bytes": 21818,
+      "sha256": "7d6e159b472440b40c70e03044c526a4742431d9988f6148f3a109062d341f89"
+    },
+    {
+      "name": "EXSpark-C720UZ-V2.0-ISO1800-showcase.zip",
+      "bytes": 3284136,
+      "sha256": "035464eb1cb5f153e7aeab59d534627347f17900ebb79df1833681abb9745ca5"
+    },
+    {
+      "name": "EXSpark-Core-V1.4.zip",
+      "bytes": 457565,
+      "sha256": "751f5daa83b4f5871ffec8eb78014cf1fe4195a12016282f3c0ccb31b8c1a221"
+    },
+    {
+      "name": "P1010010.JPG",
+      "bytes": 634744,
+      "sha256": "85a0d6c30bea8ef0161cce379e423587436153a2c5cd85b2a440c91e935a8967"
+    }
+  ],
+  "experimental": [
+    "JPEG Quality"
+  ],
+  "c2": {
+    "firmware": "V3.2",
+    "firmware_sha256": "e77281340d86c57d12a71465651cd251d38c39b088d4bdfd9d971f6aa1823322",
+    "core": "V1.4",
+    "hardware_tested": true,
+    "offline_checks": [
+      "controls",
+      "playback",
+      "dispatcher"
+    ],
+    "program_sha256": "d7fc598e9df9e00c8211315d07de9bc0d231883066ea8e2cd94b0973b3f216df"
+  },
+  "camera": "Olympus CAMEDIA C-720 Ultra Zoom",
+  "stock_boot": "S0031000",
+  "stock_user": "E0031030",
+  "raw": {
+    "width": 2016,
+    "height": 1500,
+    "bytes": 6048000,
+    "order": "little-endian",
+    "shift_right": 6,
+    "stored_bits": 10,
+    "paired_jpeg": true
+  },
+  "trigger": {
+    "marker": "EXSPARK7RAW1ONCE",
+    "offset": 13632,
+    "public_copy": "Serial field blanked. Unchanged pixel data. Tested with modeled playback."
+  },
+  "prerelease": false,
+  "date": "2026-12-27",
+  "embedded_label": "V2.0",
+  "core_embedded_label": "V1.4",
+  "c2_embedded_label": "V1.4",
+  "hardware_tested": true,
+  "installed_hash_read_back": false
+}
