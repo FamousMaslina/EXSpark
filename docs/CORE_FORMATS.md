@@ -1,6 +1,6 @@
 # EXSpark CORE.BIN formats 0–5
 
-**[Format 5 · EXC5](../versions/core-v1.3/FORMAT.md)** is used by C-2 V3.2 and C-720UZ V0.2. Check for the four-byte EXC5 signature first. Its directory and section checksums replace the file-level header below. The SPBE section retains the native format 4 bank layout.
+**[Format 5 · EXC5](../versions/core-v1.3/FORMAT.md)** is used by the C-2 from V3.2 and the C-720UZ from V0.2. [Core V1.4.1](../versions/c2-v3.3/README.md#shared-core) works with C-2 V3.3 and C-720UZ V2.0. C-720UZ V2.0 also accepts Core V1.4. Check for the four-byte EXC5 signature first. Its directory and section checksums replace the file-level header below. The SPBE section retains the native format 4 bank layout.
 
 **Historical developer guide · Olympus C-2 / SR973 Global v973u-75**
 

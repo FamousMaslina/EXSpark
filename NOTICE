@@ -67,3 +67,9 @@ EXSpark C-720 Ultra Zoom V2.0 and Core V1.4
 E0031030.bin SHA-256 d1ea10ecef9408347adc6e75cf29aa0ab425693362edf7bd9de4ddcad69165c5
 The same stock USER baseline and third-party terms apply as for V1.0.
 The ISO 1800 camera JPEG has the serial field cleared. The second image is a Lightroom export.
+
+28 December 2026. EXSpark C-2 V3.3 and Core V1.4.1
+versions/c2-v3.3/Firmware/firmware.bin SHA-256 129a08c3c577e74d145b986dd4f8662272c0dcbc531eecd56962addd39cb2b48
+The original Global SR973 base and third-party terms above still apply.
+The C-720UZ firmware remains V2.0. The comparison panels show resized
+C-2 camera JPEGs and full-resolution crops without camera metadata.

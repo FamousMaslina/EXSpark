@@ -1,0 +1,63 @@
+{
+  "tag": "fw-v3.3-core-v1.4.1",
+  "firmware": {
+    "version": "V3.3",
+    "path": "Firmware/firmware.bin",
+    "sha256": "129a08c3c577e74d145b986dd4f8662272c0dcbc531eecd56962addd39cb2b48",
+    "stock_sha256": "9f31654d28d79da8b926181a54b1be99b00bca594530e12d8e2a42364bc5bed8"
+  },
+  "core": {
+    "version": "V1.4.1",
+    "path": "card/EXSPARK/CORE/CORE.BIN",
+    "sha256": "4f27417e7f6c2c7e040cec1bbd0ec3ef6371d3bc7e36249faaba29482538c47c",
+    "sections": {
+      "C7IQ": {
+        "abi": 3,
+        "offset": 512,
+        "bytes": 1334,
+        "crc32": "899132DD"
+      },
+      "C7MF": {
+        "abi": 3,
+        "offset": 2048,
+        "bytes": 1318,
+        "crc32": "DC3FE0C9"
+      },
+      "C7UI": {
+        "abi": 3,
+        "offset": 3584,
+        "bytes": 1122,
+        "crc32": "58AB813D"
+      },
+      "C2SP": {
+        "abi": 4,
+        "offset": 5120,
+        "bytes": 55516,
+        "crc32": "924BCA63"
+      }
+    }
+  },
+  "compatible_firmware": {
+    "model": "C-720UZ",
+    "version": "V2.0",
+    "sha256": "d1ea10ecef9408347adc6e75cf29aa0ab425693362edf7bd9de4ddcad69165c5",
+    "included": false
+  },
+  "assets": [
+    {
+      "name": "CORE.BIN",
+      "bytes": 60636,
+      "sha256": "4f27417e7f6c2c7e040cec1bbd0ec3ef6371d3bc7e36249faaba29482538c47c"
+    },
+    {
+      "name": "EXSpark-Core-V1.4.1.zip",
+      "bytes": 458155,
+      "sha256": "b71b95ae95d643ab755be388038acc7424ec735d0f726c18bff3422182640704"
+    },
+    {
+      "name": "firmware.bin",
+      "bytes": 950156,
+      "sha256": "129a08c3c577e74d145b986dd4f8662272c0dcbc531eecd56962addd39cb2b48"
+    }
+  ]
+}

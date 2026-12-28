@@ -1,5 +1,11 @@
 # Changelog
 
+## [C-2 / D-230 V3.3 and Core V1.4.1](versions/c2-v3.3/README.md) · 28 December 2026
+
+- Unlock ISO 1600 on the C-2, up from the stock ISO 400 limit. Enable High ISO in EXSGUI to add six settings to the manual ISO picker.
+- See the selected ISO on the exposure readout and in JPEG Exif. The EV meter responds to ISO changes in M.
+- Share Core V1.4.1 with the C-720UZ running V2.0. That firmware also works with Core V1.4.
+
 ## [C-720 Ultra Zoom V2.0 and Core V1.4](versions/c720uz-v2.0/README.md) · 27 December 2026
 
 - Select ISO 100–1600 or H-ISO 1800. Use the native manual exposure meter and keep the JPEG alongside the RAW.

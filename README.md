@@ -8,13 +8,43 @@
 
 **Custom firmware for the Olympus CAMEDIA C-720 Ultra Zoom and C-2 / D-230**
 
-**EXSpark V2.0 unlocks ISO 1800 on the C-720UZ, up from the stock ISO 400 limit.**
+| **EXSpark FW V2.0 unlocks ISO 1800 on the C-720UZ, up from the stock ISO 400 limit.** | **EXSpark FW V3.3 unlocks ISO 1600 on the C-2 / D-230, up from the stock ISO 400 limit.** |
+| :---: | :---: |
+| [![Olympus C-720UZ ISO 1800 RAW edited in Lightroom](versions/c2-v3.3/samples/c720uz-iso1800.png)](#iso-1800-from-one-shutter-press) | [![Olympus C-2 camera JPEG at ISO 1600](versions/c2-v3.3/samples/iso1600.png)](#iso-500-to-1600-on-the-c-2) |
+| **C-720UZ · ISO 1800** · 1/25 s · f/2.8 | **C-2 · ISO 1600** · 1/50 s · f/2.8 |
+| RAW edited in Lightroom | In-camera JPEG |
+| [Compare JPEG and RAW](#iso-1800-from-one-shutter-press) | [Compare all six High ISO settings](#iso-500-to-1600-on-the-c-2) |
+
+*Both photographs were taken with flash off. The shutter speeds, framing and processing differ.*
+
+[Downloads and compatibility](#latest-releases) · [C-720 Ultra Zoom](#olympus-camedia-c-720-ultra-zoom) · [C-2 / D-230](#olympus-camedia-c-2--d-230) · [RAWSpark](#rawspark)
+
+## Latest releases
+
+| | Olympus C-720 Ultra Zoom | Olympus C-2 / D-230 |
+| --- | --- | --- |
+| Firmware | [**V2.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) | [**V3.3**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1) |
+| Required Olympus version | BOOT 1.000 / USER 1.030 | Global SR973 `v973u-75` |
+| **Compatible Core** | [**V1.4**](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN) and [**V1.4.1**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) | [**V1.4.1**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) |
+| Still capture | JPEG, 10-bit Bayer RAW or **RAW+JPEG** | JPEG or JPEG + 10-bit CMYG RAW |
+| EXSGUI | Six tabs in live view | Six tabs in playback |
+| Highlights | ISO 100–1800, manual focus, peaking, BULB | ISO 100–1600, manual exposure and focus, film recipes, Lua scripts |
+| **Tested on physical camera** | ✅ Both Core versions | ✅ Yes |
+
+[**C-720UZ firmware V2.0**](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/E0031030.bin) · [C-720UZ installation](versions/c720uz-v2.0/INSTALL.md) · [V2.0 release notes](versions/c720uz-v2.0/RELEASE-NOTES.md) · [Update log](#update-log)
+
+[**C-2 firmware V3.3**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/firmware.bin) · [**Shared Core V1.4.1**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) · [Shooting card package](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/EXSpark-Core-V1.4.1.zip) · [C-2 installation](versions/c2-v3.3/INSTALL.md) · [Release notes and checksums](versions/c2-v3.3/RELEASE-NOTES.md)
+
+> [!IMPORTANT]
+> **C-2 V3.3 requires Core V1.4.1.** If you share a shooting card with a C-720UZ running V2.0, use V1.4.1 on that card. The C-720UZ needs no firmware update. Back up your card and keep the two cameras’ firmware update folders separate.
+
+## Olympus CAMEDIA C-720 Ultra Zoom
 
 Choose ISO 100–1600 or switch on **H-ISO 1800**. Adjust focus by hand with up to 3× live magnification and red or white focus peaking. Save the Olympus JPEG and a 10-bit RAW together.
 
-[ISO and exposure](#extended-iso) · [Manual focus](#manual-focus-on-the-c-720uz) · [Focus peaking](#focus-peaking) · [JPEG Quality · Experimental](#experimental-jpeg-quality) · [Downloads](#latest-releases) · [C-2 / D-230](#olympus-camedia-c-2--d-230)
+[ISO and exposure](#extended-iso) · [Manual focus](#manual-focus-on-the-c-720uz) · [Focus peaking](#focus-peaking) · [JPEG Quality · Experimental](#experimental-jpeg-quality)
 
-## ISO 1800 from one shutter press
+### ISO 1800 from one shutter press
 
 | Olympus HQ JPEG | Matching RAW developed in Lightroom |
 | :---: | :---: |
@@ -28,28 +58,9 @@ Choose ISO 100–1600 or switch on **H-ISO 1800**. Adjust focus by hand with up 
 
 [Download the comparison slider, photos and Lightroom preset](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/EXSpark-C720UZ-V2.0-ISO1800-showcase.zip) · [See the edit settings](versions/c720uz-v2.0/README.md#lightroom-settings)
 
-## Latest releases
-
-| | Olympus C-720 Ultra Zoom | Olympus C-2 / D-230 |
-| --- | --- | --- |
-| Firmware | [**V2.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) | [**V3.2**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-core-v1.3) |
-| Required Olympus version | BOOT 1.000 / USER 1.030 | Global SR973 `v973u-75` |
-| Shared Core | V1.4 · EXC5 | V1.4 · EXC5 |
-| Still capture | JPEG, 10-bit Bayer RAW or **RAW+JPEG** | JPEG or JPEG + 10-bit CMYG RAW |
-| EXSGUI | Six tabs in live view | Six tabs in playback |
-| Highlights | ISO 100–1800, manual focus, peaking, BULB | Manual exposure and focus, film recipes, Lua scripts |
-| **Tested on physical camera** | ✅ Yes | ✅ Yes |
-
-[**C-720UZ firmware**](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/E0031030.bin) · [**Shared Core V1.4**](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN) · [Installation](versions/c720uz-v2.0/INSTALL.md) · [Release notes and checksums](versions/c720uz-v2.0/RELEASE-NOTES.md) · [Update log](#update-log)
-
-> [!IMPORTANT]
-> **Use C-720UZ V2.0 and Core V1.4 together** for the Image and MF controls. The C-2 stays on firmware V3.2 and needs no reflash. The two cameras share `CORE.BIN` but use different firmware. Check the Olympus version, back up your card and keep the two updaters separate.
-
-## Olympus CAMEDIA C-720 Ultra Zoom
+### Extended ISO
 
 With the flash head down, **hold rear Flash for one second** to open EXSGUI using the default shortcuts. From **Features**, press **Left once for MF** or **Left twice for Image**. Use **Up/Down** to select a row and **OK** to change it.
-
-### Extended ISO
 
 The Olympus ISO menu keeps Auto, 100, 200 and 400. The new **Image** tab adds intermediate steps and higher sensitivity. The native live display shows the selected ISO after a shot, the manual exposure meter responds to it and the JPEG records it in Exif.
 
@@ -196,20 +207,40 @@ An earlier diagnostic build read all 16 MiB of SDRAM in **106.1 seconds**. The c
 
 ## Olympus CAMEDIA C-2 / D-230
 
-### What V3.2 adds
+Switch on **High ISO** in EXSGUI to add **500, 640, 800, 1000, 1250 and 1600** to the EXSpark manual ISO picker. The exposure readout shows the selected ISO and the camera records it in JPEG Exif. In M mode, the EV meter responds as you change ISO.
 
-V3.2 brings manual focus, experimental AF selection, AF visualisation, custom white balance, film recipes and the shared Core to the stable line. Open the marked launcher photo in playback and press **OK/MENU**. Use Left/Right to move through **Features · AF · WB · FILM · Scripts · Misc**.
+[High ISO controls](#high-iso-on-the-c-2) · [Film simulation](#film-simulation--experimental) · [Manual focus and autofocus](#manual-focus-and-autofocus) · [Custom white balance](#custom-white-balance) · [Lua scripting](#lua-scripting--c-2)
 
-### Stock C-2 vs EXSpark V3.2
+### ISO 500 to 1600 on the C-2
 
-| Feature | Stock Olympus | EXSpark V3.2 |
+[![Six C-2 photographs of the same room. The wall and cabinet brighten as ISO increases.](versions/c2-v3.3/samples/iso-inspection.png)](versions/c2-v3.3/samples/iso-inspection.png)
+
+*Olympus C-2 · 1/50 s · f/2.8 · Flash off. Left to right, the top row shows ISO **500, 640, 800** and the bottom row shows ISO **1000, 1250, 1600**.*
+
+Look at the wall above the TV and the dark wood of the cabinet. Both get brighter at every step. At ISO 1600, more colour noise appears in the shadows and the bright window loses detail. [Compare the full-resolution crops](versions/c2-v3.3/README.md#fixed-exposure-test).
+
+### High ISO on the C-2
+
+1. Open the marked launcher photo in playback and press **OK/MENU**.
+2. In EXSGUI, choose **Features → High ISO** and press **OK** to turn it on. Press **DISPLAY** to close the menu.
+3. Return to live view. Press **Down** to open the EXSpark ISO picker, scroll past **400** and press **OK** to confirm.
+
+| Features → High ISO | Manual ISO picker |
+| :---: | :---: |
+| ![High ISO enabled in EXSGUI](versions/c2-v3.3/screens/high-enabled.png) | ![EXSpark manual ISO picker with 1600 selected](versions/c2-v3.3/screens/picker-1600.png) |
+
+*Emulated menu screens.* High ISO starts off. Enabling it also turns on ISO Mapping. Turning it off while a high value is selected returns ISO to Auto. The Auto range stays at 100–400.
+
+### Stock C-2 vs EXSpark V3.3
+
+| Feature | Stock Olympus | EXSpark V3.3 |
 | --- | --- | --- |
 | Standard JPEG photography | ✅ | ✅ |
 | JPEG + 10-bit CMYG RAW | — | ✅ Four reusable slots |
 | Exposure modes | Program auto | ✅ AUTO, A, S and M |
 | Shutter speeds | Automatic, 2 s to 1/800 s | ✅ 33 standard settings plus four experimental speeds |
 | Aperture selection | Automatic | ✅ f/2.8, f/5.6 or f/9.1 in A and M |
-| ISO selection | Auto 100–400 | ✅ Auto, 100, 141, 200, 283 or 400 |
+| ISO selection | Auto 100–400 | ✅ Auto, 100, 141, 200, 283, 400 and six optional steps through **1600** |
 | Live EV meter | — | ✅ In M |
 | RAW histogram | — | ✅ In playback |
 | Manual focus | — | ✅ In A, S and M |
@@ -303,7 +334,7 @@ The C-2 runs big-endian SPARC code. The C-720UZ runs little-endian ST20 code. **
 
 The C-2 loads native code banks. The C-720UZ reads a menu program that its firmware interprets. Through **HAL V1.1**, each firmware advertises its services. The menu hides unavailable controls and skips empty tabs. Compatible Core updates can change menus without another firmware flash. Adding a new camera service can still require firmware changes.
 
-[Core V1.4 layouts and compatibility](versions/c720uz-v2.0/README.md#shared-core)
+[Core V1.4.1 layouts and compatibility](versions/c2-v3.3/README.md#shared-core)
 
 ## Under the hood
 
@@ -316,16 +347,16 @@ The C-2 loads native code banks. The C-720UZ reads a menu program that its firmw
 
 ### RAM and NOR code space
 
-| Headroom in these builds | C-2 V3.2 | C-720UZ V2.0 |
+| Headroom in these builds | C-2 V3.3 | C-720UZ V2.0 |
 | --- | --- | --- |
-| **EXSpark workspace** | **326 KiB** left in the 512 KiB partition before app allocations | **1 MiB (1,048,576 bytes) reserved and unused during live shooting.** Released for review and playback. |
+| **EXSpark workspace** | **325 KiB** left in the 512 KiB partition before app allocations | **1 MiB (1,048,576 bytes) reserved and unused during live shooting.** Released for review and playback. |
 | Resident RAM | 14,647 bytes requested from the shared 30 KiB Olympus heap | 20 bytes left in the fixed USER state area |
 | Core limits | **68 bytes** left in the largest stored bank | **10 bytes** left in the menu program cache |
-| Firmware code space in NOR | **3,492 bytes** across 18 regions. Largest gap **396 bytes** | **15,858 bytes** contiguous in the 64 KiB extension |
+| Firmware code space in NOR | **2,915 bytes** across 18 regions. Largest gap **380 bytes** | **15,858 bytes** contiguous in the 64 KiB extension |
 
-The C-2 reserves 54 KiB for the native Core image, 100 KiB for display storage and 32 KiB for the monitor. The C-720UZ live workspace yields to Olympus when needed. EXSpark keeps persistent state outside it. The menu cache sits inside the fixed USER area.
+The C-2 reserves 55 KiB for the native Core image, 100 KiB for display storage and 32 KiB for the monitor. The C-720UZ live workspace yields to Olympus when needed. EXSpark keeps persistent state outside it. The menu cache sits inside the fixed USER area.
 
-These figures describe the [C-2 memory limits](versions/core-v1.3/MEMORY.md) and [C-720UZ V2.0 allocation](versions/c720uz-v2.0/README.md#memory). They exclude BOOT, calibration, updater code and unverified memory.
+These figures describe the [C-2 memory limits](versions/c2-v3.3/README.md#memory-and-validation) and [C-720UZ V2.0 allocation](versions/c720uz-v2.0/README.md#memory). They exclude BOOT, calibration, updater code and unverified memory.
 
 [EXS-Harness](https://github.com/FamousMaslina/EXS-Harness) runs selected Olympus routines and EXSpark components in emulation. It supports menu rendering, button replay, storage and allocation tests. Physical cameras provide the final check.
 
@@ -339,7 +370,8 @@ These figures describe the [C-2 memory limits](versions/core-v1.3/MEMORY.md) and
 
 | Date | Camera | EXSpark firmware | Compatible Core | Highlights |
 | --- | --- | --- | --- | --- |
-| 27 Dec 2026 | C-720UZ | [**V2.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) | [**V1.4**](versions/c720uz-v2.0/README.md) | ISO through 1600, H-ISO 1800, manual focus, live peaking, 3× preview and experimental JPEG Quality. |
+| 28 Dec 2026 | C-2 / D-230 | [**V3.3**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1) | [**V1.4.1**](versions/c2-v3.3/README.md) | High ISO adds six manual settings from 500 to 1600. The M-mode EV meter responds to the selected ISO. |
+| 27 Dec 2026 | C-720UZ | [**V2.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) | [**V1.4**](versions/c720uz-v2.0/README.md) and [**V1.4.1**](versions/c2-v3.3/README.md) | ISO through 1600, H-ISO 1800, manual focus, live peaking, 3× preview and experimental JPEG Quality. |
 | 27 Dec 2026 | C-720UZ | [**V1.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v1.0) | [**V1.3.1**](versions/c720uz-v1.0/README.md) | RAW+JPEG, white paper WB, seven Kelvin presets, BULB and three configurable Flash gestures. |
 | 25 Dec 2026 | C-2 / D-230 | [**V3.2**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-core-v1.3) | [**V1.3**](versions/core-v1.3/README.md) | Shared Core, manual focus, custom white balance and experimental film recipes. |
 | 25 Dec 2026 | C-720UZ | [**V0.2**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.2) | [**V1.3**](versions/core-v1.3/README.md) | Live EXSGUI, RAW toggle across shots and remappable Flash button. |
