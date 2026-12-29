@@ -1,4 +1,4 @@
-# Olympus C-720 Ultra Zoom V2.0 and shared Core V1.4
+# EXSpark V2.0 · Olympus CAMEDIA C-720 Ultra Zoom
 
 [Installation](INSTALL.md) · [Release notes and downloads](RELEASE-NOTES.md) · [ISO 1800 comparison](../../README.md#iso-1800-from-one-shutter-press) · [USB monitor](usb/README.md)
 
@@ -60,7 +60,9 @@ These are two separate comparisons. The JPEG quantization tables establish the f
 
 ## Shared Core
 
-Core V1.4 works on both physical cameras. The EXC5 file contains the six-tab C7IQ program, older C7MF and C7UI layouts and the C2SP program. The C-2 keeps its V3.2 firmware and features. Its Core label and checksums changed for V1.4. Separate offline tests covered C-2 controls, playback and dispatch. The C-720UZ camera tests covered the Image tab, high ISO, RAW+JPEG and the JPEG comparisons above.
+Firmware V2.0 supports **Core V1.4, V1.4.1 and [V1.5](../z2-v1.0/card/EXSPARK/CORE/CORE.BIN)**. To upgrade an existing card, back up and replace only `EXSPARK/CORE/CORE.BIN`. Keep the C720 preference files. If you also use the card on a C-2 running V3.3, choose V1.4.1 or V1.5.
+
+The C-720 Ultra Zoom reads the six-tab `C7IQ` menu through **HAL V1.1**. [Core V1.5](../z2-v1.0/README.md#core-v15-and-hal-v12) adds a separate DiMAGE Z2 menu for ARM HAL V1.2. The Olympus firmware and controls stay the same. The original V2.0 release package includes Core V1.4.
 
 ## Memory
 

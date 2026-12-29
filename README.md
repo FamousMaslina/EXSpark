@@ -23,9 +23,10 @@
 
 | | Konica Minolta DiMAGE Z2 | Olympus CAMEDIA C-720 Ultra Zoom | Olympus CAMEDIA C-2 / D-230 |
 | --- | --- | --- | --- |
-| Firmware | [**V1.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0) | [**V2.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) | [**V3.3**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1) |
+| Firmware | [**V1.0**](versions/z2-v1.0/README.md) | [**V2.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) | [**V3.3**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1) |
 | Base firmware | SX745 · 1.02 | BOOT 1.000 / USER 1.030 | Global SR973 `v973u-75` |
-| **Compatible Core** | [**V1.5**](https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.0/CORE.BIN) | [**V1.4**](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN) · [**V1.4.1**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) · [**V1.5**](https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.0/CORE.BIN) | [**V1.4.1**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) · [**V1.5**](https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.0/CORE.BIN) |
+| Hardware abstraction layer | [HAL V1.2 · ARM](versions/z2-v1.0/README.md#core-v15-and-hal-v12) | HAL V1.1 · ST20 | HAL V1.1 · SPARC |
+| **Compatible Core** | [**V1.5**](versions/z2-v1.0/README.md#core-v15-and-hal-v12) | [**V1.4**](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN) · [**V1.4.1**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) · [**V1.5**](versions/z2-v1.0/README.md#core-v15-and-hal-v12) | [**V1.4.1**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) · [**V1.5**](versions/z2-v1.0/README.md#core-v15-and-hal-v12) |
 | Still capture | JPEG, 12-bit Bayer RAW or **RAW+JPEG** | JPEG, 10-bit Bayer RAW or **RAW+JPEG** | JPEG or JPEG with 10-bit CMYG RAW |
 | EXSGUI | Five tabs in live view on the rear LCD | Six tabs in live view | Six tabs in playback |
 | Highlights | ISO 50–800, Auto ISO limits, Quick ISO and a live EV meter in M | ISO 100–1800, manual focus, focus peaking and BULB | ISO 100–1600, manual exposure and focus, film recipes and Lua scripts |
@@ -34,13 +35,13 @@
 > [!WARNING]
 > **DiMAGE Z2 viewfinder limitation** · Use the **rear LCD** for EXSpark controls. The ISO display can freeze or disappear in the electronic viewfinder (EVF), and EXSGUI and Quick ISO may be unavailable. Switch back to the LCD before changing settings or relying on RAW capture and ISO overrides.
 
-[**DiMAGE Z2 firmware V1.0**](#konica-minolta-dimage-z2) · [Custom menus](#exsgui-on-the-dimage-z2) · [Stock vs EXSpark](#stock-dimage-z2-vs-exspark-v10) · [ISO 800 test](#iso-800-on-the-z2) · [Lightroom settings](#lightroom-settings-for-the-dimage-z2)
+[**DiMAGE Z2 V1.0 + Core V1.5 card ZIP**](https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.0/EXSpark-Z2-V1.0-Core-V1.5.zip) · [Z2 installation](versions/z2-v1.0/INSTALL.md) · [Menu guide](versions/z2-v1.0/README.md) · [Release notes and checksums](versions/z2-v1.0/RELEASE-NOTES.md)
 
 [**C-720UZ firmware V2.0**](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/E0031030.bin) · [C-720UZ installation](versions/c720uz-v2.0/INSTALL.md) · [V2.0 release notes](versions/c720uz-v2.0/RELEASE-NOTES.md) · [Update log](#update-log)
 
 [**C-2 firmware V3.3**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/firmware.bin) · [**Shared Core V1.4.1**](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) · [Shooting card package](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/EXSpark-Core-V1.4.1.zip) · [C-2 installation](versions/c2-v3.3/INSTALL.md) · [Release notes and checksums](versions/c2-v3.3/RELEASE-NOTES.md)
 
-**Core V1.5 works on all three cameras.** Use an SD card for the DiMAGE Z2. The two Olympus cameras can share a SmartMedia shooting card with Core V1.4.1 or V1.5. Keep each camera’s firmware update files separate.
+**[Core V1.5](versions/z2-v1.0/README.md#core-v15-and-hal-v12) works on all three cameras.** The Z2 uses SD. The two Olympus cameras can share a SmartMedia shooting card with Core V1.4.1 or V1.5. To upgrade an existing C-720UZ V2.0 or C-2 V3.3 installation, back up and replace only `EXSPARK/CORE/CORE.BIN`. Keep your settings, scripts and launchers. Each camera still needs its own firmware.
 
 ## Konica Minolta DiMAGE Z2
 
@@ -427,9 +428,9 @@ Keep the originals and any matching JPEGs. Existing files are never overwritten.
 
 **Core V1.5** contains the programs for all three cameras in a single `CORE.BIN` file. Each camera reads its own section of the EXC5 file. The DiMAGE Z2 and C-720 Ultra Zoom interpret menu programs in firmware. The C-2 / D-230 loads native code banks.
 
-On the Z2, **HAL V1.2** connects EXSGUI to the camera’s own fonts, buttons, exposure controls and card services. The Olympus cameras keep their existing firmware interfaces. The Z2 saves its preferences on SD. The Olympus cameras keep theirs on SmartMedia.
+The **hardware abstraction layer (HAL)** connects Core to each camera’s buttons, display, exposure controls and storage. **HAL V1.2** adds ARM support for the DiMAGE Z2 and uses the camera’s own fonts to draw EXSGUI. The C-720 Ultra Zoom and C-2 / D-230 keep **HAL V1.1**. Installing Core V1.5 on either Olympus camera requires no firmware change.
 
-[Olympus Core V1.4.1 layouts and compatibility](versions/c2-v3.3/README.md#shared-core)
+[Core V1.5 layout and HAL V1.2](versions/z2-v1.0/README.md#core-v15-and-hal-v12) · [Olympus Core V1.4.1 layout](versions/c2-v3.3/README.md#shared-core)
 
 ## Under the hood
 
@@ -466,9 +467,9 @@ The C-2 reserves 55 KiB for the native Core image, 100 KiB for display storage a
 
 | Date | Camera | EXSpark firmware | Compatible Core | Highlights |
 | --- | --- | --- | --- | --- |
-| 30 Dec 2026 | Konica Minolta DiMAGE Z2 | [**V1.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0) | [**V1.5**](versions/z2-v1.0/README.md) | Five-tab EXSGUI, 12-bit RAW, RAW+JPEG, RAW EXIF, ISO 50–800, Auto ISO limits and a live EV meter in M mode. |
-| 28 Dec 2026 | Olympus CAMEDIA C-2 / D-230 | [**V3.3**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1) | [**V1.4.1**](versions/c2-v3.3/README.md) · [**V1.5**](https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.0/CORE.BIN) | High ISO adds six manual settings from 500 to 1600. The M-mode EV meter responds to the selected ISO. |
-| 27 Dec 2026 | Olympus CAMEDIA C-720 Ultra Zoom | [**V2.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) | [**V1.4**](versions/c720uz-v2.0/README.md) · [**V1.4.1**](versions/c2-v3.3/README.md) · [**V1.5**](https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.0/CORE.BIN) | ISO through 1600, H-ISO 1800, manual focus, live peaking, 3× preview and experimental JPEG Quality. |
+| 30 Dec 2026 | Konica Minolta DiMAGE Z2 | [**V1.0**](versions/z2-v1.0/README.md) | [**V1.5**](versions/z2-v1.0/README.md) | Five-tab EXSGUI, 12-bit RAW, RAW+JPEG, RAW EXIF, ISO 50–800, Auto ISO limits and a live EV meter in M mode. |
+| 28 Dec 2026 | Olympus CAMEDIA C-2 / D-230 | [**V3.3**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1) | [**V1.4.1**](versions/c2-v3.3/README.md) · [**V1.5**](versions/z2-v1.0/README.md#core-v15-and-hal-v12) | High ISO adds six manual settings from 500 to 1600. The M-mode EV meter responds to the selected ISO. |
+| 27 Dec 2026 | Olympus CAMEDIA C-720 Ultra Zoom | [**V2.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) | [**V1.4**](versions/c720uz-v2.0/README.md) · [**V1.4.1**](versions/c2-v3.3/README.md) · [**V1.5**](versions/z2-v1.0/README.md#core-v15-and-hal-v12) | ISO through 1600, H-ISO 1800, manual focus, live peaking, 3× preview and experimental JPEG Quality. |
 | 27 Dec 2026 | C-720UZ | [**V1.0**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v1.0) | [**V1.3.1**](versions/c720uz-v1.0/README.md) | RAW+JPEG, white paper WB, seven Kelvin presets, BULB and three configurable Flash gestures. |
 | 25 Dec 2026 | C-2 / D-230 | [**V3.2**](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-core-v1.3) | [**V1.3**](versions/core-v1.3/README.md) | Shared Core, manual focus, custom white balance and experimental film recipes. |
 | 25 Dec 2026 | C-720UZ | [**V0.2**](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.2) | [**V1.3**](versions/core-v1.3/README.md) | Live EXSGUI, RAW toggle across shots and remappable Flash button. |

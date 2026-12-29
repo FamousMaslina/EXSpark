@@ -6,8 +6,8 @@
 
 | Camera | Firmware | Compatible Core | Tested on camera |
 | --- | --- | --- | --- |
-| C-2 / D-230 | [V3.3](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1) | [V1.4.1](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) | ✅ Yes |
-| C-720 Ultra Zoom | [V2.0](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) | [V1.4](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN) and [V1.4.1](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) | ✅ Both |
+| C-2 / D-230 | [V3.3](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1) | [V1.4.1](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) · [V1.5](../z2-v1.0/card/EXSPARK/CORE/CORE.BIN) | ✅ Yes |
+| C-720 Ultra Zoom | [V2.0](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) | [V1.4](https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN) · [V1.4.1](https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN) · [V1.5](../z2-v1.0/card/EXSPARK/CORE/CORE.BIN) | ✅ Yes |
 
 ## Using High ISO
 
@@ -35,9 +35,11 @@ The wall brightens at each step. The cabinet shows more colour noise as ISO rise
 
 ## Shared Core
 
-Use **Core V1.4.1** for a shooting card shared by C-2 V3.3 and C-720UZ V2.0. On the C-2, the firmware draws the longer ISO list and the four-digit meter labels. The new firmware and Core require matching display routines. Keep Core V1.4 with C-2 V3.2 if you stay on that release.
+Use **Core V1.4.1 or V1.5** for a shooting card shared by C-2 V3.3 and C-720UZ V2.0. To upgrade, back up and replace only `EXSPARK/CORE/CORE.BIN`. Keep the launcher, scripts, film recipes, preferences and RAW slots. Stay with Core V1.4 if the C-2 still runs V3.2.
 
-The 60,636-byte [EXC5](../core-v1.3/FORMAT.md) file keeps three C-720UZ menu profiles followed by the C-2 program. The C-720UZ profiles retain their V1.4 controls. Both versions of Core have been tested on the C-720UZ with V2.0.
+[Core V1.5](../z2-v1.0/README.md#core-v15-and-hal-v12) adds the DiMAGE Z2’s ARM menu for HAL V1.2. The C-2 continues to load the `C2SP` program through HAL V1.1. Firmware V3.3 draws the longer ISO list and four-digit meter labels. No Olympus firmware update is needed to switch from Core V1.4.1 to V1.5.
+
+The table below describes the original 60,636-byte **Core V1.4.1** [EXC5](../core-v1.3/FORMAT.md) file included with this release. See the [Core V1.5 directory](../z2-v1.0/release.json) for the updated offsets and checksums.
 
 | Section | ABI | Offset | Bytes | CRC32 |
 | --- | ---: | ---: | ---: | --- |

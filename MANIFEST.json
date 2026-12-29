@@ -41,8 +41,8 @@
       "sha256": "fd424f1079d42eefe7daf4487958f473a93afc5f62d41dff9d44b3109d3480dc"
     },
     "README.md": {
-      "bytes": 41587,
-      "sha256": "ffc3194ede6200f6f0ff9e09c14950f508b2c7eb43b6eb24b276c2e286c13f08"
+      "bytes": 41878,
+      "sha256": "8eafe6bfb0445ad1b0de9be237c0c34359af389cc258902a4b30c439b4d63ec4"
     },
     "assets/exspark-wordmark.png": {
       "bytes": 433646,
@@ -205,8 +205,8 @@
       "sha256": "8dade8625644dd1eeb1bd3806da3b24b7f689bcb84e363489b8e7c8e3d87a1f5"
     },
     "versions/README.md": {
-      "bytes": 2040,
-      "sha256": "fcd453697dc07e0daecb29e79b4d9a3fa51b1929c623366eaf2af4d0c6247360"
+      "bytes": 2226,
+      "sha256": "e4c06911f11715eb1eb7d1370889c1808e4fc04ba758db121e1ecddbe8690962"
     },
     "versions/fw-v1.3.1/COPYRIGHT": {
       "bytes": 719,
@@ -6286,11 +6286,11 @@
     },
     "versions/c720uz-v2.0/MANIFEST.json": {
       "bytes": 7814,
-      "sha256": "2959c822aa03902567f101246a548e6cab4bfd39238b4babe5ef36cbe20b28cd"
+      "sha256": "1e3817c039a5a1b73b5d09bc5d7e4f94b4ab74fff928533fb7b8fd7e6ccc877d"
     },
     "versions/c720uz-v2.0/README.md": {
-      "bytes": 6164,
-      "sha256": "19bb324fe16524a8a1ab203800baf4581bd6f3d601f2ef7e2163b5905c018bad"
+      "bytes": 6320,
+      "sha256": "547ba1de03d0484b69e8d00a1eb0464d9d6616913a70b6ecfcf4b423ca147455"
     },
     "versions/c720uz-v2.0/RELEASE-NOTES.md": {
       "bytes": 4868,
@@ -6518,11 +6518,11 @@
     },
     "versions/c2-v3.3/MANIFEST.json": {
       "bytes": 16371,
-      "sha256": "1980bbf72093ee15f195cf95454d55aeee759917342e12120b2d77e1171109fd"
+      "sha256": "11aab16635fea310e806103c75ece1f3e901942ac9284e902279c7bfa7b8269d"
     },
     "versions/c2-v3.3/README.md": {
-      "bytes": 5297,
-      "sha256": "181452e327215ce4c0c264bca7d0ecd69567f97c796cc3a696825839d53c9fde"
+      "bytes": 5680,
+      "sha256": "f6391885bf28e14e179a76a8f99c0d57c12ec514cfde34ea022bf868bb569ead"
     },
     "versions/c2-v3.3/RELEASE-NOTES.md": {
       "bytes": 2828,
@@ -6970,11 +6970,11 @@
     },
     "versions/z2-v1.0/MANIFEST.json": {
       "bytes": 3606,
-      "sha256": "3dffba941937b8aca26029ddeb870fc01953154590ae0710d247becaf07df794"
+      "sha256": "c622ca644e87f3a4ea463df72e2b8cc85cf33758d2613360fc5997d329645a13"
     },
     "versions/z2-v1.0/README.md": {
-      "bytes": 4550,
-      "sha256": "f2fa8685522cafb4727999980b164fbf82ca35d14a2e7fd265ddc40da2431e31"
+      "bytes": 5593,
+      "sha256": "c15e9363259f3e2aa60a6ce53ef333cd4a0a1fa3bb7c8c40b97f1495befe0d68"
     },
     "versions/z2-v1.0/RELEASE-NOTES.md": {
       "bytes": 3033,

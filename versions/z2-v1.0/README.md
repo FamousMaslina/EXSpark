@@ -1,6 +1,6 @@
 # Konica Minolta DiMAGE Z2 V1.0 and EXSpark Core V1.5
 
-[Download](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0) · [Installation](INSTALL.md) · [Checksums](RELEASE-NOTES.md) · [ISO 800 comparison and Lightroom settings](../../README.md#konica-minolta-dimage-z2)
+[Core V1.5 and HAL V1.2](#core-v15-and-hal-v12) · [Installation](INSTALL.md) · [Checksums](RELEASE-NOTES.md) · [ISO 800 comparison and Lightroom settings](../../README.md#konica-minolta-dimage-z2)
 
 Tap **OK** in still live view on the rear LCD. Use **Left/Right** to change tabs, **Up/Down** to select a row and **OK** to change its value. **MENU** or **CLOSE** restores the camera display.
 
@@ -22,6 +22,22 @@ Tap **OK** in still live view on the rear LCD. Use **Left/Right** to change tabs
 - **Display → M EV Meter** shows thirds of a stop, limited to ±3 EV. A positive value means more exposure than the meter recommends. Dashes indicate no usable reading.
 - **Skip Date** suppresses the startup prompt without correcting the clock. **Status** reports the firmware, Core, HAL and preference state. **SAVED** confirms a card write. If the menu says **SESSION ONLY**, check both preference files.
 
+## Core V1.5 and HAL V1.2
+
+The Z2 uses [Core V1.5](card/EXSPARK/CORE/CORE.BIN) on SD. The [ARM hardware abstraction layer](source/z2.h) in firmware V1.0 connects the menu to the Z2’s own display, buttons, exposure controls and card services. The **Status** tab identifies the Core and HAL separately.
+
+The same 63,196-byte file runs on C-720 Ultra Zoom V2.0 and C-2 V3.3 with their existing HAL V1.1 interfaces. On Olympus SmartMedia, replace only `EXSPARK/CORE/CORE.BIN`. Leave the two Z2PREF files on the Z2 card.
+
+| Camera | Firmware | HAL | Section used by this firmware |
+| --- | --- | --- | --- |
+| Konica Minolta DiMAGE Z2 | V1.0 | V1.2 · ARM | `Z2UI` · 994-byte menu |
+| Olympus CAMEDIA C-720 Ultra Zoom | V2.0 | V1.1 · ST20 | `C7IQ` · 1,334-byte menu |
+| Olympus CAMEDIA C-2 / D-230 | V3.3 | V1.1 · SPARC | `C2SP` · 55,516-byte program |
+
+The [EXC5 directory](release.json) lists all six sections, their offsets and checksums. The Z2 loader checks its menu length and CRC. Keep the matching Core and firmware together.
+
+**Core V1.5 SHA-256** `b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433`
+
 ## Camera and offline checks
 
 The rear LCD menus, Flash shortcut, Manual EV meter and shooting with the update folder present worked on a DiMAGE Z2. Four Manual exposures at 1/50 s and f/2.8 recorded ISO 400, 500, 640 and 800 in their RAW files. The measured relative signals were 1.00×, 1.25×, 1.59× and 1.99×. These readings describe one scene. Colour, white balance and absolute ISO calibration remain provisional.
@@ -41,4 +57,4 @@ python -B source/shared.py
 python -B source/rebuild.py path/to/original/firmware.bin output
 ~~~
 
-The builder checks the factory image SHA-256, reconstructs the shared Core from the published C-2 V3.3 card and the menu sources, compiles the ARM application changes and verifies both output hashes. It does not access devices. The version directory also contains the Core and two blank Z2 preference files. The combined firmware is available as a release asset.
+The builder checks the factory image SHA-256, reconstructs the shared Core from the published C-2 V3.3 card and the menu sources, compiles the ARM application changes and verifies both output hashes. It does not access devices. The version directory also contains the Core and two blank Z2 preference files.
