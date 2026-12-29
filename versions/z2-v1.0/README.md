@@ -1,6 +1,6 @@
 # Konica Minolta DiMAGE Z2 V1.0 and EXSpark Core V1.5
 
-[Core V1.5 and HAL V1.2](#core-v15-and-hal-v12) · [Installation](INSTALL.md) · [Checksums](RELEASE-NOTES.md) · [ISO 800 comparison and Lightroom settings](../../README.md#konica-minolta-dimage-z2)
+[Download](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0) · [Installation](INSTALL.md) · [Checksums](RELEASE-NOTES.md) · [ISO 800 comparison and Lightroom settings](../../README.md#konica-minolta-dimage-z2)
 
 Tap **OK** in still live view on the rear LCD. Use **Left/Right** to change tabs, **Up/Down** to select a row and **OK** to change its value. **MENU** or **CLOSE** restores the camera display.
 
@@ -57,4 +57,4 @@ python -B source/shared.py
 python -B source/rebuild.py path/to/original/firmware.bin output
 ~~~
 
-The builder checks the factory image SHA-256, reconstructs the shared Core from the published C-2 V3.3 card and the menu sources, compiles the ARM application changes and verifies both output hashes. It does not access devices. The version directory also contains the Core and two blank Z2 preference files.
+The builder checks the factory image SHA-256, reconstructs the shared Core from the published C-2 V3.3 card and the menu sources, compiles the ARM application changes and verifies both output hashes. It does not access devices. The version directory also contains the Core and two blank Z2 preference files. The combined firmware is available as a release asset.

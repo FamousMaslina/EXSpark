@@ -41,8 +41,8 @@
       "sha256": "fd424f1079d42eefe7daf4487958f473a93afc5f62d41dff9d44b3109d3480dc"
     },
     "README.md": {
-      "bytes": 41878,
-      "sha256": "8eafe6bfb0445ad1b0de9be237c0c34359af389cc258902a4b30c439b4d63ec4"
+      "bytes": 42140,
+      "sha256": "533bb5bb02c5b3894504221f01269a3659b03f35fd72d926e2dc80978fe1ca68"
     },
     "assets/exspark-wordmark.png": {
       "bytes": 433646,
@@ -6970,11 +6970,11 @@
     },
     "versions/z2-v1.0/MANIFEST.json": {
       "bytes": 3606,
-      "sha256": "c622ca644e87f3a4ea463df72e2b8cc85cf33758d2613360fc5997d329645a13"
+      "sha256": "6fc1388d6b53af59d1153336261e2e7e1aaaad6583b4a558e5047fea970f249a"
     },
     "versions/z2-v1.0/README.md": {
-      "bytes": 5593,
-      "sha256": "c15e9363259f3e2aa60a6ce53ef333cd4a0a1fa3bb7c8c40b97f1495befe0d68"
+      "bytes": 5677,
+      "sha256": "f414d105d9b7343cdd2c8e71cc3c72e095092218239e90b86cb1efd145be9844"
     },
     "versions/z2-v1.0/RELEASE-NOTES.md": {
       "bytes": 3033,
