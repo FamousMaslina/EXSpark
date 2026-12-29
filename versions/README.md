@@ -5,6 +5,7 @@ original artifacts and labels; canonical mappings appear in current documentatio
 
 | Package | Firmware / Core | Status |
 | --- | --- | --- |
+| [DiMAGE Z2](z2-v1.0/README.md) | Z2 V1.0 / Core V1.5 · also supports C-720UZ V2.0 and C-2 V3.3 | Camera tested · use the rear LCD |
 | [High ISO on the C-2](c2-v3.3/README.md) | C-2 V3.3 / Core V1.4.1 · also supports C-720UZ V2.0 | Camera tested |
 | [Extended ISO, manual focus and peaking](c720uz-v2.0/README.md) | C-720UZ V2.0 / Core V1.4 or V1.4.1 | Camera tested · JPEG Quality experimental |
 | [RAW+JPEG, white balance, BULB and Flash shortcuts](c720uz-v1.0/README.md) | C-720UZ V1.0 / Core V1.3.1 · also supports C-2 V3.2 | Camera tested |

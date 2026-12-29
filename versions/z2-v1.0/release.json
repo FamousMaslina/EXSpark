@@ -1,0 +1,88 @@
+{
+  "tag": "z2-fw-v1.0",
+  "model": "Konica Minolta DiMAGE Z2",
+  "firmware": {
+    "version": "V1.0",
+    "sha256": "67125cb2ba12127249797d956434484a75b25be0b3977bc6827c05d81ff88251",
+    "bytes": 1993492,
+    "stock_version": "SX745 1.02",
+    "stock_sha256": "a9af26e5e70f9c1ccf86136de4423b3d159a8fa609e6e0780c8e69042125c9c2",
+    "path": "FIRMWARE/FIRMWARE.BIN",
+    "hal": "V1.2 ARM"
+  },
+  "core": {
+    "sha256": "b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433",
+    "bytes": 63196,
+    "sections": {
+      "C7AF": {
+        "abi": 3,
+        "offset": 512,
+        "bytes": 1334,
+        "crc32": "F1537117"
+      },
+      "C7IQ": {
+        "abi": 3,
+        "offset": 2048,
+        "bytes": 1334,
+        "crc32": "003407BC"
+      },
+      "C7MF": {
+        "abi": 3,
+        "offset": 3584,
+        "bytes": 1318,
+        "crc32": "CB12608D"
+      },
+      "C7UI": {
+        "abi": 3,
+        "offset": 5120,
+        "bytes": 1122,
+        "crc32": "72546D4B"
+      },
+      "Z2UI": {
+        "abi": 3,
+        "offset": 6656,
+        "bytes": 994,
+        "crc32": "4BCC2AF8"
+      },
+      "C2SP": {
+        "abi": 4,
+        "offset": 7680,
+        "bytes": 55516,
+        "crc32": "4A38F285"
+      }
+    },
+    "hal": {
+      "Z2": "1.2",
+      "C720UZ": "1.1",
+      "C2": "1.1"
+    },
+    "version": "V1.5"
+  },
+  "assets": [
+    {
+      "name": "CORE.BIN",
+      "bytes": 63196,
+      "sha256": "b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433"
+    },
+    {
+      "name": "EXSpark-Z2-V1.0-Core-V1.5.zip",
+      "bytes": 849302,
+      "sha256": "2007a1cb4eea54375ddc93e63158c68816142dd202c3a1c90243b2fd2236f793"
+    },
+    {
+      "name": "FIRMWARE.BIN",
+      "bytes": 1993492,
+      "sha256": "67125cb2ba12127249797d956434484a75b25be0b3977bc6827c05d81ff88251"
+    }
+  ],
+  "compatible_olympus": {
+    "C-2 / D-230": {
+      "firmware": "3.3",
+      "sha256": "129a08c3c577e74d145b986dd4f8662272c0dcbc531eecd56962addd39cb2b48"
+    },
+    "C-720 Ultra Zoom": {
+      "firmware": "2.0",
+      "sha256": "d1ea10ecef9408347adc6e75cf29aa0ab425693362edf7bd9de4ddcad69165c5"
+    }
+  }
+}

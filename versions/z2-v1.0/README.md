@@ -1,0 +1,44 @@
+# Konica Minolta DiMAGE Z2 V1.0 and EXSpark Core V1.5
+
+[Download](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0) · [Installation](INSTALL.md) · [Checksums](RELEASE-NOTES.md) · [ISO 800 comparison and Lightroom settings](../../README.md#konica-minolta-dimage-z2)
+
+Tap **OK** in still live view on the rear LCD. Use **Left/Right** to change tabs, **Up/Down** to select a row and **OK** to change its value. **MENU** or **CLOSE** restores the camera display.
+
+| Features | Image |
+| :---: | :---: |
+| ![RAW and JPEG with exposure metadata](../../assets/z2-features.png) | ![ISO 800 and configurable Auto ISO limits](../../assets/z2-iso800.png) |
+
+*EXSGUI screens rendered in emulation.*
+
+> [!WARNING]
+> Use the rear LCD. In the electronic viewfinder, the ISO display can freeze or disappear and the EXSpark menus may be unavailable. RAW and extended ISO overrides may also be inactive.
+
+## Capture
+
+- **Features → Save As** cycles through JPG, RAW and RAW+JPG. A 5,869,568-byte RAW contains 2,288 × 1,710 native 12-bit Bayer samples. A pair shares the same file number. JPEG quality can be Fine, Standard or Economy. Allow space for both files. The paired mode reserves an extra 4 MiB of free space for the JPEG.
+- **RAW EXIF** starts off. Enable it before shooting to store shutter speed, aperture, ISO and exposure mode. [RAWSpark V0.5](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.5-b0018) reads the metadata from the RAW and exports standard DNG fields. Missing capture data or unrecognised padding can leave a plain RAW. The camera clock must be set separately.
+- **Flash Key → ISO** assigns the Flash button to Quick ISO. The camera’s **Key func.** menu also offers **Sensitivity**. Select a stock assignment to restore its original function.
+- **Image** offers 13 fixed sensitivities from ISO 50 to 800. Enable **Ext Auto** to select Auto and choose **Min Auto** and **Max Auto**. A fixed value takes priority. Choose **Stock** with Ext Auto off to use the camera’s sensitivity setting.
+- **Display → M EV Meter** shows thirds of a stop, limited to ±3 EV. A positive value means more exposure than the meter recommends. Dashes indicate no usable reading.
+- **Skip Date** suppresses the startup prompt without correcting the clock. **Status** reports the firmware, Core, HAL and preference state. **SAVED** confirms a card write. If the menu says **SESSION ONLY**, check both preference files.
+
+## Camera and offline checks
+
+The rear LCD menus, Flash shortcut, Manual EV meter and shooting with the update folder present worked on a DiMAGE Z2. Four Manual exposures at 1/50 s and f/2.8 recorded ISO 400, 500, 640 and 800 in their RAW files. The measured relative signals were 1.00×, 1.25×, 1.59× and 1.99×. These readings describe one scene. Colour, white balance and absolute ISO calibration remain provisional.
+
+Offline checks covered menu rendering, RAW and paired saves, exposure controls, preferences and loading the update into RAM. The update replay stops before programming. Core V1.5 was also tested on the Olympus C-720 Ultra Zoom and C-2. The public C-720 Ultra Zoom V2.0 and C-2 V3.3 loaders were checked separately in emulation.
+
+## Memory
+
+During rear LCD live shooting, the allocator checks 200 recording entries before reducing its limits. If an occupied entry conflicts with the proposed 1 MiB or its range is invalid, stock limits apply. Review and playback also use stock limits. The still buffer loses 1 MiB while reserved. The second buffer shares the same upper boundary and can lose more. The impact on burst length has not been measured. EXSpark writes no data to this area. Exclusive access and DMA behaviour remain unverified.
+
+## Reproduce the release
+
+The [ARM sources](source/), [patch map](patch-map.json) and [component hashes](release.json) describe this build. From this directory use Python 3.11 or later with assertions enabled, GNU Arm Embedded GCC 13.3.0 and the matching binutils on PATH. Supply the original DiMAGE Z2 1.02 application BIN separately. Choose a new output directory.
+
+~~~powershell
+python -B source/shared.py
+python -B source/rebuild.py path/to/original/firmware.bin output
+~~~
+
+The builder checks the factory image SHA-256, reconstructs the shared Core from the published C-2 V3.3 card and the menu sources, compiles the ARM application changes and verifies both output hashes. It does not access devices. The version directory also contains the Core and two blank Z2 preference files. The combined firmware is available as a release asset.

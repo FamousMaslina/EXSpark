@@ -73,3 +73,13 @@ versions/c2-v3.3/Firmware/firmware.bin SHA-256 129a08c3c577e74d145b986dd4f866227
 The original Global SR973 base and third-party terms above still apply.
 The C-720UZ firmware remains V2.0. The comparison panels show resized
 C-2 camera JPEGs and full-resolution crops without camera metadata.
+
+30 December 2026. Konica Minolta DiMAGE Z2 V1.0 and shared Core V1.5
+The DiMAGE Z2 FIRMWARE.BIN release asset combines EXSpark changes with
+Konica Minolta SX745 1.02 application code. Original firmware bytes remain
+third-party material. The EXSpark licence and the C-2 exception do not
+grant rights to Konica Minolta firmware. This is an independent project.
+FIRMWARE.BIN SHA-256 67125cb2ba12127249797d956434484a75b25be0b3977bc6827c05d81ff88251
+CORE.BIN SHA-256 b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433
+The two Z2 photographs are Lightroom exports of one exposure. The two
+menu illustrations are emulated screens. Olympus firmware is unchanged.

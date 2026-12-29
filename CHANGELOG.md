@@ -1,5 +1,11 @@
 # Changelog
 
+## [Konica Minolta DiMAGE Z2 V1.0 and Core V1.5](versions/z2-v1.0/README.md) · 30 December 2026
+
+- Open five EXSGUI tabs in live view on the rear LCD. Save standalone 12-bit RAW or RAW+JPEG with optional RAW exposure metadata.
+- Select ISO 50–800, assign Quick ISO to Flash, set Auto ISO limits and use the Manual EV meter. The electronic viewfinder has a known display and control limitation.
+- Core V1.5 also works with the Olympus C-720 Ultra Zoom V2.0 and C-2 V3.3.
+
 ## [C-2 / D-230 V3.3 and Core V1.4.1](versions/c2-v3.3/README.md) · 28 December 2026
 
 - Unlock ISO 1600 on the C-2, up from the stock ISO 400 limit. Enable High ISO in EXSGUI to add six settings to the manual ISO picker.

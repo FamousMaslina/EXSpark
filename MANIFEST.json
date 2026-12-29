@@ -1,8 +1,8 @@
 {
   "project": "EXSpark",
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "creator": "FamousMaslina",
-  "license": "GPL-2.0-only with the additional permission in LICENSE-EXCEPTION; Olympus material excluded",
+  "license": "GPL-2.0-only with the additional permission in LICENSE-EXCEPTION. Olympus and Konica Minolta material excluded.",
   "files": {
     ".gitattributes": {
       "bytes": 146,
@@ -13,8 +13,8 @@
       "sha256": "7da08ccebcb8ce66ca42fb2d530906a9900bcf33111038740e233c2d622bd593"
     },
     "CHANGELOG.md": {
-      "bytes": 10861,
-      "sha256": "ef9e62a20d6e1c8d39d1d9116d529b806089aa25543a3fb9a4711b05cfdb67cd"
+      "bytes": 11335,
+      "sha256": "a355541c31cad4d91daec39549f142069801cc67f3f8a30207f46db892cbddf0"
     },
     "CONTRIBUTING.md": {
       "bytes": 884,
@@ -37,12 +37,12 @@
       "sha256": "6651c71007d024cbc662e9d9e01ffba3c2012ace93f88e18cd49380581879c3a"
     },
     "NOTICE": {
-      "bytes": 4340,
-      "sha256": "17ac04820c7b0ea2a842e5c57c722f5067698121468089d757504f843439c8d8"
+      "bytes": 5010,
+      "sha256": "fd424f1079d42eefe7daf4487958f473a93afc5f62d41dff9d44b3109d3480dc"
     },
     "README.md": {
-      "bytes": 32171,
-      "sha256": "c2f7327e07ad1f0c3f735ea35ddadfddb02d55658399a9965445fbc0e8ff2e1f"
+      "bytes": 41587,
+      "sha256": "ffc3194ede6200f6f0ff9e09c14950f508b2c7eb43b6eb24b276c2e286c13f08"
     },
     "assets/exspark-wordmark.png": {
       "bytes": 433646,
@@ -205,8 +205,8 @@
       "sha256": "8dade8625644dd1eeb1bd3806da3b24b7f689bcb84e363489b8e7c8e3d87a1f5"
     },
     "versions/README.md": {
-      "bytes": 1904,
-      "sha256": "362b1673e37d21c65589aa7951f5e131b0af0dbd7e5b58c368f4610264bcada3"
+      "bytes": 2040,
+      "sha256": "fcd453697dc07e0daecb29e79b4d9a3fa51b1929c623366eaf2af4d0c6247360"
     },
     "versions/fw-v1.3.1/COPYRIGHT": {
       "bytes": 719,
@@ -6947,36 +6947,169 @@
     "versions/c2-v3.3/tools/rebuild.py": {
       "bytes": 2883,
       "sha256": "487ba23d1bc5ffd8374fdb6d225289fae82995f880a492daef1c282a833f2058"
+    },
+    "assets/PICT0004.jpg": {
+      "bytes": 6239453,
+      "sha256": "ea864c850b69d36532b36c33fc397ec52f4377159c54034547a5d05ba3f441a5"
+    },
+    "assets/PICT0004-Enhanced-NR-2.jpg": {
+      "bytes": 2859280,
+      "sha256": "af306e943c84f5d2b7ab173b91a4957dcbc742c14394f19b9dc0dc4c6d096077"
+    },
+    "assets/z2-features.png": {
+      "bytes": 2148,
+      "sha256": "939bcbbdac945f294f97d2a49b6c68ac8785f8cb7a4e2946a1cf5ac3ead25779"
+    },
+    "assets/z2-iso800.png": {
+      "bytes": 1700,
+      "sha256": "d8f7b974f455e37361d61d118c8435e27dcfc2f4e73ae04b79a99ee8b0bda96e"
+    },
+    "versions/z2-v1.0/INSTALL.md": {
+      "bytes": 2941,
+      "sha256": "1c963ce0e65319254406b76a585f03b5d7d8aec84811faab3a6b1ebe9701bb2d"
+    },
+    "versions/z2-v1.0/MANIFEST.json": {
+      "bytes": 3606,
+      "sha256": "3dffba941937b8aca26029ddeb870fc01953154590ae0710d247becaf07df794"
+    },
+    "versions/z2-v1.0/README.md": {
+      "bytes": 4550,
+      "sha256": "f2fa8685522cafb4727999980b164fbf82ca35d14a2e7fd265ddc40da2431e31"
+    },
+    "versions/z2-v1.0/RELEASE-NOTES.md": {
+      "bytes": 3033,
+      "sha256": "6402e68ddf9f871b582625469dff17692e80cc01426d3e3f7134f02e9ef9041e"
+    },
+    "versions/z2-v1.0/card/EXSPARK/CORE/CORE.BIN": {
+      "bytes": 63196,
+      "sha256": "b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433"
+    },
+    "versions/z2-v1.0/card/Z2PREF0.CFG": {
+      "bytes": 512,
+      "sha256": "8d7087eec8a1d5c0df7b0e7750a51b1a5c44e37f2427dedbc83b526eeb6c760d"
+    },
+    "versions/z2-v1.0/card/Z2PREF1.CFG": {
+      "bytes": 512,
+      "sha256": "9f3bd24d67b75a7de33efc05d8afda3bb2b44df7f22898c29b699c9b387ebb10"
+    },
+    "versions/z2-v1.0/patch-map.json": {
+      "bytes": 3391,
+      "sha256": "9bed75df22f31be5758fe7704c5a2cc0d7c6d54e585a8bc57e540fb31ebc50b0"
+    },
+    "versions/z2-v1.0/release.json": {
+      "bytes": 2132,
+      "sha256": "de710a05ce3c91ebcc5c1d9d1b72d9413abb41891279a7d691b5ee8d0b3319a1"
+    },
+    "versions/z2-v1.0/source/b3.h": {
+      "bytes": 374,
+      "sha256": "0dc6f4844fab31c148ca580911d2adbddc5b41dfcc27cad918b65c260a7d47f8"
+    },
+    "versions/z2-v1.0/source/bundle.py": {
+      "bytes": 6416,
+      "sha256": "2fe4b5dc0312d370c8f405e6c545a952f7e7b4063c80e256a9fcbaea340777a9"
+    },
+    "versions/z2-v1.0/source/exif.c": {
+      "bytes": 2515,
+      "sha256": "edbdd9924dc13490ece211c26314dfa9c2a7611424450b848ce4ef4cb5cf6caa"
+    },
+    "versions/z2-v1.0/source/exposure.c": {
+      "bytes": 4627,
+      "sha256": "cd96545850640cfca7559c2cecec6f63575cffd2260289ff277a37efb7ef0532"
+    },
+    "versions/z2-v1.0/source/hal.h": {
+      "bytes": 803,
+      "sha256": "39135d4714f36cd304d6f283906dbbe387920d9e8079ad7d6f2dbdabf3f80f73"
+    },
+    "versions/z2-v1.0/source/hooks.S": {
+      "bytes": 3412,
+      "sha256": "0f45d837649845c84f54dd49e0a0877460a7a2b27f0efc2f92351a9794fff69f"
+    },
+    "versions/z2-v1.0/source/memory.c": {
+      "bytes": 596,
+      "sha256": "2aef7f867df90cf4ed5f3bc4da768ed7efa574bf7ee6e268e31dca612568accc"
+    },
+    "versions/z2-v1.0/source/raw.S": {
+      "bytes": 5450,
+      "sha256": "532616a94b0e2bb7d230a51dafb13049467c4a4075f9bd20d1e3be266d5b86fe"
+    },
+    "versions/z2-v1.0/source/raw.py": {
+      "bytes": 691,
+      "sha256": "7451b62a9b7c76f06bc88c792e7535caa2aac169f831a4c7e332fb0dc3d845a2"
+    },
+    "versions/z2-v1.0/source/rebuild.py": {
+      "bytes": 5516,
+      "sha256": "7975c00e8f91b4947493d9f89c40e0fea21c34df40fdccd39d6108f6ccf7c615"
+    },
+    "versions/z2-v1.0/source/runtime.h": {
+      "bytes": 795,
+      "sha256": "b05c6b4e13cfea00e8960d46038ccae231f277d3f376c997c5bcb02376e3b111"
+    },
+    "versions/z2-v1.0/source/shared.py": {
+      "bytes": 3478,
+      "sha256": "d8428bb384c702eaff9ee3597ee20e4456b170b269e92e75c66105ab0b7812f2"
+    },
+    "versions/z2-v1.0/source/storage.c": {
+      "bytes": 7576,
+      "sha256": "8d42e5f39659cb64faf7f808cb66e8155e923fd794dfbdc03050277bdacb0805"
+    },
+    "versions/z2-v1.0/source/ui.c": {
+      "bytes": 8684,
+      "sha256": "029b7d4abcf417346b5715b24cf5f4854c3de720cc12a2862becb73573f3367e"
+    },
+    "versions/z2-v1.0/source/write.S": {
+      "bytes": 487,
+      "sha256": "041216b601b841f958feb2919d2e3fa22d4e4132f80531525190259129f2bb0b"
+    },
+    "versions/z2-v1.0/source/z2.h": {
+      "bytes": 1582,
+      "sha256": "95756e2dad50cb7ea46db803398ed3006d8074e9b5e8c1bd621c4ce8f9f9edd5"
+    },
+    "versions/z2-v1.0/source/z2.ld": {
+      "bytes": 767,
+      "sha256": "ca276557de0b3812634962a76990119ac67f0d244628e7e356d30da512dbf0e4"
     }
   },
   "firmware_version": "3.3",
-  "core_version": "1.4.1",
+  "core_version": "1.5",
   "legacy_dumper_version": "0.1",
   "firmware_sha256": "129a08c3c577e74d145b986dd4f8662272c0dcbc531eecd56962addd39cb2b48",
-  "core_sha256": "4f27417e7f6c2c7e040cec1bbd0ec3ef6371d3bc7e36249faaba29482538c47c",
+  "core_sha256": "b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433",
   "prerelease": false,
   "cameras": {
     "C-2 / D-230": {
       "firmware_version": "3.3",
-      "core_version": "1.4.1",
+      "core_version": "1.5",
       "firmware_sha256": "129a08c3c577e74d145b986dd4f8662272c0dcbc531eecd56962addd39cb2b48",
-      "core_sha256": "4f27417e7f6c2c7e040cec1bbd0ec3ef6371d3bc7e36249faaba29482538c47c",
+      "core_sha256": "b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433",
       "prerelease": false,
-      "metadata": "versions/c2-v3.3/release.json",
+      "metadata": "versions/z2-v1.0/release.json",
       "compatible_core_versions": [
-        "1.4.1"
+        "1.4.1",
+        "1.5"
       ]
     },
     "C-720 Ultra Zoom": {
       "firmware_version": "2.0",
-      "core_version": "1.4.1",
+      "core_version": "1.5",
       "firmware_sha256": "d1ea10ecef9408347adc6e75cf29aa0ab425693362edf7bd9de4ddcad69165c5",
-      "core_sha256": "4f27417e7f6c2c7e040cec1bbd0ec3ef6371d3bc7e36249faaba29482538c47c",
+      "core_sha256": "b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433",
       "prerelease": false,
-      "metadata": "versions/c2-v3.3/release.json",
+      "metadata": "versions/z2-v1.0/release.json",
       "compatible_core_versions": [
         "1.4",
-        "1.4.1"
+        "1.4.1",
+        "1.5"
+      ]
+    },
+    "Konica Minolta DiMAGE Z2": {
+      "firmware_version": "1.0",
+      "core_version": "1.5",
+      "firmware_sha256": "67125cb2ba12127249797d956434484a75b25be0b3977bc6827c05d81ff88251",
+      "core_sha256": "b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433",
+      "prerelease": false,
+      "metadata": "versions/z2-v1.0/release.json",
+      "compatible_core_versions": [
+        "1.5"
       ]
     }
   }
