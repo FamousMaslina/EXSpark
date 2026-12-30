@@ -1,5 +1,11 @@
 # Changelog
 
+## [Konica Minolta DiMAGE Z2 V1.1 and Core V1.5](versions/z2-v1.1/README.md) · 30 December 2026
+
+- Restored EXSGUI, Quick ISO and live meter updates in the electronic viewfinder.
+- Added independent ISO, autofocus and battery switches to the Display tab. The [AF label guide](README.md#what-the-z2-af-labels-mean) explains the standard and compact readouts.
+- Kept Core V1.5 and existing SD card preferences. The new firmware was tested on a DiMAGE Z2.
+
 ## [Konica Minolta DiMAGE Z2 V1.0 and Core V1.5](versions/z2-v1.0/README.md) · 30 December 2026
 
 - Open five EXSGUI tabs in live view on the rear LCD. Save standalone 12-bit RAW or RAW+JPEG with optional RAW exposure metadata.

@@ -3,10 +3,11 @@
 Firmware and Core versions are independent. Existing packages retain their
 original artifacts and labels; canonical mappings appear in current documentation.
 
-[Core V1.5](z2-v1.0/README.md#core-v15-and-hal-v12) works on all three cameras. HAL V1.2 adds the Z2’s ARM interface. C-720UZ V2.0 and C-2 V3.3 keep HAL V1.1 and can use the same Core on SmartMedia.
+[Core V1.5](z2-v1.1/README.md#core-v15-and-hal-v12) works on all three cameras. HAL V1.2 adds the Z2’s ARM interface. C-720UZ V2.0 and C-2 V3.3 keep HAL V1.1 and can use the same Core on SmartMedia.
 
 | Package | Firmware / Core | Status |
 | --- | --- | --- |
+| [DiMAGE Z2](z2-v1.1/README.md) | Z2 V1.1 / Core V1.5 | Camera tested · LCD and EVF · optional ISO, AF and battery readouts |
 | [DiMAGE Z2](z2-v1.0/README.md) | Z2 V1.0 / Core V1.5 · also supports C-720UZ V2.0 and C-2 V3.3 | Camera tested · use the rear LCD |
 | [High ISO on the C-2](c2-v3.3/README.md) | C-2 V3.3 / Core V1.4.1 or V1.5 | Camera tested |
 | [Extended ISO, manual focus and peaking](c720uz-v2.0/README.md) | C-720UZ V2.0 / Core V1.4, V1.4.1 or V1.5 | Camera tested · JPEG Quality experimental |

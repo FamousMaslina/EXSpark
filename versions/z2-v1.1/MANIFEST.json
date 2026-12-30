@@ -1,0 +1,108 @@
+{
+  "firmware": "V1.1",
+  "firmware_sha256": "a893e69f501c283d35010ee1cf311353af51fed984e9e150ffdaec2b8a9ad177",
+  "core": "V1.5",
+  "core_sha256": "b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433",
+  "files": {
+    "card/EXSPARK/CORE/CORE.BIN": {
+      "bytes": 63196,
+      "sha256": "b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433"
+    },
+    "card/Z2PREF0.CFG": {
+      "bytes": 512,
+      "sha256": "8d7087eec8a1d5c0df7b0e7750a51b1a5c44e37f2427dedbc83b526eeb6c760d"
+    },
+    "card/Z2PREF1.CFG": {
+      "bytes": 512,
+      "sha256": "9f3bd24d67b75a7de33efc05d8afda3bb2b44df7f22898c29b699c9b387ebb10"
+    },
+    "INSTALL.md": {
+      "bytes": 3117,
+      "sha256": "7aeb127ab68ad4f2a1894c1a935e17dd9e186a69f97edf90440db61c0bec3f82"
+    },
+    "patch-map.json": {
+      "bytes": 3391,
+      "sha256": "f7cbf9bc1a2c4786c1b95cbf576373c281f228969a3e6bb64676258a16a30af3"
+    },
+    "README.md": {
+      "bytes": 7955,
+      "sha256": "b56a345d28b218cadc3bb9fb248bb57d6a678dce53a26f65bc0d069c6908bf8e"
+    },
+    "RELEASE-NOTES.md": {
+      "bytes": 2795,
+      "sha256": "c2dc2113784e5f5edf371b3e1c9fe024232ea416dc87297ae8b5c80a14313c17"
+    },
+    "release.json": {
+      "bytes": 2132,
+      "sha256": "52279ad9a397c7feffadaa9ff9931475e13714f7ece9b13b5970b2171f500b7f"
+    },
+    "source/bundle.py": {
+      "bytes": 6416,
+      "sha256": "2fe4b5dc0312d370c8f405e6c545a952f7e7b4063c80e256a9fcbaea340777a9"
+    },
+    "source/exif.c": {
+      "bytes": 2513,
+      "sha256": "8bbc713f6f6b58082cf6efa0ceb926adc4830f08004cb9de81c5686714d48426"
+    },
+    "source/exposure.c": {
+      "bytes": 4627,
+      "sha256": "cd96545850640cfca7559c2cecec6f63575cffd2260289ff277a37efb7ef0532"
+    },
+    "source/hal.h": {
+      "bytes": 803,
+      "sha256": "39135d4714f36cd304d6f283906dbbe387920d9e8079ad7d6f2dbdabf3f80f73"
+    },
+    "source/hooks.S": {
+      "bytes": 3412,
+      "sha256": "0f45d837649845c84f54dd49e0a0877460a7a2b27f0efc2f92351a9794fff69f"
+    },
+    "source/memory.c": {
+      "bytes": 596,
+      "sha256": "2aef7f867df90cf4ed5f3bc4da768ed7efa574bf7ee6e268e31dca612568accc"
+    },
+    "source/raw.py": {
+      "bytes": 691,
+      "sha256": "7451b62a9b7c76f06bc88c792e7535caa2aac169f831a4c7e332fb0dc3d845a2"
+    },
+    "source/raw.S": {
+      "bytes": 5450,
+      "sha256": "532616a94b0e2bb7d230a51dafb13049467c4a4075f9bd20d1e3be266d5b86fe"
+    },
+    "source/rebuild.py": {
+      "bytes": 5516,
+      "sha256": "5410c5a8ccbd8af40642b7faa0313f5d628b68b7f107b544b943dc8d90d17dbb"
+    },
+    "source/runtime.h": {
+      "bytes": 795,
+      "sha256": "b05c6b4e13cfea00e8960d46038ccae231f277d3f376c997c5bcb02376e3b111"
+    },
+    "source/shared.py": {
+      "bytes": 3478,
+      "sha256": "d8428bb384c702eaff9ee3597ee20e4456b170b269e92e75c66105ab0b7812f2"
+    },
+    "source/storage.c": {
+      "bytes": 8018,
+      "sha256": "e90edbab2d07823ab232dc2e1186f2b1cdeffa0c3730d8795510e700a594e71d"
+    },
+    "source/ui.c": {
+      "bytes": 11883,
+      "sha256": "d8ddf55abbe7f63ac3cb58b68f539b042e995318dc092265c5264c37f25e21ce"
+    },
+    "source/v11.h": {
+      "bytes": 448,
+      "sha256": "63016350b254ec4d5d7ece360da051d55548a1c83e231a2df49c3e487f28a915"
+    },
+    "source/write.S": {
+      "bytes": 487,
+      "sha256": "041216b601b841f958feb2919d2e3fa22d4e4132f80531525190259129f2bb0b"
+    },
+    "source/z2.h": {
+      "bytes": 1703,
+      "sha256": "e6c287cd11e7a36170292dbf3331b53a4127a00159d350becf6c2f39180d113f"
+    },
+    "source/z2.ld": {
+      "bytes": 767,
+      "sha256": "ca276557de0b3812634962a76990119ac67f0d244628e7e356d30da512dbf0e4"
+    }
+  }
+}
