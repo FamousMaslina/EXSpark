@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>
+try {
+  const savedTheme=localStorage.getItem('wiki-theme')
+  if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme
+} catch {}
+</script>
+<title>Install EXSpark on the Konica Minolta DiMAGE Z2 | EXSpark Wiki</title>
+<meta name="description" content="Check SX745 1.02 compatibility and prepare SD for Konica Minolta DiMAGE Z2 firmware V1.1. Follow the installation and camera checks.">
+<meta property="og:site_name" content="EXSpark Wiki">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Install EXSpark on the Konica Minolta DiMAGE Z2">
+<meta property="og:description" content="Check SX745 1.02 compatibility and prepare SD for Konica Minolta DiMAGE Z2 firmware V1.1. Follow the installation and camera checks.">
+<link rel="canonical" href="https://famousmaslina.github.io/EXSpark/install-konica-minolta-dimage-z2.html">
+<meta property="og:url" content="https://famousmaslina.github.io/EXSpark/install-konica-minolta-dimage-z2.html">
+<meta property="og:image" content="https://famousmaslina.github.io/EXSpark/assets/gaste.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Install EXSpark on the Konica Minolta DiMAGE Z2","description":"Check SX745 1.02 compatibility and prepare SD for Konica Minolta DiMAGE Z2 firmware V1.1. Follow the installation and camera checks.","inLanguage":"en","url":"https://famousmaslina.github.io/EXSpark/install-konica-minolta-dimage-z2.html","image":"https://famousmaslina.github.io/EXSpark/assets/gaste.jpg"}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="brand.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body data-page="z2-install">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span></a>
+    <div class="search">
+      <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6"/></svg></span>
+      <input type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+      <kbd>/</kbd><div id="results" hidden></div>
+    </div>
+    <a class="git" href="downloads.html">Downloads ↓</a>
+    <label class="theme-picker" title="Colour theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg>
+      <select id="theme" aria-label="Colour theme">
+        <option value="device">Device</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </div>
+</header>
+<div class="hero">
+  <small>EXSpark-modified Olympus C-720UZ · RAW edited in Lightroom</small>
+  <div class="wrap">
+    <a href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span> <b>Wiki</b></a>
+    <div>Custom firmware for classic digital cameras</div>
+  </div>
+</div>
+<nav><div class="wrap">
+  <a href="index.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9"/></svg>Home</a>
+  <a href="supported-cameras.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2-4h6l2 4h5v13H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Cameras</a>
+  <a class="active" href="firmware.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>Firmware</a>
+  <a href="guides.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Guides</a>
+  <a href="tools.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6l-5 5-3-3 5-5a7 7 0 0 0-9 9l-7 7 3 3 7-7a7 7 0 0 0 9-9Z"/></svg>Tools</a>
+  <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
+</div></nav>
+<div class="wrap columns">
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="firmware.html">Firmware</a></div><h1>Install DiMAGE Z2 V1.1</h1><details class="contents"><summary>On this page</summary><a href="#prepare-one-sd-card">Prepare one SD card</a><a href="#install-and-test">Install and test</a><a href="#after-installation">After installation</a></details><p><b>SX745 1.02</b> · <a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a> · <a href="downloads.html">Downloads and checksums</a></p><blockquote>
+<p><strong>Warning</strong>
+<strong>DiMAGE Z2 only.</strong> This is an independent modification of the SX745 1.02 application. An interrupted or failed installation can leave the camera unusable. Recovery has not been demonstrated. Stop if the model or base revision is uncertain, the card connection is unreliable or power is unstable.</p>
+</blockquote>
+<h2 id="prepare-one-sd-card">Prepare one SD card</h2>
+<ol>
+<li>Check the camera model and base version. In Setup, highlight tab 1 and press Macro to see the version. Use the power and switch settings below.</li>
+<li>Back up the entire card to a PC. Use a clean, writable, camera-compatible FAT16 SD card. A 32 MB card was tested. Use fresh alkaline batteries, fully charged Ni-MH batteries or a reliable dedicated AC adapter.</li>
+<li>Extract the <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.1/EXSpark-Z2-V1.1-Core-V1.5.zip" aria-haspopup="dialog" aria-controls="download-warning">Z2 and Core ZIP</button> on your PC. Check the extracted files against <code>SHA256SUMS.txt</code> in the ZIP and verify the <a href="downloads.html">release checksums</a>. On a fresh card copy the contents of <strong>card</strong> to the root. If you already use Z2 V1.0 with Core V1.5, replace only <code>FIRMWARE/FIRMWARE.BIN</code>. Keep both Z2PREF files. Do not copy the parent folder. Keep existing photographs and DCIM folders.</li>
+</ol>
+<pre><code class="language-text">FIRMWARE/FIRMWARE.BIN
+EXSPARK/CORE/CORE.BIN
+Z2PREF0.CFG
+Z2PREF1.CFG
+</code></pre>
+<p>The two CFG files are initial settings. Replacing both resets EXSpark preferences. Leave other firmware updates, including SUB_FIRM.HEX, off this card.</p>
+<h2 id="install-and-test">Install and test</h2>
+<ol>
+<li>Safely eject the card and insert it with the camera off. Set the switch to playback and turn on the camera. Check the update prompt before confirming with the centre button.</li>
+<li>Leave power and the card connected until the camera confirms completion. Follow its shutdown instructions. Switch to recording before powering up again.</li>
+<li>In Setup tab 3, select Reset Default and confirm the reset. Reset Default clears camera settings. The stock version display alone does not identify EXSpark.</li>
+<li>In still live view on the rear LCD or in the electronic viewfinder, tap <strong>OK</strong> and check <strong>Status</strong> for EXSpark V1.1 and Core V1.5. Select <strong>Features → Save As → RAW+JPG</strong> and test a shot with enough free space. Wait for the write to finish before removing the card.</li>
+</ol>
+<p><strong>The update folder can stay on the card.</strong> Normal recording loads Core with the updater present. Starting in playback may show the update prompt again. Choose <strong>No</strong> to decline a repeat installation.</p>
+<h2 id="after-installation">After installation</h2><p><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a> · <a href="raw-to-dng.html">RAW to DNG</a></p></main>
+  <aside>
+    <section>
+      <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
+      <div class="news">
+        <time>30 Dec 2026</time>
+        <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
+        <p>Viewfinder support and new display controls.</p>
+        <time>30 Dec 2026</time>
+        <a href="rawspark.html">RAWSpark V0.5</a>
+        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
+        <time>25 Dec 2026</time>
+        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
+        <p>Confirmed on a C-720UZ Bayer DNG.</p>
+      </div>
+      <a class="more" href="downloads.html">Downloads and checksums →</a>
+    </section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+  </aside>
+</div>
+<dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<dialog id="download-warning" aria-labelledby="download-title" aria-describedby="firmware-risk warranty">
+  <h2 id="download-title">Firmware safety notice</h2>
+  <div id="selected-file"></div>
+  <p id="firmware-risk">EXSpark installs custom firmware. <strong>An unsuitable power supply, a power interruption or a mismatch with the camera model or original firmware version can brick the camera</strong>, leaving it permanently unusable.</p>
+  <p><strong>Every EXSpark firmware release was tested on a physical camera before publication.</strong> Installation still requires a compatible camera, the correct firmware version and a stable power source.</p>
+  <p id="warranty">EXSpark is provided as is, without any warranty, express or implied. <strong>EXSpark is not responsible for any damage or data loss resulting from installation or use.</strong></p>
+  <label><input id="understand" type="checkbox" autocomplete="off"> I understand</label>
+  <div class="actions">
+    <button type="button" id="cancel-download" autofocus>Cancel</button>
+    <button type="button" id="confirm-download" disabled>Download ↓</button>
+  </div>
+</dialog>
+<noscript><p class="wrap">Enable JavaScript to review the firmware warning and download files.</p></noscript>
+<footer class="wrap">EXSpark Wiki &nbsp; · &nbsp; <a href="supported-cameras.html">Supported Cameras</a> &nbsp; · &nbsp; <a href="downloads.html">Downloads and checksums</a></footer>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>
+try {
+  const savedTheme=localStorage.getItem('wiki-theme')
+  if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme
+} catch {}
+</script>
+<title>Olympus C-2 Lua Scripting Guide | EXSpark Wiki</title>
+<meta name="description" content="Prepare Lua scripts for the Olympus C-2, compile matching caches and add a battery reading or custom text to live view.">
+<meta property="og:site_name" content="EXSpark Wiki">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Olympus C-2 Lua Scripting Guide">
+<meta property="og:description" content="Prepare Lua scripts for the Olympus C-2, compile matching caches and add a battery reading or custom text to live view.">
+<link rel="canonical" href="https://famousmaslina.github.io/EXSpark/olympus-c2-lua-scripting.html">
+<meta property="og:url" content="https://famousmaslina.github.io/EXSpark/olympus-c2-lua-scripting.html">
+<meta property="og:image" content="https://famousmaslina.github.io/EXSpark/assets/gaste.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Olympus C-2 Lua Scripting Guide","description":"Prepare Lua scripts for the Olympus C-2, compile matching caches and add a battery reading or custom text to live view.","inLanguage":"en","url":"https://famousmaslina.github.io/EXSpark/olympus-c2-lua-scripting.html","image":"https://famousmaslina.github.io/EXSpark/assets/gaste.jpg"}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="brand.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body data-page="lua">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span></a>
+    <div class="search">
+      <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6"/></svg></span>
+      <input type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+      <kbd>/</kbd><div id="results" hidden></div>
+    </div>
+    <a class="git" href="downloads.html">Downloads ↓</a>
+    <label class="theme-picker" title="Colour theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg>
+      <select id="theme" aria-label="Colour theme">
+        <option value="device">Device</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </div>
+</header>
+<div class="hero">
+  <small>EXSpark-modified Olympus C-720UZ · RAW edited in Lightroom</small>
+  <div class="wrap">
+    <a href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span> <b>Wiki</b></a>
+    <div>Custom firmware for classic digital cameras</div>
+  </div>
+</div>
+<nav><div class="wrap">
+  <a href="index.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9"/></svg>Home</a>
+  <a href="supported-cameras.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2-4h6l2 4h5v13H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Cameras</a>
+  <a href="firmware.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>Firmware</a>
+  <a class="active" href="guides.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Guides</a>
+  <a href="tools.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6l-5 5-3-3 5-5a7 7 0 0 0-9 9l-7 7 3 3 7-7a7 7 0 0 0 9-9Z"/></svg>Tools</a>
+  <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
+</div></nav>
+<div class="wrap columns">
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="guides.html">Guides</a></div><h1>C-2 Lua scripting</h1><details class="contents"><summary>On this page</summary><a href="#prepare-a-script">Prepare a script</a><a href="#language">Language</a><a href="#custom-placement">Custom placement</a><a href="#battery-example">Battery example</a></details><p>Use the tools in the <a href="downloads.html">C-2 Core card package</a>. The examples below describe the original scripting interface.</p><p>On a fresh card Lua starts OFF. Only FEATURES can enable it in the GUI. A saved ON choice persists. The SCRIPTS tab lists up to eight 8.3 basenames in directory order. Select one with UP or DOWN, then OK. Selecting another replaces it. OK on the active row stops it. Disabling Lua clears the active selection. Wait for SAVED before leaving playback.</p>
+<h2 id="prepare-a-script">Prepare a script</h2>
+<p>Put ASCII files such as LIVE.LUA under <code>SCRIPTS</code> at the root of a local staging tree. Use one to eight letters, digits or underscores for the basename. Rebuild the caches after every source edit. From this extracted package run the following command against the local tree.</p>
+<pre><code class="language-powershell">python -B tools/prepare_card.py .\C2-defaults
+</code></pre>
+<p>The compiler preserves the source and regenerates matching .LBC files. It creates only missing settings mirrors. Transfer the source and cache together after shutdown. Keep the directory small enough to fit in the first cluster, including its end marker. The loader expects complete pairs, reads the directory for names, and checks the selected source CRC, cache header, length and body checksum before execution. Older EXSLUA1 caches require recompilation. An incomplete catalogue can show NO SCRIPTS. Malformed files or card faults can disable saving for this session.</p>
+<h2 id="language">Language</h2>
+<p>EXSLUA2 is a small compiled subset. It supports nonnegative 31-bit integers, booleans, nil, short ASCII string literals, variables, local declarations, if/then/else, while/do, break, return, addition, subtraction, remainder, comparisons, and/or/not. A negative result, arithmetic overflow or invalid operand stops the script. Strings are constants in the compiled pool. External Lua libraries, arbitrary native calls, floating point and file access are unavailable.</p>
+<p>Each source and cache is at most 384 bytes. There are eight variable slots and six stack entries. A cache holds at most 40 instructions, with at most 40 executed per eligible live callback. Delay uses these callbacks as ticks. Switching shooting context resets the script. Capture and metering use the native path. Script termination and errors release its claim.</p>
+<table>
+<thead>
+<tr>
+<th>Call</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>exsapi.live_view()</code>, <code>exsapi.ticks()</code>, <code>exsapi.delay(n)</code></td>
+<td>Live context, callback counter, or yield for up to 65,535 ticks.</td>
+</tr>
+<tr>
+<td><code>exsapi.osd_claim(&quot;AUTO&quot;)</code></td>
+<td>Returns a numeric slot ID or nil. A literal S1, S2, S3, S4, S5 or RSlot can replace AUTO.</td>
+</tr>
+<tr>
+<td><code>exsapi.osd_size(w,h)</code>, <code>exsapi.osd_at(x,y)</code></td>
+<td>Stage a size and request a custom rectangle. A failed move keeps the prior claim.</td>
+</tr>
+<tr>
+<td><code>exsapi.osd_text(x,y,value)</code></td>
+<td>Show one text line at a slot-local offset. Up to 13 characters at five logical columns per glyph, nine rows high. The line must fit.</td>
+</tr>
+<tr>
+<td><code>print(value)</code>, <code>exsapi.draw_text(x,y,value)</code></td>
+<td>Use AUTO or a fixed custom position on the logical screen. Values can be short strings or integers.</td>
+</tr>
+<tr>
+<td><code>exsapi.clear()</code>, <code>exsapi.osd_release()</code></td>
+<td>Hide text while holding the slot, or free the slot.</td>
+</tr>
+</tbody>
+</table>
+<p>The 230 by 240 grid uses a top-left origin. S1 starts at (60,204), S5 at (60,12). Each is 104 by 20. The 40 by 60 right slots start at x 174 and y 12, 72 and 132. RSlot is 40 by 180. Native mode, ISO, RAW, EV and manual control areas are protected. AUTO retains a suitable fixed claim, then tries S5, S1 and the right stack. A tall widget starts on the right. Only an explicit RSlot request takes the whole column. The hardware display and stock warnings may further limit visibility.</p>
+<p>Try LIVE, COUNTER, COLUMN or CUSTOM. The one-line interface does not implement the proposal's drawing-list or shape APIs.</p>
+<h2 id="custom-placement">Custom placement</h2>
+<p>The display uses 230 logical columns by 240 rows, with the origin at top left. BADGE.LUA asks for a 40 × 18 rectangle at (58, 90). Its text uses coordinates relative to that rectangle. AUTO requests a free slot if another overlay already occupies the position.</p>
+<pre><code class="language-lua">-- Claim a custom 40 by 18 box. Fall back to an available slot.
+exsapi.osd_size(40, 18)
+local box = exsapi.osd_at(58, 90)
+if not box then
+  box = exsapi.osd_claim(&quot;AUTO&quot;)
+end
+while box do
+  exsapi.osd_text(2, 4, &quot;MY C2&quot;)
+  exsapi.delay(32)
+end
+</code></pre>
+<p><strong>Live view only.</strong> ISO selection, metering and RAW transfers take priority. Delays count eligible preview callbacks and vary with camera activity. Scripts cannot create files or control the shutter. The memory monitor sits above the other EXSpark layers without occupying a script slot.</p>
+<h2 id="battery-example">Battery example</h2>
+<pre><code class="language-lua">-- Last Olympus pack level, below the stock warning area
+while true do
+  local n = exsapi.battery_level()
+  if n then
+    exsapi.draw_percent(8,42,n)
+  else
+    exsapi.draw_text(8,42,&quot;[N/A]&quot;)
+  end
+  exsapi.delay(8)
+end
+</code></pre>
+</main>
+  <aside>
+    <section>
+      <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
+      <div class="news">
+        <time>30 Dec 2026</time>
+        <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
+        <p>Viewfinder support and new display controls.</p>
+        <time>30 Dec 2026</time>
+        <a href="rawspark.html">RAWSpark V0.5</a>
+        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
+        <time>25 Dec 2026</time>
+        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
+        <p>Confirmed on a C-720UZ Bayer DNG.</p>
+      </div>
+      <a class="more" href="downloads.html">Downloads and checksums →</a>
+    </section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+  </aside>
+</div>
+<dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<dialog id="download-warning" aria-labelledby="download-title" aria-describedby="firmware-risk warranty">
+  <h2 id="download-title">Firmware safety notice</h2>
+  <div id="selected-file"></div>
+  <p id="firmware-risk">EXSpark installs custom firmware. <strong>An unsuitable power supply, a power interruption or a mismatch with the camera model or original firmware version can brick the camera</strong>, leaving it permanently unusable.</p>
+  <p><strong>Every EXSpark firmware release was tested on a physical camera before publication.</strong> Installation still requires a compatible camera, the correct firmware version and a stable power source.</p>
+  <p id="warranty">EXSpark is provided as is, without any warranty, express or implied. <strong>EXSpark is not responsible for any damage or data loss resulting from installation or use.</strong></p>
+  <label><input id="understand" type="checkbox" autocomplete="off"> I understand</label>
+  <div class="actions">
+    <button type="button" id="cancel-download" autofocus>Cancel</button>
+    <button type="button" id="confirm-download" disabled>Download ↓</button>
+  </div>
+</dialog>
+<noscript><p class="wrap">Enable JavaScript to review the firmware warning and download files.</p></noscript>
+<footer class="wrap">EXSpark Wiki &nbsp; · &nbsp; <a href="supported-cameras.html">Supported Cameras</a> &nbsp; · &nbsp; <a href="downloads.html">Downloads and checksums</a></footer>
+</body>
+</html>

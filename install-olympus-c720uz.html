@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>
+try {
+  const savedTheme=localStorage.getItem('wiki-theme')
+  if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme
+} catch {}
+</script>
+<title>Install EXSpark on the Olympus C-720UZ | EXSpark Wiki</title>
+<meta name="description" content="Check BOOT 1.000 / USER 1.030 compatibility and prepare SmartMedia for Olympus C-720UZ firmware V2.0. Follow the installation and camera checks.">
+<meta property="og:site_name" content="EXSpark Wiki">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Install EXSpark on the Olympus C-720UZ">
+<meta property="og:description" content="Check BOOT 1.000 / USER 1.030 compatibility and prepare SmartMedia for Olympus C-720UZ firmware V2.0. Follow the installation and camera checks.">
+<link rel="canonical" href="https://famousmaslina.github.io/EXSpark/install-olympus-c720uz.html">
+<meta property="og:url" content="https://famousmaslina.github.io/EXSpark/install-olympus-c720uz.html">
+<meta property="og:image" content="https://famousmaslina.github.io/EXSpark/assets/gaste.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Install EXSpark on the Olympus C-720UZ","description":"Check BOOT 1.000 / USER 1.030 compatibility and prepare SmartMedia for Olympus C-720UZ firmware V2.0. Follow the installation and camera checks.","inLanguage":"en","url":"https://famousmaslina.github.io/EXSpark/install-olympus-c720uz.html","image":"https://famousmaslina.github.io/EXSpark/assets/gaste.jpg"}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="brand.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body data-page="c720-install">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span></a>
+    <div class="search">
+      <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6"/></svg></span>
+      <input type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+      <kbd>/</kbd><div id="results" hidden></div>
+    </div>
+    <a class="git" href="downloads.html">Downloads ↓</a>
+    <label class="theme-picker" title="Colour theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg>
+      <select id="theme" aria-label="Colour theme">
+        <option value="device">Device</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </div>
+</header>
+<div class="hero">
+  <small>EXSpark-modified Olympus C-720UZ · RAW edited in Lightroom</small>
+  <div class="wrap">
+    <a href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span> <b>Wiki</b></a>
+    <div>Custom firmware for classic digital cameras</div>
+  </div>
+</div>
+<nav><div class="wrap">
+  <a href="index.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9"/></svg>Home</a>
+  <a href="supported-cameras.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2-4h6l2 4h5v13H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Cameras</a>
+  <a class="active" href="firmware.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>Firmware</a>
+  <a href="guides.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Guides</a>
+  <a href="tools.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6l-5 5-3-3 5-5a7 7 0 0 0-9 9l-7 7 3 3 7-7a7 7 0 0 0 9-9Z"/></svg>Tools</a>
+  <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
+</div></nav>
+<div class="wrap columns">
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="firmware.html">Firmware</a></div><h1>Install C-720UZ V2.0</h1><details class="contents"><summary>On this page</summary><a href="#prepare-the-shooting-card">Prepare the shooting card</a><a href="#c-720-ultra-zoom-only">C-720 Ultra Zoom only</a><a href="#after-installation">After installation</a></details><p><b>BOOT 1.000 / USER 1.030</b> · <a href="olympus-c720uz-raw.html">Olympus C-720UZ</a> · <a href="downloads.html">Downloads and checksums</a></p><blockquote>
+<p><strong>Warning</strong>
+Stop if your camera or base revision differs or is unknown. Use reliable power and camera-formatted SmartMedia. A failed or interrupted update can leave the camera unusable. Never interrupt programming, remove power or open the card door while writing. Keep the two update folders on separate cards or remove the previous updater before changing cameras.</p>
+</blockquote>
+<p>A separate 8 MB update card and 32 MB shooting card were used for testing. The update card contains only the selected update folder plus ordinary camera directories. Keep firmware update folders off the shooting card.</p>
+<p><strong>Pair C-720UZ V2.0 with Core V1.4.</strong> Upgrade both components to use the Image and MF tabs. C-2 V3.2 needs no reflash. <a href="downloads.html">Check both downloads</a>.</p>
+<h2 id="prepare-the-shooting-card">Prepare the shooting card</h2>
+<p><strong>Existing EXSpark installations.</strong> Update <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning">CORE.BIN</button> at <code>EXSPARK/CORE/CORE.BIN</code>. Keep settings, startup files, launchers, recipes, scripts, RAW slots and pictures. Add the optional files below only where needed.</p>
+<p><strong>Fresh installations.</strong> Use short filenames. Copy resources from the extracted <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/EXSpark-Core-V1.4.zip" aria-haspopup="dialog" aria-controls="download-warning">Core V1.4 card package</button>. A shared card can contain both cameras’ shooting resources.</p>
+<table>
+<thead>
+<tr>
+<th>Folder in the package</th>
+<th>What to copy to the card root</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shared</code></td>
+<td>The <code>EXSPARK</code> folder containing <code>CORE/CORE.BIN</code>.</td>
+</tr>
+<tr>
+<td><code>C720UZ-defaults</code></td>
+<td><code>C7200.CFG</code> and <code>C7201.CFG</code> if both are missing. These mirrors save the button assignments.</td>
+</tr>
+<tr>
+<td><code>tools</code></td>
+<td>Keep this folder on the PC.</td>
+</tr>
+</tbody>
+</table>
+<p>The C-720UZ no longer needs a trigger JPEG for its menu. The <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/P1010010.JPG" aria-haspopup="dialog" aria-controls="download-warning">optional leaf</button> still arms one shot when opened in full playback. Copy the original file to <code>DCIM/100OLYMP</code> only if that filename is free. Do not edit the image or strip its metadata.</p>
+<h2 id="c-720-ultra-zoom-only">C-720 Ultra Zoom only</h2>
+<blockquote>
+<p><strong>Warning</strong>
+The update starts <strong>without a confirmation screen</strong>. The Olympus procedure warns of cleared shutter and flash counts and damage history. See the C-720UZ repair manual, D-2 section 2-1. Physical recovery remains unverified.</p>
+</blockquote>
+<ol>
+<li>Put only <code>E0031030.bin</code> in <code>DCOLYMP</code>. Never add an S file. With the camera off, USB disconnected and batteries removed, connect the correct Olympus AC adapter. Insert the update card and close the cover.</li>
+<li>Hold <strong>OK</strong> before pressing <strong>POWER</strong>. Keep holding OK until the red card-access lamp is steady. Release OK and leave power connected through completion.</li>
+<li>A blinking lamp follows the steady programming phase. Wait for automatic shutdown before switching cards. The stock USER revision remains 1.030.</li>
+<li>Insert the shooting card. In still mode with the flash head down, hold rear Flash for one second to open EXSGUI. By default a tap toggles RAW. Saved shortcuts can override these defaults. If needed, hold Flash for three seconds when no shortcut opens the menu.</li>
+</ol>
+<p>Check <strong>Status → Core</strong> for V1.4. From Features, press Left once for MF or twice for Image.</p>
+<p>Diagnostic USB replaces normal mass storage. Connect only to trusted computers. Read the <a href="olympus-c720uz-usb-monitor.html">Windows USB guide</a> before connecting. Transfer photographs using a SmartMedia reader.</p>
+<h2 id="after-installation">After installation</h2><p><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a> · <a href="raw-to-dng.html">RAW to DNG</a></p></main>
+  <aside>
+    <section>
+      <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
+      <div class="news">
+        <time>30 Dec 2026</time>
+        <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
+        <p>Viewfinder support and new display controls.</p>
+        <time>30 Dec 2026</time>
+        <a href="rawspark.html">RAWSpark V0.5</a>
+        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
+        <time>25 Dec 2026</time>
+        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
+        <p>Confirmed on a C-720UZ Bayer DNG.</p>
+      </div>
+      <a class="more" href="downloads.html">Downloads and checksums →</a>
+    </section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+  </aside>
+</div>
+<dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<dialog id="download-warning" aria-labelledby="download-title" aria-describedby="firmware-risk warranty">
+  <h2 id="download-title">Firmware safety notice</h2>
+  <div id="selected-file"></div>
+  <p id="firmware-risk">EXSpark installs custom firmware. <strong>An unsuitable power supply, a power interruption or a mismatch with the camera model or original firmware version can brick the camera</strong>, leaving it permanently unusable.</p>
+  <p><strong>Every EXSpark firmware release was tested on a physical camera before publication.</strong> Installation still requires a compatible camera, the correct firmware version and a stable power source.</p>
+  <p id="warranty">EXSpark is provided as is, without any warranty, express or implied. <strong>EXSpark is not responsible for any damage or data loss resulting from installation or use.</strong></p>
+  <label><input id="understand" type="checkbox" autocomplete="off"> I understand</label>
+  <div class="actions">
+    <button type="button" id="cancel-download" autofocus>Cancel</button>
+    <button type="button" id="confirm-download" disabled>Download ↓</button>
+  </div>
+</dialog>
+<noscript><p class="wrap">Enable JavaScript to review the firmware warning and download files.</p></noscript>
+<footer class="wrap">EXSpark Wiki &nbsp; · &nbsp; <a href="supported-cameras.html">Supported Cameras</a> &nbsp; · &nbsp; <a href="downloads.html">Downloads and checksums</a></footer>
+</body>
+</html>

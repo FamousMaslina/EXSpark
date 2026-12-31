@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>
+try {
+  const savedTheme=localStorage.getItem('wiki-theme')
+  if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme
+} catch {}
+</script>
+<title>Konica Minolta DiMAGE Z2 RAW Hack &amp; ISO 800 | EXSpark Wiki</title>
+<meta name="description" content="Unlock RAW on the Konica Minolta DiMAGE Z2 with EXSpark custom firmware. Compare 12-bit RAW+JPEG, ISO 800, Auto ISO limits and live metering with stock settings.">
+<meta property="og:site_name" content="EXSpark Wiki">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Konica Minolta DiMAGE Z2 RAW Hack &amp; ISO 800">
+<meta property="og:description" content="Unlock RAW on the Konica Minolta DiMAGE Z2 with EXSpark custom firmware. Compare 12-bit RAW+JPEG, ISO 800, Auto ISO limits and live metering with stock settings.">
+<link rel="canonical" href="https://famousmaslina.github.io/EXSpark/konica-minolta-dimage-z2-raw.html">
+<meta property="og:url" content="https://famousmaslina.github.io/EXSpark/konica-minolta-dimage-z2-raw.html">
+<meta property="og:image" content="https://famousmaslina.github.io/EXSpark/assets/z2.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Konica Minolta DiMAGE Z2 RAW Hack & ISO 800","description":"Unlock RAW on the Konica Minolta DiMAGE Z2 with EXSpark custom firmware. Compare 12-bit RAW+JPEG, ISO 800, Auto ISO limits and live metering with stock settings.","inLanguage":"en","headline":"Konica Minolta DiMAGE Z2 RAW Hack & ISO 800","url":"https://famousmaslina.github.io/EXSpark/konica-minolta-dimage-z2-raw.html","image":"https://famousmaslina.github.io/EXSpark/assets/z2.jpg"}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="brand.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body data-page="z2">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span></a>
+    <div class="search">
+      <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6"/></svg></span>
+      <input type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+      <kbd>/</kbd><div id="results" hidden></div>
+    </div>
+    <a class="git" href="downloads.html">Downloads ↓</a>
+    <label class="theme-picker" title="Colour theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg>
+      <select id="theme" aria-label="Colour theme">
+        <option value="device">Device</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </div>
+</header>
+<div class="hero">
+  <small>EXSpark-modified Olympus C-720UZ · RAW edited in Lightroom</small>
+  <div class="wrap">
+    <a href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span> <b>Wiki</b></a>
+    <div>Custom firmware for classic digital cameras</div>
+  </div>
+</div>
+<nav><div class="wrap">
+  <a href="index.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9"/></svg>Home</a>
+  <a class="active" href="supported-cameras.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2-4h6l2 4h5v13H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Cameras</a>
+  <a href="firmware.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>Firmware</a>
+  <a href="guides.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Guides</a>
+  <a href="tools.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6l-5 5-3-3 5-5a7 7 0 0 0-9 9l-7 7 3 3 7-7a7 7 0 0 0 9-9Z"/></svg>Tools</a>
+  <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
+</div></nav>
+<div class="wrap columns">
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="supported-cameras.html">Supported Cameras</a></div><h1>Konica Minolta DiMAGE Z2</h1>
+ <div class="highlights">
+  <div><h2 id="photography-highlights">Photography highlights</h2>
+  <ul><li><strong>12-bit RAW</strong> — Shoot RAW alone or save a matching JPEG. Keep exposure settings when you convert to DNG.</li><li><strong>ISO 50–800</strong> — Choose from 13 sensitivities or set a minimum and maximum for Auto ISO.</li><li><strong>Manual exposure</strong> — See the exposure change in thirds of a stop on the LCD or in the viewfinder.</li></ul></div>
+  <div class="art"><img src="assets/z2.jpg" alt="Konica Minolta DiMAGE Z2"></div>
+ </div>
+ <h2 id="stock-dimage-z2-vs-exspark">Stock DiMAGE Z2 vs. EXSpark</h2>
+ <table class="comparison">
+  <thead><tr><th scope="col">Feature</th><th scope="col">Stock camera</th><th scope="col">With EXSpark</th></tr></thead>
+  <tbody><tr><th scope="row">Capture</th><td>JPEG</td><td>12-bit Bayer RAW, RAW+JPEG or JPEG on SD</td></tr><tr><th scope="row">JPEG quality</th><td>Fine, Standard or Economy</td><td>All three settings also work with RAW+JPEG</td></tr><tr><th scope="row">RAW metadata</th><td>No RAW capture</td><td>Optional exposure data for RAW and paired shots</td></tr><tr><th scope="row">Fixed ISO</th><td>50, 100, 200 or 400</td><td>13 steps from 50 to 800</td></tr><tr><th scope="row">Auto ISO</th><td>50–200, fixed at 100 in M</td><td>Extended range with adjustable lower and upper limits</td></tr><tr><th scope="row">Manual metering</th><td>Red shutter and aperture values for large errors</td><td>Live meter from −3 to +3 EV in thirds of a stop</td></tr><tr><th scope="row">Autofocus feedback</th><td>Focus area and lock status</td><td>Optional labels for hybrid AF, Video AF, scans and retries</td></tr><tr><th scope="row">Flash button</th><td>Five assignable functions</td><td>Adds a shortcut for changing ISO</td></tr></tbody>
+ </table>
+ 
+ <h2 id="how-to-unlock-raw-on-the-dimage-z2">How to unlock RAW on the DiMAGE Z2</h2>
+ <p>The DiMAGE Z2 firmware hack unlocks 12-bit Bayer RAW capture on SD. Each RAW needs about 5.6 MiB, plus space for a JPEG if you save both.</p>
+ <p>Check the original firmware before installing EXSpark V1.1. Follow the guide for this model and use the matching Core on SD.</p>
+ <p><strong>SX745 1.02</strong> · Core V1.5 · <a href="install-konica-minolta-dimage-z2.html">Installation guide</a></p>
+ <p>Tap OK in still live view on the LCD or in the viewfinder. Check the Status tab for the installed firmware and Core.</p><p>In Features → Save As, select RAW or RAW+JPG. Turn on RAW EXIF before shooting to keep exposure settings in the RAW file.</p>
+ <div class="links"><a href="downloads.html">Downloads and checksums</a><a href="raw-to-dng.html">RAW to DNG</a></div>
+ <details class="contents"><summary>On this page</summary><a href="#photography-highlights">Photography highlights</a><a href="#stock-dimage-z2-vs-exspark">Stock DiMAGE Z2 vs. EXSpark</a><a href="#how-to-unlock-raw-on-the-dimage-z2">How to unlock RAW on the DiMAGE Z2</a><a href="#iso-800-before-and-after-editing">ISO 800 before and after editing</a><a href="#exsgui-on-the-dimage-z2">EXSGUI on the DiMAGE Z2</a><a href="#live-view-on-the-z2">Live view on the Z2</a><a href="#what-the-z2-af-labels-mean">What the Z2 AF labels mean</a><a href="#raw-and-jpeg-on-the-z2">RAW and JPEG on the Z2</a><a href="#iso-800-on-the-z2">ISO 800 on the Z2</a><a href="#manual-exposure-on-the-z2">Manual exposure on the Z2</a><a href="#lightroom-settings-for-the-dimage-z2">Lightroom settings for the DiMAGE Z2</a><a href="#other-changes-and-limitations">Other changes and limitations</a></details>
+ <h2 id="iso-800-before-and-after-editing">ISO 800 before and after editing</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:center"><strong>ISO 800 · Original RAW rendering</strong></th>
+<th style="text-align:center"><strong>ISO 800 · Lightroom edit with AI Denoise</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="2272" height="1704" src="assets/PICT0004.jpg" alt="Lightroom rendering of the DiMAGE Z2 ISO 800 RAW before AI Denoise" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="2272" height="1704" src="assets/PICT0004-Enhanced-NR-2.jpg" alt="The same DiMAGE Z2 RAW after AI Denoise and tonal adjustments in Lightroom" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Konica Minolta DiMAGE Z2 · ISO 800 · 1/50 s · f/2.8 · Manual exposure. Select either image to open it at 2,272 × 1,704.</em></p>
+<p>Both images come from <strong>one shutter press</strong>. EXSpark saved <code>PICT0004.RAW</code> with its exposure settings, and <a href="rawspark.html">RAWSpark</a> converted the 12-bit sensor data to a native Bayer DNG. Compare the grain on the cabinet door and the folds of the curtain. The left image shows Lightroom’s initial rendering. The right shows the same frame after <strong>AI Denoise at 50</strong> and adjustments to exposure, tone and colour.</p>
+<h2 id="exsgui-on-the-dimage-z2">EXSGUI on the DiMAGE Z2</h2>
+<p><strong>Tap OK in live view</strong> to open five custom tabs. In <strong>V1.1</strong>, the same controls work on the rear LCD and in the electronic viewfinder (EVF). A yellow bar follows the selected row, and the footer confirms when a change has been saved to the SD card.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center"><strong>Features · RAW+JPG</strong></th>
+<th style="text-align:center"><strong>Image · ISO 800</strong></th>
+<th style="text-align:center"><strong>Display · V1.1</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="384" height="240" src="assets/z2-features.png" alt="Features tab with RAW+JPG, Quick ISO and RAW EXIF enabled" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="384" height="240" src="assets/z2-iso800.png" alt="Image tab with ISO 800 selected and Auto ISO limits of 50 and 800" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="384" height="240" src="assets/z2-display-v11.png" alt="Display tab with the manual meter, ISO, autofocus and battery level enabled" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Menu screens rendered in emulation.</em> Use <strong>Left/Right</strong> to switch tabs, <strong>Up/Down</strong> to select a row and <strong>OK</strong> to change its value. Press <strong>MENU</strong> or select <strong>CLOSE</strong> to return to the camera display.</p>
+<table>
+<thead>
+<tr>
+<th>Tab</th>
+<th>What you can do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Features</strong></td>
+<td>Choose JPG, RAW or RAW+JPG. Enable RAW EXIF, assign Quick ISO to the Flash button or skip the startup date prompt.</td>
+</tr>
+<tr>
+<td><strong>Image</strong></td>
+<td>Choose a fixed ISO or set the lower and upper limits for extended Auto ISO.</td>
+</tr>
+<tr>
+<td><strong>Display</strong></td>
+<td>Choose which live readings to show and whether scrolling wraps at the ends of a list.</td>
+</tr>
+<tr>
+<td><strong>Status</strong></td>
+<td>Check the firmware, Core and HAL versions and see whether the camera can save preferences.</td>
+</tr>
+<tr>
+<td><strong>Help</strong></td>
+<td>Review the controls without leaving live view.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="live-view-on-the-z2">Live view on the Z2</h2>
+<p><strong>V1.1 brings EXSGUI, Quick ISO and the live meter to the viewfinder.</strong> With the Flash button assigned to ISO, you can frame a shot in the EVF, change sensitivity and watch the meter respond without switching to the rear LCD. The fix and the new display controls have been tested on a DiMAGE Z2. V1.1 uses the same <strong>Core V1.5</strong> and keeps your saved settings.</p>
+<p>Press <strong>OK</strong>, then <strong>Right</strong> twice to reach <strong>Display</strong>. Each readout has its own switch. The manual meter and ISO display default to on. AF and battery level default to off.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What appears in live view</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>M EV METER</strong></td>
+<td>In manual mode, see how far your exposure is above or below the camera’s reading.</td>
+</tr>
+<tr>
+<td><strong>ISO OSD</strong></td>
+<td>Show or hide the EXSpark ISO value. Turning it off keeps your fixed ISO or extended Auto ISO settings in effect.</td>
+</tr>
+<tr>
+<td><strong>AF OSD</strong></td>
+<td>See the latest autofocus decision when you half-press the shutter.</td>
+</tr>
+<tr>
+<td><strong>BAT LEVEL</strong></td>
+<td>Read the camera’s seven battery levels, <strong>100, 80, 65, 50, 25, 5 and 2</strong>. The stock icon looks the same at the first four levels. <code>BAT --</code> means the reading is unavailable.</td>
+</tr>
+</tbody>
+</table>
+<p>With all four enabled in M mode, the readings fit on one line. For example, <strong><code>M-1.0 ISO400 HYB BAT50</code></strong> means one stop below the meter reading, ISO 400, a passive distance estimate accepted by the camera and battery level 50. Battery values are approximate. They don’t measure voltage or predict how many shots remain.</p>
+<h2 id="what-the-z2-af-labels-mean">What the Z2 AF labels mean</h2>
+<p>The Z2’s Rapid AF combines two ways of finding focus. A separate <strong>passive sensor</strong> estimates the distance to your subject. <strong>Video AF</strong> checks sharpness on the main CCD, even when you’re shooting stills.</p>
+<p>Turn on <strong>Display → AF OSD</strong> and half-press the shutter. The label shows the latest search decision and can stay on screen until the next search. <strong>Use the Z2’s own focus signal to check for a lock.</strong> When all four readouts share one line, the camera drops the <code>AF</code> prefix.</p>
+<table>
+<thead>
+<tr>
+<th>AF label</th>
+<th>Compact label</th>
+<th>What the camera did</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AF HYB</strong></td>
+<td><code>HYB</code></td>
+<td>Accepted the passive sensor’s distance estimate to guide the lens toward focus.</td>
+</tr>
+<tr>
+<td><strong>AF VIDEO</strong></td>
+<td><code>VIDEO</code></td>
+<td>Tried the passive sensor and rejected its first estimate. The camera can continue searching with the main CCD.</td>
+</tr>
+<tr>
+<td><strong>AF SCAN</strong></td>
+<td><code>SCAN</code></td>
+<td>Started a focus search without recording a passive measurement at this step. This can be normal at wide angle.</td>
+</tr>
+<tr>
+<td><strong>AF RETRY</strong></td>
+<td><code>RETRY</code></td>
+<td>Tried the passive sensor later in the search. The label alone doesn’t tell you whether that attempt succeeded.</td>
+</tr>
+<tr>
+<td><strong>AF --</strong></td>
+<td><code>--</code></td>
+<td>No clear reading is available. You may see this before focusing or during continuous AF.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Why can the lens move back and forth even after HYB?</strong> The distance estimate gives the lens a starting point. The camera can still widen its search. Lens movement alone can’t tell you which sensor was used.</p>
+<h2 id="raw-and-jpeg-on-the-z2">RAW and JPEG on the Z2</h2>
+<p>In <strong>Features → Save As</strong>, select <strong>RAW</strong> to save only the sensor data, or <strong>RAW+JPG</strong> to keep the camera’s JPEG too. Both files share a number, such as <code>PICT0001.RAW</code> and <code>PICT0001.JPG</code>. Each RAW uses about <strong>5.6 MiB</strong> of card space. Allow additional room for the JPEG.</p>
+<p>Enable <strong>Features → RAW EXIF</strong> before shooting to record ISO, shutter speed, aperture and exposure mode. <a href="rawspark.html">RAWSpark V0.5</a> writes these values into the DNG’s standard EXIF fields, even when you shoot RAW alone. The DNG retains all 2,288 × 1,710 sensor samples with a suggested 2,272 × 1,704 crop.</p>
+<h2 id="iso-800-on-the-z2">ISO 800 on the Z2</h2>
+<p>Set <strong>Features → Flash Key → ISO</strong> to open the Image tab with the Flash button. You can also select <strong>Sensitivity</strong> in the camera’s <strong>Key func.</strong> menu. For automatic sensitivity, enable <strong>Ext Auto</strong> and choose <strong>Min Auto</strong> and <strong>Max Auto</strong>. For example, try <strong>100–400</strong> in daylight and raise the ceiling to <strong>800</strong> indoors.</p>
+<table>
+<thead>
+<tr>
+<th>Fixed sensitivities</th>
+<th>ISO values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stock steps</td>
+<td>50 · 100 · 200 · 400</td>
+</tr>
+<tr>
+<td>Added intermediate steps</td>
+<td>64 · 80 · 125 · 160 · 250 · 320</td>
+</tr>
+<tr>
+<td>Above the stock limit</td>
+<td><strong>500 · 640 · 800</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>How much does ISO 800 add?</strong> At <strong>1/50 s and f/2.8</strong>, the RAW signal nearly doubled from ISO 400 to 800. Each of the four standalone RAW files recorded the selected ISO.</p>
+<table>
+<thead>
+<tr>
+<th>ISO</th>
+<th style="text-align:right">400</th>
+<th style="text-align:right">500</th>
+<th style="text-align:right">640</th>
+<th style="text-align:right">800</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Measured signal relative to ISO 400</td>
+<td style="text-align:right">1.00×</td>
+<td style="text-align:right">1.25×</td>
+<td style="text-align:right">1.59×</td>
+<td style="text-align:right"><strong>1.99×</strong></td>
+</tr>
+</tbody>
+</table>
+<p>These figures are the median ratios of the green-channel signal in 442 matching areas on the right side of the scene. They measure relative gain in this scene. Absolute ISO calibration remains unverified.</p>
+<h2 id="manual-exposure-on-the-z2">Manual exposure on the Z2</h2>
+<p>Select <strong>M</strong> and turn on <strong>Display → M EV Meter</strong>. The meter shows how far your selected exposure is above or below the camera’s reading, in thirds of a stop. <strong>M −1.0EV</strong> means one stop below the reference. <strong>M --.-EV</strong> means the camera has no usable reading.</p>
+<h2 id="lightroom-settings-for-the-dimage-z2">Lightroom settings for the DiMAGE Z2</h2>
+<p>The ISO 800 comparison uses Lightroom Classic 12.3. Apply <strong>AI Denoise at 50</strong> to the native Bayer DNG, then use these settings on the enhanced DNG. The values come from the final <code>PICT0004-Enhanced-NR-2.jpg</code> export.</p>
+<table>
+<thead>
+<tr>
+<th>Adjustment</th>
+<th>Final export</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Profile and tone curve</td>
+<td>Embedded · Linear</td>
+</tr>
+<tr>
+<td>White balance</td>
+<td>As Shot · 6500 K · Tint +10</td>
+</tr>
+<tr>
+<td>Exposure and contrast</td>
+<td>+0.31 EV · −4</td>
+</tr>
+<tr>
+<td>Highlights and shadows</td>
+<td>−100 · −6</td>
+</tr>
+<tr>
+<td>Whites and blacks</td>
+<td>−33 · −27</td>
+</tr>
+<tr>
+<td>Texture, clarity and dehaze</td>
+<td>0 · 0 · 0</td>
+</tr>
+<tr>
+<td>Vibrance and saturation</td>
+<td>−33 · +1</td>
+</tr>
+<tr>
+<td>Sharpening</td>
+<td>Amount 40 · Radius 1.0 · Detail 25 · Masking 0</td>
+</tr>
+<tr>
+<td>Additional luminance and colour noise reduction</td>
+<td>0 · 0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="other-changes-and-limitations">Other changes and limitations</h2>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Stock camera</th>
+<th>EXSpark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Startup date prompt</td>
+<td>Appears when the clock is unset</td>
+<td>✅ Optional <strong>Skip Date</strong> setting</td>
+</tr>
+<tr>
+<td>Battery feedback</td>
+<td>Battery icon</td>
+<td>✅ Optional seven-level readout alongside the stock icon</td>
+</tr>
+</tbody>
+</table>
+<p><em>Stock controls are described in the DiMAGE Z2 instruction manual, pages 38, 54, 62 and 65.</em></p>
+</main>
+  <aside>
+    <section>
+      <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
+      <div class="news">
+        <time>30 Dec 2026</time>
+        <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
+        <p>Viewfinder support and new display controls.</p>
+        <time>30 Dec 2026</time>
+        <a href="rawspark.html">RAWSpark V0.5</a>
+        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
+        <time>25 Dec 2026</time>
+        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
+        <p>Confirmed on a C-720UZ Bayer DNG.</p>
+      </div>
+      <a class="more" href="downloads.html">Downloads and checksums →</a>
+    </section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+  </aside>
+</div>
+<dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<dialog id="download-warning" aria-labelledby="download-title" aria-describedby="firmware-risk warranty">
+  <h2 id="download-title">Firmware safety notice</h2>
+  <div id="selected-file"></div>
+  <p id="firmware-risk">EXSpark installs custom firmware. <strong>An unsuitable power supply, a power interruption or a mismatch with the camera model or original firmware version can brick the camera</strong>, leaving it permanently unusable.</p>
+  <p><strong>Every EXSpark firmware release was tested on a physical camera before publication.</strong> Installation still requires a compatible camera, the correct firmware version and a stable power source.</p>
+  <p id="warranty">EXSpark is provided as is, without any warranty, express or implied. <strong>EXSpark is not responsible for any damage or data loss resulting from installation or use.</strong></p>
+  <label><input id="understand" type="checkbox" autocomplete="off"> I understand</label>
+  <div class="actions">
+    <button type="button" id="cancel-download" autofocus>Cancel</button>
+    <button type="button" id="confirm-download" disabled>Download ↓</button>
+  </div>
+</dialog>
+<noscript><p class="wrap">Enable JavaScript to review the firmware warning and download files.</p></noscript>
+<footer class="wrap">EXSpark Wiki &nbsp; · &nbsp; <a href="supported-cameras.html">Supported Cameras</a> &nbsp; · &nbsp; <a href="downloads.html">Downloads and checksums</a></footer>
+</body>
+</html>

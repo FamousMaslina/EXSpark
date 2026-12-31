@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>
+try {
+  const savedTheme=localStorage.getItem('wiki-theme')
+  if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme
+} catch {}
+</script>
+<title>Olympus C-720UZ RAW Hack, Focus Peaking &amp; ISO 1800 | EXSpark Wiki</title>
+<meta name="description" content="Unlock RAW on the Olympus C-720 Ultra Zoom with EXSpark custom firmware. Compare RAW+JPEG, manual focus, peaking, ISO 1800 and 60-second BULB exposures.">
+<meta property="og:site_name" content="EXSpark Wiki">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Olympus C-720UZ RAW Hack, Focus Peaking &amp; ISO 1800">
+<meta property="og:description" content="Unlock RAW on the Olympus C-720 Ultra Zoom with EXSpark custom firmware. Compare RAW+JPEG, manual focus, peaking, ISO 1800 and 60-second BULB exposures.">
+<link rel="canonical" href="https://famousmaslina.github.io/EXSpark/olympus-c720uz-raw.html">
+<meta property="og:url" content="https://famousmaslina.github.io/EXSpark/olympus-c720uz-raw.html">
+<meta property="og:image" content="https://famousmaslina.github.io/EXSpark/assets/c720.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Olympus C-720UZ RAW Hack, Focus Peaking & ISO 1800","description":"Unlock RAW on the Olympus C-720 Ultra Zoom with EXSpark custom firmware. Compare RAW+JPEG, manual focus, peaking, ISO 1800 and 60-second BULB exposures.","inLanguage":"en","headline":"Olympus C-720UZ RAW Hack, Focus Peaking & ISO 1800","url":"https://famousmaslina.github.io/EXSpark/olympus-c720uz-raw.html","image":"https://famousmaslina.github.io/EXSpark/assets/c720.webp"}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="brand.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body data-page="c720">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span></a>
+    <div class="search">
+      <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6"/></svg></span>
+      <input type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+      <kbd>/</kbd><div id="results" hidden></div>
+    </div>
+    <a class="git" href="downloads.html">Downloads ↓</a>
+    <label class="theme-picker" title="Colour theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg>
+      <select id="theme" aria-label="Colour theme">
+        <option value="device">Device</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </div>
+</header>
+<div class="hero">
+  <small>EXSpark-modified Olympus C-720UZ · RAW edited in Lightroom</small>
+  <div class="wrap">
+    <a href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span> <b>Wiki</b></a>
+    <div>Custom firmware for classic digital cameras</div>
+  </div>
+</div>
+<nav><div class="wrap">
+  <a href="index.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9"/></svg>Home</a>
+  <a class="active" href="supported-cameras.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2-4h6l2 4h5v13H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Cameras</a>
+  <a href="firmware.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>Firmware</a>
+  <a href="guides.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Guides</a>
+  <a href="tools.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6l-5 5-3-3 5-5a7 7 0 0 0-9 9l-7 7 3 3 7-7a7 7 0 0 0 9-9Z"/></svg>Tools</a>
+  <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
+</div></nav>
+<div class="wrap columns">
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="supported-cameras.html">Supported Cameras</a></div><h1>Olympus C-720UZ</h1>
+ <div class="highlights">
+  <div><h2 id="photography-highlights">Photography highlights</h2>
+  <ul><li><strong>RAW + JPEG</strong> — Save the sensor data and the camera JPEG from one exposure.</li><li><strong>Manual focus</strong> — Use coloured outlines and up to 3× magnification to check which edges are sharp.</li><li><strong>Low light</strong> — Raise ISO to 1800 for a shorter exposure or hold the shutter open for up to a minute in BULB.</li></ul></div>
+  <div class="art"><img src="assets/c720.webp" alt="Olympus C-720UZ"></div>
+ </div>
+ <h2 id="stock-c-720uz-vs-exspark">Stock C-720UZ vs. EXSpark</h2>
+ <table class="comparison">
+  <thead><tr><th scope="col">Feature</th><th scope="col">Stock camera</th><th scope="col">With EXSpark</th></tr></thead>
+  <tbody><tr><th scope="row">Capture</th><td>JPEG or TIFF</td><td>Adds 10-bit Bayer RAW and RAW+JPEG on SmartMedia</td></tr><tr><th scope="row">ISO</th><td>Auto, 100, 200 or 400</td><td>13 fixed steps through 1600, plus H-ISO 1800</td></tr><tr><th scope="row">Manual focus</th><td>Unavailable</td><td>Fine or coarse adjustment with position recall at the saved zoom</td></tr><tr><th scope="row">Focus aids</th><td>No peaking</td><td>Red or white focus peaking and up to 3× magnification</td></tr><tr><th scope="row">BULB</th><td>Unavailable</td><td>Hold the shutter for up to 60 seconds</td></tr><tr><th scope="row">White balance</th><td>Auto and lighting presets</td><td>White paper lock and seven Kelvin presets</td></tr><tr><th scope="row">JPEG quality</th><td>Olympus recording modes</td><td>Experimental quality settings for HQ and SHQ</td></tr><tr><th scope="row">ISO access</th><td>Olympus menu</td><td>Assign a rear Flash shortcut to open the ISO page</td></tr></tbody>
+ </table>
+ <p class="note">Diagnostic USB replaces normal USB card browsing. Use a SmartMedia reader to transfer photos.</p>
+ <h2 id="how-to-unlock-raw-on-the-c-720uz">How to unlock RAW on the C-720UZ</h2>
+ <p>The Olympus C-720UZ firmware hack adds 10-bit Bayer RAW capture to the CAMEDIA C-720 Ultra Zoom.</p>
+ <p>Check the original firmware before installing EXSpark V2.0. Follow the guide for this model and use the matching Core on SmartMedia.</p>
+ <p><strong>BOOT 1.000 / USER 1.030</strong> · Core V1.4, V1.4.1 or V1.5 · <a href="install-olympus-c720uz.html">Installation guide</a></p>
+ <p>In still mode, lower the flash head and hold rear Flash for one second. If shortcuts have changed, hold for three seconds.</p><p>Choose single-shot HQ or SHQ. In Features → RAW, press OK to select RAW or RAW+JPEG. Wait for the card light to go out before removing the card.</p>
+ <div class="links"><a href="downloads.html">Downloads and checksums</a><a href="raw-to-dng.html">RAW to DNG</a></div>
+ <details class="contents"><summary>On this page</summary><a href="#photography-highlights">Photography highlights</a><a href="#stock-c-720uz-vs-exspark">Stock C-720UZ vs. EXSpark</a><a href="#how-to-unlock-raw-on-the-c-720uz">How to unlock RAW on the C-720UZ</a><a href="#iso-1800-from-one-shutter-press">ISO 1800 from one shutter press</a><a href="#extended-iso">Extended ISO</a><a href="#manual-focus-on-the-c-720uz">Manual focus on the C-720UZ</a><a href="#focus-peaking">Focus peaking</a><a href="#experimental-jpeg-quality">Experimental JPEG Quality</a><a href="#jpeg-raw-or-raw-jpeg">JPEG, RAW or RAW+JPEG</a><a href="#custom-white-balance-c-720uz">Custom white balance · C-720UZ</a><a href="#bulb-exposures">BULB exposures</a><a href="#rear-flash-shortcuts-and-live-exsgui">Rear Flash shortcuts and live EXSGUI</a><a href="#live-usb-diagnostics">Live USB diagnostics</a><a href="#fixed-exposure-test">Fixed-exposure test</a><a href="#jpeg-and-tiff-comparison">JPEG and TIFF comparison</a><a href="#other-changes-and-limitations">Other changes and limitations</a></details>
+ <h2 id="iso-1800-from-one-shutter-press">ISO 1800 from one shutter press</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Olympus HQ JPEG</th>
+<th style="text-align:center">Matching RAW developed in Lightroom</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1984" height="1488" src="assets/c720-ISO1800-camera.jpg" alt="ISO 1800 camera JPEG with colour noise in the cabinet and shadows" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1984" height="1488" src="assets/c720-ISO1800-RAW-Lightroom.jpg" alt="Same exposure developed from the Bayer RAW, showing the embroidered curtain and red fabric" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Olympus CAMEDIA C-720 Ultra Zoom · ISO 1800 · 1/25 s · f/2.8 · 6.4 mm · Flash off. Select either photo to open it at 1984 × 1488.</em></p>
+<p>The JPEG shows how the camera rendered the scene. Look at the coloured speckles across the dark wood and the red upholstery. The same shutter press also saved the sensor data, so the weave of the fabric and the curtain embroidery could be brought out in Lightroom without another exposure.</p>
+<p><a href="rawspark.html">RAWSpark</a> converted the RAW to a native Bayer DNG. The edit used Lightroom Classic 12.3, AI Denoise at 60 and adjustments to exposure, colour and contrast. The camera JPEG has only its serial field cleared. The right image is the final Lightroom export.</p>
+<p><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/EXSpark-C720UZ-V2.0-ISO1800-showcase.zip" aria-haspopup="dialog" aria-controls="download-warning">Download the comparison slider, photos and Lightroom preset</button> · <a href="lightroom-ai-denoise.html">See the edit settings</a></p>
+<h2 id="extended-iso">Extended ISO</h2>
+<p>With the flash head down, <strong>hold the rear Flash button for one second</strong> to open EXSGUI using the default shortcuts. From <strong>Features</strong>, press <strong>Left once for MF</strong> or <strong>Left twice for Image</strong>. Use <strong>Up/Down</strong> to select a row and <strong>OK</strong> to change its value.</p>
+<p>The Olympus ISO menu retains Auto, 100, 200 and 400. The <strong>Image</strong> tab adds intermediate steps and higher sensitivities. The EV meter responds to the selected ISO in M mode. After a shot, the camera displays the ISO in live view and records it in the JPEG’s EXIF data.</p>
+<table>
+<thead>
+<tr>
+<th>Image control</th>
+<th>Choices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ISO STD</strong></td>
+<td>Olympus · 100 · 125 · 160 · 200 · 250 · 320 · 400 · <strong>500 · 640 · 800 · 1000 · 1250 · 1600</strong></td>
+</tr>
+<tr>
+<td><strong>H-ISO 1800</strong></td>
+<td>Switch on for <strong>1800</strong>. Switch off to return to Olympus.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">ISO 1600</th>
+<th style="text-align:center">H-ISO 1800</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="512" height="200" src="assets/c720-image-1600.png" alt="Image tab with standard ISO set to 1600" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="512" height="200" src="assets/c720-image-1800.png" alt="Image tab with H-ISO 1800 enabled" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Emulated menu screens.</em> Choose <strong>Olympus</strong> to restore the camera’s own ISO setting, including Auto. The Olympus ISO shortcut also clears the override. ISO and JPEG preferences reset when the camera restarts.</p>
+<p><strong>How much does 1800 add?</strong> At a fixed 1/10 s and f/2.8, measured RAW signal rose to <strong>2.52× at ISO 1000</strong>, <strong>3.99× at 1600</strong> and <strong>4.51× at 1800</strong> relative to ISO 400. Moving from ISO 1600 to 1800 added <strong>0.18 EV</strong>. In that scene, more highlights clipped at 1800. Use 1600 when highlights matter and 1800 when the extra sensitivity is worth the tradeoff.</p>
+<h2 id="manual-focus-on-the-c-720uz">Manual focus on the C-720UZ</h2>
+<p>Start in single-shot autofocus with the flash head down. Set the optical zoom, select <strong>MF → Manual → On</strong> and close the menu.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Manual focus and magnification</th>
+<th style="text-align:center">Peaking area and density</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="512" height="200" src="assets/c720-mf-options.png" alt="MF tab with fine steps and 2× preview" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="512" height="200" src="assets/c720-density-3.png" alt="MF tab with red peaking and 75 percent density" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Emulated menu screens.</em> Focus settings and the saved lens position last until restart.</p>
+<ol>
+<li>Half-press to autofocus, then release the shutter completely.</li>
+<li>Tap <strong>Drive</strong> and wait for the focus readout. Use <strong>Left/Right</strong> to move the lens. <strong>Fine</strong> moves one motor count per press and <strong>Coarse</strong> moves five.</li>
+<li>Check detail at <strong>1.5×, 2× or 3×</strong> magnification. Only the preview is enlarged. Press <strong>OK</strong> to save the position at this zoom for the current session.</li>
+<li>Shoot with MF active, or tap <strong>Drive</strong> to return to autofocus and adjust exposure. Tap it again at the same zoom to recall the saved position.</li>
+</ol>
+<h2 id="focus-peaking">Focus peaking</h2>
+<p>Peaking marks high-contrast edges in <strong>red or white</strong> as you focus. Try <strong>Low</strong> sensitivity first and raise it for faint edges. Use the small central area for faster updates or widen the area to cover more of the frame.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Default density</th>
+<th style="text-align:center">75% density</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="640" height="420" src="assets/c720-contour-default.png" alt="Sparse red peaking dots on a simulated focus chart" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="640" height="420" src="assets/c720-contour-75.png" alt="Connected red peaking outlines on the same simulated focus chart" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Emulated views of the same test chart.</em> The default setting marks individual points. Choose <strong>20%, 50%, 75% or 100%</strong> for connected outlines. Higher density and wider coverage can take longer to refresh. Olympus warnings and shooting information retain priority.</p>
+<h2 id="experimental-jpeg-quality">Experimental JPEG Quality</h2>
+<p><strong>Leave Image → JPEG Qual on Auto for Olympus adaptive compression.</strong> Select <strong>Small, Normal, Fine or Best</strong> to request a starting quality for single-shot HQ or SHQ, including the JPEG in RAW+JPEG.</p>
+<p><strong>Best</strong> is the finest fixed EXSpark setting. Olympus Auto can go finer. In one ISO 400 comparison, SHQ Auto saved a 1.91 MB JPEG at scale 12. Best saved a 1.32 MB JPEG at scale 24. Lower scales preserve finer detail. The camera can increase compression to fit its recording budget.</p>
+<p>The Olympus menu still controls the recording format. Choosing Best while TIFF is active leaves TIFF selected. RAW samples are unaffected.</p>
+<h2 id="jpeg-raw-or-raw-jpeg">JPEG, RAW or RAW+JPEG</h2>
+<p><strong>Keep the Olympus JPEG and the 10-bit sensor data from the same exposure.</strong> Set the camera to single-shot HQ or SHQ. In <strong>Features → RAW</strong>, press <strong>OK</strong> to cycle through <strong>Off</strong>, <strong>RAW</strong> and <strong>RAW+JPEG</strong>. The setting stays active across shots until you change it or restart.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What goes on the card</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Off</td>
+<td>The usual Olympus photograph</td>
+</tr>
+<tr>
+<td>RAW</td>
+<td>One 10-bit <code>.RAW</code> file</td>
+</tr>
+<tr>
+<td>RAW+JPEG</td>
+<td>The <code>.RAW</code> file first, then an Olympus <code>.JPG</code> with its own file number</td>
+</tr>
+</tbody>
+</table>
+<p>Leave space for both files and wait for the card light to go out. If the second write fails, the RAW file can still be intact. The optional <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/P1010010.JPG" aria-haspopup="dialog" aria-controls="download-warning">leaf photo</button> still arms one RAW shot from playback.</p>
+<table>
+<thead>
+<tr>
+<th>RAW file</th>
+<th>C-720UZ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sensor plane</td>
+<td>2,016 × 1,500 · 3,024,000 samples</td>
+</tr>
+<tr>
+<td>Storage</td>
+<td>10 bits per sample in 16-bit words · 6,048,000 bytes</td>
+</tr>
+<tr>
+<td>DNG</td>
+<td>Native Bayer mosaic · suggested crop 1,984 × 1,488</td>
+</tr>
+<tr>
+<td>Lightroom AI Denoise</td>
+<td>✅ Tested on a native Bayer DNG converted from C-720UZ RAW</td>
+</tr>
+</tbody>
+</table>
+<p>In earlier camera tests at ISO 100 and 400, the paired JPEGs closely matched ordinary Olympus JPEGs of the same scenes. <a href="rawspark.html">RAWSpark</a> preserved all <strong>3,024,000 samples</strong> in each RAW conversion. DNG colour and white balance remain provisional.</p>
+<h2 id="custom-white-balance-c-720uz">Custom white balance · C-720UZ</h2>
+<p>Choose <strong>Features → White Bal</strong> for <strong>3000, 3700, 4000, 4500, 5500, 6500 or 7500 K</strong>. To match the light in the room, set Olympus white balance to <strong>Auto</strong>, select <strong>Set WB</strong> and fill the frame with evenly lit white paper. Let the preview settle and press <strong>OK</strong> to lock it. The crosshair helps you aim. The camera measures the whole frame.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Olympus Auto WB</th>
+<th style="text-align:center">EXSpark Set WB · white paper</th>
+<th style="text-align:center">EXSpark 6500 K</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1984" height="1488" src="assets/c720-auto-wb.JPG" alt="Warm cast on the white sheet behind the box" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1984" height="1488" src="assets/c720-white-paper.JPG" alt="Nearly neutral sheet after locking white balance" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1984" height="1488" src="assets/c720-6500K.JPG" alt="Warmer indoor rendering at 6500 K" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Photographed on the C-720UZ at ISO 400 and f/2.8. Auto and 6500 K used 1/10 s. The paper lock used 1/6 s. Click a photograph for the full-size JPEG.</em></p>
+<p>Compare the upright sheet behind the white box. Locking white balance removes most of the orange cast. The setting affects live view and JPEGs. RAW retains the original sensor values.</p>
+<h2 id="bulb-exposures">BULB exposures</h2>
+<p>Turn on <strong>Features → BULB</strong> and close the menu. With the <strong>BULB</strong> indicator visible and the flash head down, fully press and hold the shutter. Release it to end the exposure. The camera stops automatically at about <strong>60 seconds</strong> even if you keep holding.</p>
+<p>In V1.0, BULB was tested in <strong>P, A and M</strong>. EXIF may show the original shutter speed, even when the exposure lasted several seconds.</p>
+<h2 id="rear-flash-shortcuts-and-live-exsgui">Rear Flash shortcuts and live EXSGUI</h2>
+<p>With the flash head down, <strong>hold the rear Flash button for one second</strong> to open EXSGUI with the default settings. A tap toggles RAW and a double tap is unassigned. Set <strong>Flash Tap</strong>, <strong>Double Tap</strong> and <strong>Flash Hold</strong> independently to <strong>EXSGUI</strong>, <strong>RAW</strong>, <strong>RAW+JPEG</strong>, <strong>ISO</strong> or <strong>None</strong>. The ISO shortcut restores the Olympus ISO setting and opens the native page.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Features</th>
+<th style="text-align:center">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="512" height="200" src="assets/c720-features.png" alt="Capture, Flash gestures, BULB and white balance" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="512" height="200" src="assets/c720-display.png" alt="Panel theme, row navigation and cursor recall" /></td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Status</strong></td>
+<td style="text-align:center"><strong>Help</strong></td>
+</tr>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="512" height="200" src="assets/c720-status.png" alt="Preference availability and RAW dimensions" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="512" height="200" src="assets/c720-help.png" alt="Gesture timing and navigation" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>EXSGUI screens captured in emulation.</em> Use Left/Right for tabs, Up/Down to move and OK to change a setting. Look for <strong>KEY SAVED</strong> to confirm that your shortcuts will survive a restart. If you remove every menu shortcut, hold Flash for three seconds to reopen EXSGUI. Raising the flash restores the Olympus controls.</p>
+<h2 id="live-usb-diagnostics">Live USB diagnostics</h2>
+<p><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/EXSpark-C720UZ-USB-V2.0.zip" aria-haspopup="dialog" aria-controls="download-warning"><strong>Download the Windows USB tools</strong></button> · <a href="olympus-c720uz-usb-monitor.html">Setup, commands and troubleshooting</a></p>
+<p>The V2.0 monitor passed offline tests with simulated responses. Watch the RAW capture state, check the rear Flash switch and flash head, or record a rolling memory trace while operating the camera by hand. The PC reads diagnostic data. It cannot navigate menus, change settings, stream live video or fire the shutter.</p>
+<p>From the extracted tools folder, substitute the camera’s Windows drive letter for <code>X:</code>. Start with the identity check.</p>
+<pre><code class="language-powershell">python -B monitor.py probe --volume X:
+python -B monitor.py status --volume X: --count 30
+</code></pre>
+<p>An earlier diagnostic build read all 16 MiB of SDRAM in <strong>106.1 seconds</strong>. The camera continued running during the sweep, so different pages can represent different moments. A separate V0.1 session observed live view resume while a RAW file was still being written.</p>
+<blockquote>
+<p><strong>Warning</strong>
+Diagnostic USB replaces normal USB card browsing. Memory can contain photographs and settings. Connect only to a trusted computer, keep captures private and transfer photos with a SmartMedia reader. Decline any Windows prompt to format the camera.</p>
+</blockquote>
+<h2 id="fixed-exposure-test">Fixed-exposure test</h2>
+<p>Four RAW+JPEG exposures on a C-720UZ used <strong>1/10 s, f/2.8, 6.4 mm and flash off</strong>. Changes in RAW signal tracked the selected ISO. The camera recorded ISO 1800 in the matching JPEG, and the native manual exposure meter responded to the high ISO settings.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">ISO</th>
+<th style="text-align:right">Expected relative to 400</th>
+<th style="text-align:right">Measured RAW green signal</th>
+<th style="text-align:right">Samples at the 10-bit ceiling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">400</td>
+<td style="text-align:right">1.00×</td>
+<td style="text-align:right">1.00×</td>
+<td style="text-align:right">0.003%</td>
+</tr>
+<tr>
+<td style="text-align:right">1000</td>
+<td style="text-align:right">2.50×</td>
+<td style="text-align:right">2.52×</td>
+<td style="text-align:right">0.013%</td>
+</tr>
+<tr>
+<td style="text-align:right">1600</td>
+<td style="text-align:right">4.00×</td>
+<td style="text-align:right">3.99×</td>
+<td style="text-align:right">0.62%</td>
+</tr>
+<tr>
+<td style="text-align:right">1800</td>
+<td style="text-align:right">4.50×</td>
+<td style="text-align:right">4.51×</td>
+<td style="text-align:right">2.11%</td>
+</tr>
+</tbody>
+</table>
+<p>The comparison used 242 matched, relatively uniform regions with room below clipping. Differences between regions cancel a constant black offset. The median contrast ratio for 1800 versus 1600 was 1.13×, about 0.18 stop. Clipping percentages cover the full suggested crop and depend on the scene. The test used one frame at each ISO and cannot separate analogue gain from digital processing.</p>
+<p>The <strong>1/25 s</strong> showcase is a separate exposure. Its RAW and JPEG were matched by fine image detail. The JPEG contains the ISO and exposure information. The headerless RAW contains the sensor samples. RAWSpark preserved all 3,024,000 samples in the DNG. The camera JPEG retains its original pixels with the serial field cleared.</p>
+<h2 id="jpeg-and-tiff-comparison">JPEG and TIFF comparison</h2>
+<p>Choose <strong>HQ</strong> or <strong>SHQ</strong> in the Olympus record menu. Then set <strong>Image → JPEG Qual</strong>. This applies to the primary single-shot JPEG, including the JPEG in RAW+JPEG. Auto uses the Olympus algorithm. Manual positions request an initial scale. Lower numbers give finer quantization. The camera can increase compression on retry.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th style="text-align:right">Initial scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Auto</td>
+<td style="text-align:right">Olympus adaptive</td>
+</tr>
+<tr>
+<td>Small</td>
+<td style="text-align:right">80</td>
+</tr>
+<tr>
+<td>Normal</td>
+<td style="text-align:right">64</td>
+</tr>
+<tr>
+<td>Fine</td>
+<td style="text-align:right">43</td>
+</tr>
+<tr>
+<td>Best</td>
+<td style="text-align:right">24</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>ISO 400 camera comparison</th>
+<th style="text-align:right">File size</th>
+<th style="text-align:right">Final scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HQ Auto</td>
+<td style="text-align:right">593,079 bytes</td>
+<td style="text-align:right">95</td>
+</tr>
+<tr>
+<td>HQ Fine</td>
+<td style="text-align:right">657,058 bytes</td>
+<td style="text-align:right">76</td>
+</tr>
+<tr>
+<td>SHQ Auto</td>
+<td style="text-align:right">1,911,982 bytes</td>
+<td style="text-align:right">12</td>
+</tr>
+<tr>
+<td>SHQ Best</td>
+<td style="text-align:right">1,318,827 bytes</td>
+<td style="text-align:right">24</td>
+</tr>
+</tbody>
+</table>
+<p>These are two separate comparisons. The JPEG quantization tables establish the final scales. The files do not record how many retries occurred. Exposure and framing varied slightly. In the SHQ comparison, Best saved 31% in file size while Auto used finer quantization in 127 of 128 table entries. Both TIFF captures remained uncompressed 8-bit RGB, including the one taken with Best selected. The selector leaves RAW and TIFF data alone.</p>
+<h2 id="other-changes-and-limitations">Other changes and limitations</h2>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Stock camera</th>
+<th>EXSpark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Playback Protect and raised-flash controls</td>
+<td>✅</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Read-only USB diagnostics during shooting</td>
+<td>—</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Normal USB card browsing</td>
+<td>✅</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+</main>
+  <aside>
+    <section>
+      <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
+      <div class="news">
+        <time>30 Dec 2026</time>
+        <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
+        <p>Viewfinder support and new display controls.</p>
+        <time>30 Dec 2026</time>
+        <a href="rawspark.html">RAWSpark V0.5</a>
+        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
+        <time>25 Dec 2026</time>
+        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
+        <p>Confirmed on a C-720UZ Bayer DNG.</p>
+      </div>
+      <a class="more" href="downloads.html">Downloads and checksums →</a>
+    </section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+  </aside>
+</div>
+<dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<dialog id="download-warning" aria-labelledby="download-title" aria-describedby="firmware-risk warranty">
+  <h2 id="download-title">Firmware safety notice</h2>
+  <div id="selected-file"></div>
+  <p id="firmware-risk">EXSpark installs custom firmware. <strong>An unsuitable power supply, a power interruption or a mismatch with the camera model or original firmware version can brick the camera</strong>, leaving it permanently unusable.</p>
+  <p><strong>Every EXSpark firmware release was tested on a physical camera before publication.</strong> Installation still requires a compatible camera, the correct firmware version and a stable power source.</p>
+  <p id="warranty">EXSpark is provided as is, without any warranty, express or implied. <strong>EXSpark is not responsible for any damage or data loss resulting from installation or use.</strong></p>
+  <label><input id="understand" type="checkbox" autocomplete="off"> I understand</label>
+  <div class="actions">
+    <button type="button" id="cancel-download" autofocus>Cancel</button>
+    <button type="button" id="confirm-download" disabled>Download ↓</button>
+  </div>
+</dialog>
+<noscript><p class="wrap">Enable JavaScript to review the firmware warning and download files.</p></noscript>
+<footer class="wrap">EXSpark Wiki &nbsp; · &nbsp; <a href="supported-cameras.html">Supported Cameras</a> &nbsp; · &nbsp; <a href="downloads.html">Downloads and checksums</a></footer>
+</body>
+</html>

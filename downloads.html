@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>
+try {
+  const savedTheme=localStorage.getItem('wiki-theme')
+  if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme
+} catch {}
+</script>
+<title>Firmware, Core and RAWSpark Downloads | EXSpark Wiki</title>
+<meta name="description" content="Download EXSpark firmware for each supported camera, matching Core packages and RAWSpark. Verify the downloads with SHA-256 checksums.">
+<meta property="og:site_name" content="EXSpark Wiki">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Firmware, Core and RAWSpark Downloads">
+<meta property="og:description" content="Download EXSpark firmware for each supported camera, matching Core packages and RAWSpark. Verify the downloads with SHA-256 checksums.">
+<link rel="canonical" href="https://famousmaslina.github.io/EXSpark/downloads.html">
+<meta property="og:url" content="https://famousmaslina.github.io/EXSpark/downloads.html">
+<meta property="og:image" content="https://famousmaslina.github.io/EXSpark/assets/gaste.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Firmware, Core and RAWSpark Downloads","description":"Download EXSpark firmware for each supported camera, matching Core packages and RAWSpark. Verify the downloads with SHA-256 checksums.","inLanguage":"en","url":"https://famousmaslina.github.io/EXSpark/downloads.html","image":"https://famousmaslina.github.io/EXSpark/assets/gaste.jpg"}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="brand.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body data-page="downloads">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span></a>
+    <div class="search">
+      <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6"/></svg></span>
+      <input type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+      <kbd>/</kbd><div id="results" hidden></div>
+    </div>
+    <a class="git" href="downloads.html">Downloads ↓</a>
+    <label class="theme-picker" title="Colour theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg>
+      <select id="theme" aria-label="Colour theme">
+        <option value="device">Device</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </div>
+</header>
+<div class="hero">
+  <small>EXSpark-modified Olympus C-720UZ · RAW edited in Lightroom</small>
+  <div class="wrap">
+    <a href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span> <b>Wiki</b></a>
+    <div>Custom firmware for classic digital cameras</div>
+  </div>
+</div>
+<nav><div class="wrap">
+  <a href="index.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9"/></svg>Home</a>
+  <a href="supported-cameras.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2-4h6l2 4h5v13H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Cameras</a>
+  <a class="active" href="firmware.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>Firmware</a>
+  <a href="guides.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Guides</a>
+  <a href="tools.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6l-5 5-3-3 5-5a7 7 0 0 0-9 9l-7 7 3 3 7-7a7 7 0 0 0 9-9Z"/></svg>Tools</a>
+  <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
+</div></nav>
+<div class="wrap columns">
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="firmware.html">Firmware</a></div><h1>Downloads and checksums</h1><details class="contents"><summary>On this page</summary><a href="#c-2-d-230-v3-3">C-2 / D-230 V3.3</a><a href="#c-720uz-v2-0">C-720UZ V2.0</a><a href="#dimage-z2-v1-1">DiMAGE Z2 V1.1</a><a href="rawspark.html">RAWSpark</a></details>
+ <p>Each model has its own installation guide. The three firmware files are incompatible with one another.</p>
+ <p class="note"><strong>Installing custom firmware can brick the camera.</strong> Each download requires acknowledgement of the firmware safety notice.</p>
+ <details><summary>How to verify a download</summary><p>In PowerShell, open the download folder and run the command below with your filename. Compare all 64 characters with the SHA-256 value. If they differ, stop and download the file again.</p><pre>Get-FileHash -Algorithm SHA256 .\CORE.BIN</pre></details>
+ <h2 id="c-2-d-230-v3-3">C-2 / D-230 V3.3</h2><p><strong>Global SR973 v973u-75</strong> · Core V1.4.1 or V1.5 · <a href="install-olympus-c2-d230.html">Installation guide</a></p><table>
+<thead>
+<tr>
+<th>Download</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning">CORE.BIN</button></td>
+<td><code>4f27417e7f6c2c7e040cec1bbd0ec3ef6371d3bc7e36249faaba29482538c47c</code></td>
+</tr>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/EXSpark-Core-V1.4.1.zip" aria-haspopup="dialog" aria-controls="download-warning">EXSpark-Core-V1.4.1.zip</button></td>
+<td><code>b71b95ae95d643ab755be388038acc7424ec735d0f726c18bff3422182640704</code></td>
+</tr>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/firmware.bin" aria-haspopup="dialog" aria-controls="download-warning">firmware.bin</button></td>
+<td><code>129a08c3c577e74d145b986dd4f8662272c0dcbc531eecd56962addd39cb2b48</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c-720uz-v2-0">C-720UZ V2.0</h2><p><strong>BOOT 1.000 / USER 1.030</strong> · Core V1.4, V1.4.1 or V1.5 · <a href="install-olympus-c720uz.html">Installation guide</a></p><table>
+<thead>
+<tr>
+<th>Download</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning">CORE.BIN</button></td>
+<td><code>3d3ab6bbef2dc72171b7d405a19e0a0393cf66c97024d9bc0ae2775885c48028</code></td>
+</tr>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/E0031030.bin" aria-haspopup="dialog" aria-controls="download-warning">E0031030.bin</button></td>
+<td><code>d1ea10ecef9408347adc6e75cf29aa0ab425693362edf7bd9de4ddcad69165c5</code></td>
+</tr>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/EXSpark-C720UZ-USB-V2.0.zip" aria-haspopup="dialog" aria-controls="download-warning">EXSpark-C720UZ-USB-V2.0.zip</button></td>
+<td><code>7d6e159b472440b40c70e03044c526a4742431d9988f6148f3a109062d341f89</code></td>
+</tr>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/EXSpark-C720UZ-V2.0-ISO1800-showcase.zip" aria-haspopup="dialog" aria-controls="download-warning">EXSpark-C720UZ-V2.0-ISO1800-showcase.zip</button></td>
+<td><code>035464eb1cb5f153e7aeab59d534627347f17900ebb79df1833681abb9745ca5</code></td>
+</tr>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/EXSpark-Core-V1.4.zip" aria-haspopup="dialog" aria-controls="download-warning">EXSpark-Core-V1.4.zip</button></td>
+<td><code>751f5daa83b4f5871ffec8eb78014cf1fe4195a12016282f3c0ccb31b8c1a221</code></td>
+</tr>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/P1010010.JPG" aria-haspopup="dialog" aria-controls="download-warning">P1010010.JPG</button></td>
+<td><code>85a0d6c30bea8ef0161cce379e423587436153a2c5cd85b2a440c91e935a8967</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="dimage-z2-v1-1">DiMAGE Z2 V1.1</h2><p><strong>SX745 1.02</strong> · Core V1.5 · <a href="install-konica-minolta-dimage-z2.html">Installation guide</a></p><table>
+<thead>
+<tr>
+<th>Download</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.1/EXSpark-Z2-V1.1-Core-V1.5.zip" aria-haspopup="dialog" aria-controls="download-warning">EXSpark-Z2-V1.1-Core-V1.5.zip</button></td>
+<td><code>f4f940d36f3fd0ae3bbbc4493a6147b57e0e699427ad9049295969bb3c04aa5b</code></td>
+</tr>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.1/FIRMWARE.BIN" aria-haspopup="dialog" aria-controls="download-warning">FIRMWARE.BIN · DiMAGE Z2 V1.1</button></td>
+<td><code>a893e69f501c283d35010ee1cf311353af51fed984e9e150ffdaec2b8a9ad177</code></td>
+</tr>
+<tr>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning">CORE.BIN · V1.5</button></td>
+<td><code>b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433</code></td>
+</tr>
+</tbody>
+</table>
+
+ <h2 id="rawspark">RAWSpark</h2><p><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/RAWSpark/releases/download/V0.5-b0018/RAWSpark-V0.5-b0018.zip" aria-haspopup="dialog" aria-controls="download-warning">Download RAWSpark V0.5 Build 0018 for Windows x64 ↓</button></p><p>SHA-256 <code>1d96a9a11ecb29d04c8e279abbe688c5e39632cbb3969ff0f4443cf6fd95772b</code></p></main>
+  <aside>
+    <section>
+      <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
+      <div class="news">
+        <time>30 Dec 2026</time>
+        <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
+        <p>Viewfinder support and new display controls.</p>
+        <time>30 Dec 2026</time>
+        <a href="rawspark.html">RAWSpark V0.5</a>
+        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
+        <time>25 Dec 2026</time>
+        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
+        <p>Confirmed on a C-720UZ Bayer DNG.</p>
+      </div>
+      <a class="more" href="downloads.html">Downloads and checksums →</a>
+    </section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+  </aside>
+</div>
+<dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<dialog id="download-warning" aria-labelledby="download-title" aria-describedby="firmware-risk warranty">
+  <h2 id="download-title">Firmware safety notice</h2>
+  <div id="selected-file"></div>
+  <p id="firmware-risk">EXSpark installs custom firmware. <strong>An unsuitable power supply, a power interruption or a mismatch with the camera model or original firmware version can brick the camera</strong>, leaving it permanently unusable.</p>
+  <p><strong>Every EXSpark firmware release was tested on a physical camera before publication.</strong> Installation still requires a compatible camera, the correct firmware version and a stable power source.</p>
+  <p id="warranty">EXSpark is provided as is, without any warranty, express or implied. <strong>EXSpark is not responsible for any damage or data loss resulting from installation or use.</strong></p>
+  <label><input id="understand" type="checkbox" autocomplete="off"> I understand</label>
+  <div class="actions">
+    <button type="button" id="cancel-download" autofocus>Cancel</button>
+    <button type="button" id="confirm-download" disabled>Download ↓</button>
+  </div>
+</dialog>
+<noscript><p class="wrap">Enable JavaScript to review the firmware warning and download files.</p></noscript>
+<footer class="wrap">EXSpark Wiki &nbsp; · &nbsp; <a href="supported-cameras.html">Supported Cameras</a> &nbsp; · &nbsp; <a href="downloads.html">Downloads and checksums</a></footer>
+</body>
+</html>

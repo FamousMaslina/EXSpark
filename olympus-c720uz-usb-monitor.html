@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>
+try {
+  const savedTheme=localStorage.getItem('wiki-theme')
+  if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme
+} catch {}
+</script>
+<title>Olympus C-720UZ USB Monitor | EXSpark Wiki</title>
+<meta name="description" content="Set up the Windows USB monitor for the C-720 Ultra Zoom, check capture progress and troubleshoot diagnostic connections.">
+<meta property="og:site_name" content="EXSpark Wiki">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Olympus C-720UZ USB Monitor">
+<meta property="og:description" content="Set up the Windows USB monitor for the C-720 Ultra Zoom, check capture progress and troubleshoot diagnostic connections.">
+<link rel="canonical" href="https://famousmaslina.github.io/EXSpark/olympus-c720uz-usb-monitor.html">
+<meta property="og:url" content="https://famousmaslina.github.io/EXSpark/olympus-c720uz-usb-monitor.html">
+<meta property="og:image" content="https://famousmaslina.github.io/EXSpark/assets/gaste.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Olympus C-720UZ USB Monitor","description":"Set up the Windows USB monitor for the C-720 Ultra Zoom, check capture progress and troubleshoot diagnostic connections.","inLanguage":"en","url":"https://famousmaslina.github.io/EXSpark/olympus-c720uz-usb-monitor.html","image":"https://famousmaslina.github.io/EXSpark/assets/gaste.jpg"}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="brand.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body data-page="usb">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span></a>
+    <div class="search">
+      <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6"/></svg></span>
+      <input type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+      <kbd>/</kbd><div id="results" hidden></div>
+    </div>
+    <a class="git" href="downloads.html">Downloads ↓</a>
+    <label class="theme-picker" title="Colour theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg>
+      <select id="theme" aria-label="Colour theme">
+        <option value="device">Device</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </div>
+</header>
+<div class="hero">
+  <small>EXSpark-modified Olympus C-720UZ · RAW edited in Lightroom</small>
+  <div class="wrap">
+    <a href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span> <b>Wiki</b></a>
+    <div>Custom firmware for classic digital cameras</div>
+  </div>
+</div>
+<nav><div class="wrap">
+  <a href="index.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9"/></svg>Home</a>
+  <a href="supported-cameras.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2-4h6l2 4h5v13H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Cameras</a>
+  <a href="firmware.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>Firmware</a>
+  <a href="guides.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Guides</a>
+  <a class="active" href="tools.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6l-5 5-3-3 5-5a7 7 0 0 0-9 9l-7 7 3 3 7-7a7 7 0 0 0 9-9Z"/></svg>Tools</a>
+  <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
+</div></nav>
+<div class="wrap columns">
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="tools.html">Tools</a></div><h1>C-720UZ USB monitor</h1><details class="contents"><summary>On this page</summary><a href="#first-connection">First connection</a><a href="#watch-a-shot-or-button-press">Watch a shot or button press</a><a href="#optional-developer-captures">Optional developer captures</a><a href="#troubleshooting">Troubleshooting</a></details><p><strong>Firmware V2.0 · Windows x64 · 64-bit Python 3.12 or later · standard library</strong></p>
+<p>Use the camera normally while the computer samples its status. The receiver can show the RAW phase, EXSGUI state and physical Flash contacts. It can also save a rolling trace for development. It has no remote shutter, menu commands, file browser or live video.</p>
+<blockquote>
+<p><strong>Warning</strong>
+Only connect a camera you own to a trusted computer. Firmware V2.0 allows a connected host to read camera RAM, including private pictures and settings. Do not share captures or put the tool in a cloud-synced folder. Use a SmartMedia reader to transfer photos.</p>
+</blockquote>
+<h2 id="first-connection">First connection</h2>
+<ol>
+<li>Check that the <strong>C-720 Ultra Zoom</strong> is running EXSpark V2.0 for BOOT 1.000 and USER 1.030. The embedded V2.0 label is correct. The stock 1.030 display by itself does not identify EXSpark.</li>
+<li>Extract the complete tools ZIP to a writable folder on a fixed PC drive. Leave <code>monitor.py</code> and <code>camera_usb.py</code> together. Check <code>python --version</code>. No driver replacement or pip packages are needed.</li>
+<li>Start the camera normally with reliable power. Connect its USB cable. Close any other program using the camera. Windows may show a removable drive with no readable medium. <strong>Cancel any format or initialise prompt.</strong></li>
+<li>Identify the drive letter Windows assigned to the <strong>camera</strong>, for example by checking Disk Management before and after connecting. If you cannot identify a letter, stop. Do not select the SmartMedia reader or another drive.</li>
+<li>Open PowerShell in the extracted folder. Substitute that letter for <code>X:</code> in every command. Windows may require an administrator terminal for the storage pass-through handle.</li>
+</ol>
+<pre><code class="language-powershell">python -B monitor.py probe --volume X:
+</code></pre>
+<p>A successful probe reports <code>C720UZ</code>, <code>V2.0</code> and checksum <code>CBD748EA</code>. It checks the Windows disk identity, Olympus inquiry, firmware marker and memory geometry. It does not read back the installed firmware image. The USB manager can answer before the Core menu has been opened.</p>
+<h2 id="watch-a-shot-or-button-press">Watch a shot or button press</h2>
+<pre><code class="language-powershell">python -B monitor.py status --volume X: --count 30
+python -B monitor.py buttons --volume X: --count 100 --interval 0.1
+</code></pre>
+<ul>
+<li><strong>status</strong> shows RAW arming, phase, writer counters, the live workspace state, Core readiness and menu position. Open EXSGUI with a one-second hold of rear Flash with the head down, unless remapped. <code>core_ready</code> can be false before the first successful load. The tab and row indices start at zero. They are null while the menu is closed.</li>
+<li><strong>buttons</strong> reports the rear button separately from the pop-up head. For example, <code>flash_button=down</code> with <code>flash_head=down</code> means the button was pressed with the flash closed. Use the actual camera controls. A short tap can fall between samples.</li>
+<li>Both commands print one JSON record per sample without saving RAM pages. The default is 30 samples spaced at least 0.25 seconds apart. <code>--count</code> accepts 1 through 1,000. Timings are approximate. INFO and the following page are separate reads.</li>
+</ul>
+<p>Press <strong>Ctrl+C</strong> to stop. Wait for the process to exit and for camera card activity to finish before disconnecting. A return to live view can precede the end of a RAW write.</p>
+<h2 id="optional-developer-captures">Optional developer captures</h2>
+<pre><code class="language-powershell">python -B monitor.py watch --volume X: --sweeps 2
+python -B monitor.py dump --volume X:
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Output per sweep</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>watch</td>
+<td>1 MiB</td>
+<td>Compare the live workspace between samples in a continuous reservation. One sweep by default, up to 24.</td>
+</tr>
+<tr>
+<td>dump</td>
+<td>16 MiB</td>
+<td>One sweep of all 2,048 SDRAM pages.</td>
+</tr>
+</tbody>
+</table>
+<p>Captures go into a new UTC-stamped folder under <code>private</code> beside the script. Keep at least 128 MiB of free space beyond the requested data. <code>trace.jsonl</code> records status, timing, SHA-256 values and coverage. Complete files end in <code>.bin</code>. Keep interrupted <code>.partial</code> files separate. A comparison requires two observations of the same page in the same live interval. A zero warning count cannot prove exclusive ownership or safe reuse.</p>
+<p>A sweep is a sequence of reads. Data can change within a page or between pages. One early Diag1 sweep took 106.1 seconds. Elapsed time varies with the camera, host and polling. No speed or responsiveness guarantee applies.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wrong camera, revision or INFO response</td>
+<td>Check the selected letter and firmware. A card reader, stock firmware, V0.1 or another USER revision will fail the check.</td>
+</tr>
+<tr>
+<td>Access denied</td>
+<td>Close competing programs and use an elevated PowerShell window if Windows requires it.</td>
+</tr>
+<tr>
+<td>Short transfer, timeout or disconnect</td>
+<td>Stop, allow camera writes to finish, check power and cable, then probe again. Do not concatenate partial captures.</td>
+</tr>
+<tr>
+<td>Windows offers to format a disk</td>
+<td>Cancel. The camera retains its card and normal USB storage browsing is unavailable.</td>
+</tr>
+</tbody>
+</table>
+<p>The tool uses Windows storage pass-through with both handle access flags. Camera requests are limited to data-in inquiry, EXSpark identity and fixed-size diagnostic reads. The receiver temporarily suspends Windows media-change notifications on the identified device and releases that request on exit. It makes no permanent registry changes.</p>
+<p>Earlier camera sessions demonstrated USB reads while navigating and shooting. The V2.0 client passed offline tests with simulated responses. Physical USB verification of this packaged client is pending. Run <code>python -B -m unittest -v test_monitor</code> for offline checks without connecting a camera.</p>
+<p><a href="downloads.html">Download the Windows USB tools</a></p></main>
+  <aside>
+    <section>
+      <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
+      <div class="news">
+        <time>30 Dec 2026</time>
+        <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
+        <p>Viewfinder support and new display controls.</p>
+        <time>30 Dec 2026</time>
+        <a href="rawspark.html">RAWSpark V0.5</a>
+        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
+        <time>25 Dec 2026</time>
+        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
+        <p>Confirmed on a C-720UZ Bayer DNG.</p>
+      </div>
+      <a class="more" href="downloads.html">Downloads and checksums →</a>
+    </section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+  </aside>
+</div>
+<dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<dialog id="download-warning" aria-labelledby="download-title" aria-describedby="firmware-risk warranty">
+  <h2 id="download-title">Firmware safety notice</h2>
+  <div id="selected-file"></div>
+  <p id="firmware-risk">EXSpark installs custom firmware. <strong>An unsuitable power supply, a power interruption or a mismatch with the camera model or original firmware version can brick the camera</strong>, leaving it permanently unusable.</p>
+  <p><strong>Every EXSpark firmware release was tested on a physical camera before publication.</strong> Installation still requires a compatible camera, the correct firmware version and a stable power source.</p>
+  <p id="warranty">EXSpark is provided as is, without any warranty, express or implied. <strong>EXSpark is not responsible for any damage or data loss resulting from installation or use.</strong></p>
+  <label><input id="understand" type="checkbox" autocomplete="off"> I understand</label>
+  <div class="actions">
+    <button type="button" id="cancel-download" autofocus>Cancel</button>
+    <button type="button" id="confirm-download" disabled>Download ↓</button>
+  </div>
+</dialog>
+<noscript><p class="wrap">Enable JavaScript to review the firmware warning and download files.</p></noscript>
+<footer class="wrap">EXSpark Wiki &nbsp; · &nbsp; <a href="supported-cameras.html">Supported Cameras</a> &nbsp; · &nbsp; <a href="downloads.html">Downloads and checksums</a></footer>
+</body>
+</html>

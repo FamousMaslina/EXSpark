@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>
+try {
+  const savedTheme=localStorage.getItem('wiki-theme')
+  if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme
+} catch {}
+</script>
+<title>Olympus C-2 / D-230 RAW Hack &amp; Manual Exposure | EXSpark Wiki</title>
+<meta name="description" content="Unlock RAW on the Olympus C-2 (D-230) with EXSpark custom firmware. Compare manual exposure, ISO 1600, manual focus and film recipes with stock settings.">
+<meta property="og:site_name" content="EXSpark Wiki">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Olympus C-2 / D-230 RAW Hack &amp; Manual Exposure">
+<meta property="og:description" content="Unlock RAW on the Olympus C-2 (D-230) with EXSpark custom firmware. Compare manual exposure, ISO 1600, manual focus and film recipes with stock settings.">
+<link rel="canonical" href="https://famousmaslina.github.io/EXSpark/olympus-c2-d230-raw.html">
+<meta property="og:url" content="https://famousmaslina.github.io/EXSpark/olympus-c2-d230-raw.html">
+<meta property="og:image" content="https://famousmaslina.github.io/EXSpark/assets/c2.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Olympus C-2 / D-230 RAW Hack & Manual Exposure","description":"Unlock RAW on the Olympus C-2 (D-230) with EXSpark custom firmware. Compare manual exposure, ISO 1600, manual focus and film recipes with stock settings.","inLanguage":"en","headline":"Olympus C-2 / D-230 RAW Hack & Manual Exposure","url":"https://famousmaslina.github.io/EXSpark/olympus-c2-d230-raw.html","image":"https://famousmaslina.github.io/EXSpark/assets/c2.jpg"}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="brand.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body data-page="c2">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span></a>
+    <div class="search">
+      <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6"/></svg></span>
+      <input type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+      <kbd>/</kbd><div id="results" hidden></div>
+    </div>
+    <a class="git" href="downloads.html">Downloads ↓</a>
+    <label class="theme-picker" title="Colour theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg>
+      <select id="theme" aria-label="Colour theme">
+        <option value="device">Device</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </div>
+</header>
+<div class="hero">
+  <small>EXSpark-modified Olympus C-720UZ · RAW edited in Lightroom</small>
+  <div class="wrap">
+    <a href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span> <b>Wiki</b></a>
+    <div>Custom firmware for classic digital cameras</div>
+  </div>
+</div>
+<nav><div class="wrap">
+  <a href="index.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9"/></svg>Home</a>
+  <a class="active" href="supported-cameras.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2-4h6l2 4h5v13H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Cameras</a>
+  <a href="firmware.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>Firmware</a>
+  <a href="guides.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Guides</a>
+  <a href="tools.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6l-5 5-3-3 5-5a7 7 0 0 0-9 9l-7 7 3 3 7-7a7 7 0 0 0 9-9Z"/></svg>Tools</a>
+  <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
+</div></nav>
+<div class="wrap columns">
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="supported-cameras.html">Supported Cameras</a></div><h1>Olympus C-2 / D-230</h1>
+ <div class="highlights">
+  <div><h2 id="photography-highlights">Photography highlights</h2>
+  <ul><li><strong>RAW + JPEG</strong> — Keep the Olympus rendering and develop the same shot from the sensor data.</li><li><strong>Manual exposure</strong> — Freeze motion with shutter priority or set both shutter speed and aperture in M.</li><li><strong>Focus and colour</strong> — Adjust focus by hand, set white balance from paper or try a film recipe.</li></ul></div>
+  <div class="art"><img src="assets/c2.jpg" alt="Olympus C-2 / D-230"></div>
+ </div>
+ <h2 id="stock-c-2-d-230-vs-exspark">Stock C-2 / D-230 vs. EXSpark</h2>
+ <table class="comparison">
+  <thead><tr><th scope="col">Feature</th><th scope="col">Stock camera</th><th scope="col">With EXSpark</th></tr></thead>
+  <tbody><tr><th scope="row">Capture</th><td>JPEG</td><td>JPEG with optional 10-bit CMYG RAW in four reusable slots</td></tr><tr><th scope="row">Exposure</th><td>Program auto</td><td>Auto, aperture priority, shutter priority and manual with a live EV meter in M</td></tr><tr><th scope="row">ISO</th><td>Auto, 100–400</td><td>Auto or fixed steps from 100 to 1600</td></tr><tr><th scope="row">Shutter</th><td>Automatic, 2 s to 1/800 s</td><td>4 s to 1/1000 s with extended speeds enabled. Both endpoints tested on a C-2.</td></tr><tr><th scope="row">Aperture</th><td>Automatic</td><td>f/2.8, f/5.6 or f/9.1 in A and M</td></tr><tr><th scope="row">Focus</th><td>Olympus autofocus</td><td>Manual focus in A, S and M, three AF modes and an estimated AF area overlay</td></tr><tr><th scope="row">White balance</th><td>Auto and lighting presets</td><td>White paper reference, red and blue gain controls and two colour axes with ±9 steps</td></tr><tr><th scope="row">JPEG rendering</th><td>Stock processing</td><td>Experimental film recipes</td></tr><tr><th scope="row">Review</th><td>JPEG playback</td><td>RAW histogram in playback</td></tr></tbody>
+ </table>
+ <p class="note">Burst, Movie recording and playback, Panorama, 2 in 1, shooting digital zoom and DPOF writing are disabled.</p>
+ <h2 id="how-to-unlock-raw-on-the-c-2-d-230">How to unlock RAW on the C-2 / D-230</h2>
+ <p>The Olympus C-2 / D-230 firmware hack saves each RAW capture to one of four slots on the shooting card.</p>
+ <p>Check the original firmware before installing EXSpark V3.3. Follow the guide for this model and use the matching Core on SmartMedia.</p>
+ <p><strong>Global SR973 v973u-75</strong> · Core V1.4.1 or V1.5 · <a href="install-olympus-c2-d230.html">Installation guide</a></p>
+ <p>Open the marked launcher photo in playback and press OK/MENU. Press DISPLAY to close.</p><p>Enable RAW in Features and check the next slot before shooting. Wait for saving to finish. Back up all four slots and their matching JPEGs before clearing the slots.</p>
+ <div class="links"><a href="downloads.html">Downloads and checksums</a><a href="raw-to-dng.html">RAW to DNG</a></div>
+ <details class="contents"><summary>On this page</summary><a href="#photography-highlights">Photography highlights</a><a href="#stock-c-2-d-230-vs-exspark">Stock C-2 / D-230 vs. EXSpark</a><a href="#how-to-unlock-raw-on-the-c-2-d-230">How to unlock RAW on the C-2 / D-230</a><a href="#iso-500-to-1600-on-the-c-2">ISO 500 to 1600 on the C-2</a><a href="#high-iso-on-the-c-2">High ISO on the C-2</a><a href="#exposure-controls-and-limits">Exposure controls and limits</a><a href="#one-exposure-two-interpretations">One exposure, two interpretations</a><a href="#film-simulation-experimental">Film simulation · Experimental</a><a href="#manual-focus-and-autofocus">Manual focus and autofocus</a><a href="#custom-white-balance">Custom white balance</a><a href="#lua-scripting-c-2">Lua scripting · C-2</a><a href="#other-changes-and-limitations">Other changes and limitations</a></details>
+ <h2 id="iso-500-to-1600-on-the-c-2">ISO 500 to 1600 on the C-2</h2>
+<p><img loading="lazy" decoding="async" width="1200" height="600" src="assets/iso-inspection.png" alt="Six C-2 photographs of the same room. The wall and cabinet brighten as ISO increases." /></p>
+<p><em>Olympus CAMEDIA C-2 · 1/50 s · f/2.8 · Flash off. Left to right, the top row shows ISO <strong>500, 640, 800</strong> and the bottom row shows ISO <strong>1000, 1250, 1600</strong>.</em></p>
+<p>Look at the wall above the TV and the dark wood of the cabinet. Both get brighter at every step. At ISO 1600, more colour noise appears in the shadows and the bright window loses detail.</p>
+<p><img loading="lazy" decoding="async" width="1320" height="640" src="assets/iso-detail.png" alt="Full-resolution C-2 crops at ISO 500 through 1600" /></p>
+<h2 id="high-iso-on-the-c-2">High ISO on the C-2</h2>
+<ol>
+<li>Open the marked launcher photo in playback and press <strong>OK/MENU</strong>.</li>
+<li>In EXSGUI, choose <strong>Features → High ISO</strong> and press <strong>OK</strong> to turn it on. Press <strong>DISPLAY</strong> to close the menu.</li>
+<li>Return to live view. Press <strong>Down</strong> to open the EXSpark ISO picker, scroll past <strong>400</strong> and press <strong>OK</strong> to confirm.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Features → High ISO</th>
+<th style="text-align:center">Manual ISO picker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="460" height="240" src="assets/high-enabled.png" alt="High ISO enabled in EXSGUI" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="460" height="240" src="assets/picker-1600.png" alt="EXSpark manual ISO picker with 1600 selected" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Emulated menu screens.</em> High ISO starts off. Enabling it also turns on ISO Mapping. Turning it off while a high value is selected returns ISO to Auto. The Auto range stays at 100–400.</p>
+<h2 id="exposure-controls-and-limits">Exposure controls and limits</h2>
+<p>Press <strong>Up</strong> in live view to cycle exposure modes. Press <strong>Down</strong> to select ISO and <strong>OK</strong> to confirm.</p>
+<p>Enable <strong>Experimental Shutter Speeds</strong> to extend the 33 standard settings with 2.5 s, 3.2 s, 4 s and 1/1000 s. At ISO 100 and f/2.8, the C-2 produced progressively brighter photos at 2 s, 2.5 s, 3.2 s and 4 s. The 1/1000 s setting also worked in a separate camera test. EXIF may still show 1/800 s when you select 1/1000 s. The actual exposure time has not been independently measured.</p>
+<p><strong>Movie recording and playback are disabled.</strong> Back up existing movies and use a computer for playback.</p>
+<h2 id="one-exposure-two-interpretations">One exposure, two interpretations</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Original Olympus JPEG</th>
+<th style="text-align:center">EXSpark RAW developed in Lightroom</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1600" height="1200" src="assets/P1010012.JPG" alt="Olympus JPEG of two cameras and an instax box" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1600" height="1200" src="assets/RAW0003-lightroom.jpg" alt="The same exposure developed in Lightroom" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Earlier C-2 sample from a single shutter press.</em> With RAW enabled, keep the matching JPEG and <code>.BIN</code>. <strong>Back up all four slots before reuse.</strong> Flush RAW Slots releases completed files for new shots.</p>
+<h2 id="film-simulation-experimental">Film simulation · Experimental</h2>
+<p>Select <strong>FILM → CHROME 64</strong> and press <strong>OK</strong>. Wait for <strong>SAVED</strong>. Choose <strong>FILM OFF</strong> to restore the WB tab’s settings and normal JPEG processing.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Film selection</th>
+<th style="text-align:center">White Paper prompt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="460" height="240" src="assets/c2-film.png" alt="Chrome 64 selected in a simulated FILM menu" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="460" height="240" src="assets/c2-set-wb.png" alt="Live White Paper prompt in emulation" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Emulated screens. Chrome 64 is included. The second recipe shown is a test example.</em></p>
+<p>Chrome 64 adjusts the original Olympus JPEG processing through white balance, sharpness and contrast settings. A physical C-2 comparison showed a warmer image. The shutter speed changed between frames, so that comparison cannot isolate contrast. Recipes can differ substantially from their intended look. Shoot RAW+JPEG to keep the sensor data.</p>
+<h2 id="manual-focus-and-autofocus">Manual focus and autofocus</h2>
+<p>Enable <strong>AF → Manual Focus</strong>, select <strong>MF</strong> in A, S or M and half-press to move the lens. The tested camera covered <strong>MF100–116</strong> in normal focus and <strong>MF108–140</strong> in Macro. The ranges overlap. The camera recorded detail at about <strong>7.7 cm</strong> at MF140, though the weave looked sharper at 9.8 cm.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">About 7.7 cm · 1/20 s</th>
+<th style="text-align:center">About 9.8 cm · 1/15 s</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1600" height="1200" src="assets/MF140-7.7cm.JPG" alt="MF140 at 7.7 cm, showing the woven ribbon" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1600" height="1200" src="assets/MF140-9.8cm.JPG" alt="MF140 at 9.8 cm, showing sharper ribbon threads" /></td>
+</tr>
+</tbody>
+</table>
+<p>Stock AF is the default. Combined and Primary use experimental focus scoring. The optional green outline estimates the central check area after a successful half-press. It cannot identify the exact subject.</p>
+<h2 id="custom-white-balance">Custom white balance</h2>
+<p>Adjust red and blue gains relative to green, or shift amber–blue and green–magenta by up to nine steps each way. To measure a neutral reference, switch FILM off, enable <strong>WB → White Paper</strong>, return to live view, fill the centre with evenly lit white paper and press <strong>OK</strong> at <strong>SET WB</strong>. Return to playback and wait for <strong>SAVED</strong>.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Olympus Auto WB</th>
+<th style="text-align:center">EXSpark Custom WB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1600" height="1200" src="assets/auto-wb.JPG" alt="Warm indoor wall before white balance adjustment" /></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1600" height="1200" src="assets/white-paper.JPG" alt="Nearly neutral wall after a white paper reading" /></td>
+</tr>
+</tbody>
+</table>
+<p><em>Physical C-2 comparison using Core V1.2-RC2-B2. Both photographs used 1/50 s, f/2.8 and ISO 400.</em></p>
+<h2 id="lua-scripting-c-2">Lua scripting · C-2</h2>
+<p>Add a battery reading or a live counter to the camera display. This example counts preview intervals in the middle slot on the right.</p>
+<pre><code class="language-lua">-- Count eligible preview intervals in a right-side slot.
+local ok = exsapi.osd_claim(&quot;S3&quot;)
+local n = 0
+while ok do
+  exsapi.osd_text(1, 25, n)
+  n = (n + 1) % 1000
+  exsapi.delay(12)
+end
+</code></pre>
+<p><a href="olympus-c2-lua-scripting.html">Prepare the matching LUA and LBC files</a>, copy them to <code>SCRIPTS</code> and enable <strong>Lua Scripting</strong>. Select a script with <strong>OK</strong>. Press <strong>OK</strong> again to stop it. <a href="olympus-c2-lua-scripting.html">Battery example</a></p>
+<h2 id="other-changes-and-limitations">Other changes and limitations</h2>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Stock camera</th>
+<th>EXSpark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lua scripts and EXSAPI overlays</td>
+<td>—</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Still playback and playback magnification</td>
+<td>✅</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Burst, Movie, Panorama and 2 in 1</td>
+<td>✅</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Shooting digital zoom and DPOF writing</td>
+<td>✅</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+</main>
+  <aside>
+    <section>
+      <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
+      <div class="news">
+        <time>30 Dec 2026</time>
+        <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
+        <p>Viewfinder support and new display controls.</p>
+        <time>30 Dec 2026</time>
+        <a href="rawspark.html">RAWSpark V0.5</a>
+        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
+        <time>25 Dec 2026</time>
+        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
+        <p>Confirmed on a C-720UZ Bayer DNG.</p>
+      </div>
+      <a class="more" href="downloads.html">Downloads and checksums →</a>
+    </section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+  </aside>
+</div>
+<dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<dialog id="download-warning" aria-labelledby="download-title" aria-describedby="firmware-risk warranty">
+  <h2 id="download-title">Firmware safety notice</h2>
+  <div id="selected-file"></div>
+  <p id="firmware-risk">EXSpark installs custom firmware. <strong>An unsuitable power supply, a power interruption or a mismatch with the camera model or original firmware version can brick the camera</strong>, leaving it permanently unusable.</p>
+  <p><strong>Every EXSpark firmware release was tested on a physical camera before publication.</strong> Installation still requires a compatible camera, the correct firmware version and a stable power source.</p>
+  <p id="warranty">EXSpark is provided as is, without any warranty, express or implied. <strong>EXSpark is not responsible for any damage or data loss resulting from installation or use.</strong></p>
+  <label><input id="understand" type="checkbox" autocomplete="off"> I understand</label>
+  <div class="actions">
+    <button type="button" id="cancel-download" autofocus>Cancel</button>
+    <button type="button" id="confirm-download" disabled>Download ↓</button>
+  </div>
+</dialog>
+<noscript><p class="wrap">Enable JavaScript to review the firmware warning and download files.</p></noscript>
+<footer class="wrap">EXSpark Wiki &nbsp; · &nbsp; <a href="supported-cameras.html">Supported Cameras</a> &nbsp; · &nbsp; <a href="downloads.html">Downloads and checksums</a></footer>
+</body>
+</html>

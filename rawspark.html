@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>
+try {
+  const savedTheme=localStorage.getItem('wiki-theme')
+  if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme
+} catch {}
+</script>
+<title>RAWSpark RAW to DNG Converter for Windows | EXSpark Wiki</title>
+<meta name="description" content="Convert EXSpark RAW files to DNG with RAWSpark. Compare Bayer and CMYG output, editor support, batch processing and command-line options.">
+<meta property="og:site_name" content="EXSpark Wiki">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RAWSpark RAW to DNG Converter for Windows">
+<meta property="og:description" content="Convert EXSpark RAW files to DNG with RAWSpark. Compare Bayer and CMYG output, editor support, batch processing and command-line options.">
+<link rel="canonical" href="https://famousmaslina.github.io/EXSpark/rawspark.html">
+<meta property="og:url" content="https://famousmaslina.github.io/EXSpark/rawspark.html">
+<meta property="og:image" content="https://famousmaslina.github.io/EXSpark/assets/gaste.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"RAWSpark RAW to DNG Converter for Windows","description":"Convert EXSpark RAW files to DNG with RAWSpark. Compare Bayer and CMYG output, editor support, batch processing and command-line options.","inLanguage":"en","url":"https://famousmaslina.github.io/EXSpark/rawspark.html","image":"https://famousmaslina.github.io/EXSpark/assets/gaste.jpg"}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="brand.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body data-page="rawspark">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span></a>
+    <div class="search">
+      <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6"/></svg></span>
+      <input type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+      <kbd>/</kbd><div id="results" hidden></div>
+    </div>
+    <a class="git" href="downloads.html">Downloads ↓</a>
+    <label class="theme-picker" title="Colour theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg>
+      <select id="theme" aria-label="Colour theme">
+        <option value="device">Device</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </div>
+</header>
+<div class="hero">
+  <small>EXSpark-modified Olympus C-720UZ · RAW edited in Lightroom</small>
+  <div class="wrap">
+    <a href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span> <b>Wiki</b></a>
+    <div>Custom firmware for classic digital cameras</div>
+  </div>
+</div>
+<nav><div class="wrap">
+  <a href="index.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9"/></svg>Home</a>
+  <a href="supported-cameras.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2-4h6l2 4h5v13H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Cameras</a>
+  <a href="firmware.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>Firmware</a>
+  <a href="guides.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Guides</a>
+  <a class="active" href="tools.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6l-5 5-3-3 5-5a7 7 0 0 0-9 9l-7 7 3 3 7-7a7 7 0 0 0 9-9Z"/></svg>Tools</a>
+  <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
+</div></nav>
+<div class="wrap columns">
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="tools.html">Tools</a></div><h1>RAWSpark</h1><details class="contents"><summary>On this page</summary><a href="#convert-several-photographs">Convert several photographs</a><a href="#konica-minolta-dimage-z2">Konica Minolta DiMAGE Z2</a><a href="#olympus-c-720-ultra-zoom">Olympus C-720 Ultra Zoom</a><a href="#olympus-c-2-d-230">Olympus C-2 / D-230</a><a href="#working-with-raw-slots">Working with RAW slots</a><a href="#choose-a-c-2-output">Choose a C-2 output</a><a href="#one-exposure-three-color-renderings">One exposure, three color renderings</a><a href="#command-line">Command line</a><a href="#capture-support">Capture support</a><a href="#editor-compatibility">Editor compatibility</a><a href="#research-credit-for-v0-2">Research credit for V0.2+</a></details><p><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/RAWSpark/releases/download/V0.5-b0018/RAWSpark-V0.5-b0018.zip" aria-haspopup="dialog" aria-controls="download-warning">Download RAWSpark V0.5 Build 0018 for Windows x64 ↓</button></p><table>
+<thead>
+<tr>
+<th>Camera</th>
+<th>Input</th>
+<th>Default output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2</a></td>
+<td>EXS-Z2 5,869,568-byte <code>.RAW</code></td>
+<td>One native Bayer DNG with available EXIF</td>
+</tr>
+<tr>
+<td><a href="olympus-c720uz-raw.html">C-720 Ultra Zoom</a></td>
+<td>EXSpark 2,016 × 1,500 <code>.RAW</code></td>
+<td>One native Bayer DNG</td>
+</tr>
+<tr>
+<td><a href="olympus-c2-d230-raw.html">C-2 / D-230</a></td>
+<td>Completed EXR1 <code>.BIN</code></td>
+<td>Natural Color and Grayscale DNGs</td>
+</tr>
+</tbody>
+</table>
+<h2 id="convert-several-photographs">Convert several photographs</h2>
+<ol>
+<li>Copy your files to a PC. Extract the Windows ZIP and keep <code>_internal</code> beside <code>RAWSpark.exe</code> and <code>rs.exe</code>.</li>
+<li>Click <strong>Add files</strong>. Use Ctrl or Shift to select several <code>.BIN</code> and <code>.RAW</code> files together. Add more folders by repeating the selection. Remove unwanted rows or clear the queue.</li>
+<li>Choose a C-2 output mode if needed. Z2 and C-720UZ files always use native Bayer. Enable <strong>Embed the original</strong> for lossless extraction later.</li>
+<li>Choose a destination or leave it blank to save beside each input. Click <strong>Convert all</strong>. The app processes one file at a time. Select a row for the full result.</li>
+</ol>
+<p>A bad or blank slot does not stop the rest of the batch. Existing files are never replaced. If two folders contain the same slot name, leave the destination blank or use different output folders. Closing during conversion finishes the current file before exiting.</p>
+<h2 id="konica-minolta-dimage-z2">Konica Minolta DiMAGE Z2</h2>
+<p>In EXS-Z2 V1.0 B3, enable <strong>FEATURES → RAW EXIF</strong> before shooting. Convert the <code>.RAW</code> directly. No matching JPEG is required. The DNG has standard ISO, exposure time, f-number, exposure program and exposure mode fields. These work independently of <strong>Embed the original</strong>. The RAW does not supply a capture date, focal length or measured white balance. RAWSpark leaves missing exposure tags unset on older captures and when RAW EXIF is off.</p>
+<p>The file retains all 2,288 × 1,710 sensor samples with a suggested 2,272 × 1,704 crop. White balance and color are provisional. A damaged metadata block can prevent conversion. Keep the original file. The EXIF checksum only covers the metadata.</p>
+<pre><code class="language-powershell">.\rs.exe PICT0001.RAW PICT0002.RAW -o Converted
+</code></pre>
+<h2 id="olympus-c-720-ultra-zoom">Olympus C-720 Ultra Zoom</h2>
+<p>A completed <code>.RAW</code> file such as <code>P1010024.RAW</code> becomes <code>P1010024.dng</code>. Use <strong>Extract original</strong> to recover an embedded file. Keep a separate backup.</p>
+<p><strong>✅ Lightroom AI Denoise</strong> worked on a native Bayer DNG converted from a C-720UZ capture. Convert the <code>.RAW</code> in RAWSpark, then open the resulting <code>.dng</code> in Lightroom and select <strong>Denoise</strong>. No extra Bayer copy is needed.</p>
+<p>The DNG stores the full 2,016 × 1,500 sensor mosaic with a suggested 1,984 × 1,488 crop. Colour, white balance, RGGB order, black level and crop are provisional. Adjust white balance in your editor. The original sensor plane is independent of the preview and rendering estimates.</p>
+<p>A headerless file cannot identify its camera or verify a checksum. Only use the EXSpark C-720UZ layout, including Firmware V0.1 and V0.2. RAWSpark checks the exact length, ten-bit alignment and capture probes. A valid layout cannot rule out every damaged file. Embedded originals include all source bytes, so leave embedding off when sharing files if you want to keep those bytes private.</p>
+<h2 id="olympus-c-2-d-230">Olympus C-2 / D-230</h2>
+<p>Core V1.3 and older EXR1 captures use the same decoder. The producer ID is metadata. RAWSpark checks the actual layout and both checksums before decoding. It does not apply the camera’s custom WB or FILM settings to a DNG. Keep the matching JPEG for the in-camera look and metadata.</p>
+<blockquote>
+<p><strong>Warning</strong>
+Back up the BIN files and matching JPEGs before flushing or reusing slots. Check each file before clearing its slot.</p>
+<p><strong>Avoid opening Native CMYG in darktable 5.6.2.</strong> Its command-line exporter crashed on a native test file. Choose a linear mode for darktable or RawTherapee. Native CMYG is experimental and off by default.</p>
+</blockquote>
+<h2 id="working-with-raw-slots">Working with RAW slots</h2>
+<p>The camera saves the original samples in both standard and Histogram modes. A sequence may skip an interrupted slot. For example, the first usable capture may be RAW0002.BIN. Select completed EXR1 slots together.</p>
+<p>For files from early test builds, RAWSpark preserves the samples stored in each file. If you have original and edited versions, retain both. The EXR1 header has no film flag.</p>
+<h2 id="choose-a-c-2-output">Choose a C-2 output</h2>
+<table>
+<thead>
+<tr>
+<th>Windows app</th>
+<th>CLI mode</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Both (default)</td>
+<td><code>both</code></td>
+<td>Grayscale and Natural Color</td>
+</tr>
+<tr>
+<td>Natural Color</td>
+<td><code>color</code></td>
+<td>Linear RGB with limited automatic white balance, saved as <code>-color.dng</code></td>
+</tr>
+<tr>
+<td>Olympus Color</td>
+<td><code>calibrated</code></td>
+<td>Linear RGB with an experimental JPEG-derived C-2 profile, saved as <code>-calibrated.dng</code></td>
+</tr>
+<tr>
+<td>Grayscale</td>
+<td><code>grayscale</code></td>
+<td>A single linear channel combining all four filters</td>
+</tr>
+<tr>
+<td>Native CMYG</td>
+<td><code>cmyg</code></td>
+<td>The measured ten-bit mosaic in 16-bit words, saved as <code>-cmyg.dng</code></td>
+</tr>
+<tr>
+<td>All four DNGs</td>
+<td><code>all</code></td>
+<td>The three linear outputs and the experimental native mosaic</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Embed the complete original BIN</strong> stores the header, row tails and sensor data losslessly in each file. Use <strong>Extract original</strong> on the original RAWSpark DNG to recover a verified copy. Keep the original BIN separately, since other applications can drop the embedded file on re-export. Leave embedding off when sharing a DNG if you want to keep the BIN private.</p>
+<p><strong>Bayer copies</strong> sample a reconstructed linear image on an RGGB grid. The C-2 uses CMYG. The copies are experimental, including for AI Denoise, and are unavailable in native-only mode.</p>
+<h2 id="one-exposure-three-color-renderings">One exposure, three color renderings</h2>
+<p>An Olympus C-2 photographed a FinePix, Fujifilm instax mini film and a PowerShot A620 at ISO 400, 1/25 s and f/2.8 with flash off. The first image is the camera JPEG. The other three are full-size previews generated by Adobe DNG Converter 19.0 from the same Core V0.10 capture, <code>RAW0003.BIN</code>.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Olympus JPEG</th>
+<th style="text-align:center">Natural Color</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1600" height="1200" src="assets/P1010012.JPG" alt="Olympus JPEG of two cameras and an instax mini box"></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1600" height="1200" src="assets/RAW0003-color-adobe.jpg" alt="Natural Color with automatic white balance"></td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Olympus Color</strong></td>
+<td style="text-align:center"><strong>Native CMYG in Adobe DNG Converter</strong></td>
+</tr>
+<tr>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1600" height="1200" src="assets/RAW0003-calibrated-adobe.jpg" alt="Linear RGB using the new C-2 profile"></td>
+<td style="text-align:center"><img loading="lazy" decoding="async" width="1600" height="1200" src="assets/RAW0003-cmyg-adobe.jpg" alt="Adobe rendering of the four-color sensor mosaic"></td>
+</tr>
+</tbody>
+</table>
+<p>Look at the white film box and silver camera bodies. Natural Color reduces the warm cast. Olympus Color keeps more of the camera JPEG's warmth. With Native CMYG the editor reconstructs color from the sensor mosaic, so results vary by reader.</p>
+<p>Try the linear DNGs at full resolution. <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/RAWSpark/releases/download/V0.2-b0006/RAW0003-color.dng" aria-haspopup="dialog" aria-controls="download-warning">Natural Color</button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/RAWSpark/releases/download/V0.2-b0006/RAW0003-calibrated.dng" aria-haspopup="dialog" aria-controls="download-warning">Olympus Color</button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/RAWSpark/releases/download/V0.2-b0006/RAW0003-grayscale.dng" aria-haspopup="dialog" aria-controls="download-warning">Grayscale</button></p>
+<h2 id="command-line">Command line</h2>
+<p>Pass multiple input paths to <code>rs.exe</code>. Mixed batches apply mode and Bayer-copy options to C-2 inputs only. For a C-720UZ-only batch, omit those options. A failed input is listed on stderr and the command returns a nonzero exit code after trying the remaining files.</p>
+<pre><code class="language-powershell">.\rs.exe RAW0001.BIN RAW0002.BIN P1010024.RAW -o Converted --embed-original
+.\rs.exe Converted\RAW0001-color.dng Converted\P1010024.dng --extract-original -o Recovered
+</code></pre>
+<p>C-720UZ examples</p>
+<pre><code class="language-powershell">.\rs.exe P1010024.RAW --embed-original -o Native
+.\rs.exe Native\P1010024.dng --extract-original -o Recovered
+</code></pre>
+<p>C-2 examples</p>
+<pre><code class="language-powershell">.\rs.exe RAW0003.BIN --mode both --output Linear
+.\rs.exe RAW0003.BIN -m cmyg --embed-original -o Native
+.\rs.exe RAW0003.BIN -m calibrated -o Olympus
+.\rs.exe RAW0003.BIN -m all --bayer-copy -o Compare
+.\rs.exe Native\RAW0003-cmyg.dng --extract-original -o Recovered
+.\rs.exe --version
+</code></pre>
+<p>Omit <code>--output</code> to save beside the source. Existing files are never replaced. Repeated slot names need separate folders or renamed local copies. Neither front end needs the camera JPEG to convert.</p>
+<h2 id="capture-support">Capture support</h2>
+<p>The following C-2 producer IDs are examples from the regression set. Other IDs are accepted with the same validated EXR1 layout.</p>
+<table>
+<thead>
+<tr>
+<th>EXSpark Core</th>
+<th>Body CRC</th>
+<th>Validation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>V1.3</strong></td>
+<td><code>891C8100</code></td>
+<td>Two emulated V3.2 captures</td>
+</tr>
+<tr>
+<td><strong>V1.2-RC2-B3</strong></td>
+<td><code>C06DF66E</code></td>
+<td>Two emulated saves with Firmware V3.2-RC2</td>
+</tr>
+<tr>
+<td><strong>V1.2-RC1</strong></td>
+<td><code>26CBEA16</code></td>
+<td>Standard and Histogram saves from the emulated RC1 Core</td>
+</tr>
+<tr>
+<td>V1.1 (Build 3)</td>
+<td><code>56989334</code></td>
+<td>Standard and Histogram captures tested in emulation</td>
+</tr>
+<tr>
+<td>V1.1 Build 2 (test)</td>
+<td><code>1824A57D</code></td>
+<td>Standard EXR1 saved after skipping an interrupted slot in emulation</td>
+</tr>
+<tr>
+<td>V1.1 (first test)</td>
+<td><code>416C70A4</code></td>
+<td>Standard and paired original and film-edited EXR1 files from the emulated Core</td>
+</tr>
+<tr>
+<td>V1.0.1</td>
+<td><code>DDFE7DA8</code></td>
+<td>One archived camera file and one synthetic capture from the emulated Core</td>
+</tr>
+<tr>
+<td>V1.0</td>
+<td><code>3D4569EF</code></td>
+<td>Two captures from a physical C-2, 1/25 s and 1/60 s at f/2.8</td>
+</tr>
+<tr>
+<td>V0.11</td>
+<td><code>656C5BC7</code></td>
+<td>Four synthetic files, including one written by the emulated Core</td>
+</tr>
+<tr>
+<td>V0.10</td>
+<td><code>A2369616</code></td>
+<td>Four C-2 captures</td>
+</tr>
+<tr>
+<td>V0.8</td>
+<td><code>6DDA2F53</code></td>
+<td>One C-2 capture</td>
+</tr>
+</tbody>
+</table>
+<p>For the C-2, RAWSpark checks the file size, EXR1 header, field layout, reserved words and both checksums. Blank EXB1 slots, flushed EXF1 slots and incomplete captures are rejected. The DNG carries shutter time and aperture when present, including f/9.0 for aperture code 90. EXR1 omits ISO and capture time. Keep the matching JPEG for those details.</p>
+<h2 id="editor-compatibility">Editor compatibility</h2>
+<p><strong>C-2 / D-230.</strong> Lightroom Classic 12.3 Library opened all four outputs from one C-2 photo converted with the V0.2 experimental build at 1600 × 1200. Develop, export and AI Denoise remain unverified for those C-2 files. Adobe DNG Converter 19.0 preserved the raw values of all four release examples. RawTherapee 5.13 exported native files with a green cast and a different crop. RawTherapee and darktable both exported Olympus Color successfully in the experimental tests.</p>
+<p>Natural Color and Grayscale retain the V0.1.2 processing. The experimental profile uses a fixed white estimate and can look too warm. The field order and suggested crop remain provisional.</p>
+<h2 id="research-credit-for-v0-2">Research credit for V0.2+</h2>
+<p>Special thanks to the Nikon Coolpix E2500 research site. Its two-field RAW documentation and the raw2nef and raw2dng sources helped RAWSpark describe the four-color mosaic in DNG and compare legacy color matrices with Olympus JPEGs. The C-2 profile uses measurements from the Olympus C-2.</p>
+</main>
+  <aside>
+    <section>
+      <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
+      <div class="news">
+        <time>30 Dec 2026</time>
+        <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
+        <p>Viewfinder support and new display controls.</p>
+        <time>30 Dec 2026</time>
+        <a href="rawspark.html">RAWSpark V0.5</a>
+        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
+        <time>25 Dec 2026</time>
+        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
+        <p>Confirmed on a C-720UZ Bayer DNG.</p>
+      </div>
+      <a class="more" href="downloads.html">Downloads and checksums →</a>
+    </section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+  </aside>
+</div>
+<dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<dialog id="download-warning" aria-labelledby="download-title" aria-describedby="firmware-risk warranty">
+  <h2 id="download-title">Firmware safety notice</h2>
+  <div id="selected-file"></div>
+  <p id="firmware-risk">EXSpark installs custom firmware. <strong>An unsuitable power supply, a power interruption or a mismatch with the camera model or original firmware version can brick the camera</strong>, leaving it permanently unusable.</p>
+  <p><strong>Every EXSpark firmware release was tested on a physical camera before publication.</strong> Installation still requires a compatible camera, the correct firmware version and a stable power source.</p>
+  <p id="warranty">EXSpark is provided as is, without any warranty, express or implied. <strong>EXSpark is not responsible for any damage or data loss resulting from installation or use.</strong></p>
+  <label><input id="understand" type="checkbox" autocomplete="off"> I understand</label>
+  <div class="actions">
+    <button type="button" id="cancel-download" autofocus>Cancel</button>
+    <button type="button" id="confirm-download" disabled>Download ↓</button>
+  </div>
+</dialog>
+<noscript><p class="wrap">Enable JavaScript to review the firmware warning and download files.</p></noscript>
+<footer class="wrap">EXSpark Wiki &nbsp; · &nbsp; <a href="supported-cameras.html">Supported Cameras</a> &nbsp; · &nbsp; <a href="downloads.html">Downloads and checksums</a></footer>
+</body>
+</html>
