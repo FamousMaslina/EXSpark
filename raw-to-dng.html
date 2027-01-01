@@ -62,27 +62,27 @@ try {
 <div class="wrap columns">
   <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="guides.html">Guides</a></div><h1>RAW to DNG</h1><details class="contents"><summary>On this page</summary><a href="#save-the-original">Save the original</a><a href="#convert-on-windows">Convert on Windows</a></details>
  <h2 id="save-the-original">Save the original</h2><ul><li><b>C-2</b> uses four preallocated slots. Copy completed RAW0001.BIN through RAW0004.BIN and their matching JPEGs before reusing a slot. Blank slots contain no photograph.</li>
- <li><b>C-720UZ</b> saves a headerless RAW file. Keep the matching JPEG for exposure information.</li>
+ <li><b>C-720UZ</b> saves exposure data by default from V2.1. Use RAWSpark V0.6.1 or later. Keep the JPEG for older or untagged files.</li>
  <li><b>DiMAGE Z2</b> can include exposure information in the RAW. Enable Features → RAW EXIF before the shot.</li></ul>
- <h2 id="convert-on-windows">Convert on Windows</h2><ol><li><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/RAWSpark/releases/download/V0.5-b0018/RAWSpark-V0.5-b0018.zip" aria-haspopup="dialog" aria-controls="download-warning">Download RAWSpark V0.5 Build 0018 for Windows x64 ↓</button> and extract the ZIP.</li><li>Open RAWSpark, choose <b>Add files</b> and select the copied BIN or RAW captures. You can mix cameras in one batch.</li><li>For the C-2, start with Natural Color and Grayscale. Both Bayer cameras produce a native Bayer DNG.</li><li>Select <b>Convert all</b> and check the results in your editor. Keep the originals and verify white balance before applying edits across a batch.</li></ol>
+ <h2 id="convert-on-windows">Convert on Windows</h2><ol><li><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/RAWSpark/releases/download/V0.6.1-b0021/RAWSpark-V0.6.1-b0021.zip" aria-haspopup="dialog" aria-controls="download-warning">Download RAWSpark V0.6.1 Build 0021 for Windows x64 ↓</button> and extract the ZIP.</li><li>Open RAWSpark, choose <b>Add files</b> and select the copied BIN or RAW captures. You can mix cameras in one batch.</li><li>For the C-2, start with Natural Color and Grayscale. Both Bayer cameras produce a native Bayer DNG.</li><li>Select <b>Convert all</b> and check the results in your editor. Keep the originals and verify white balance before applying edits across a batch.</li></ol>
  <p>See <a href="rawspark.html">RAWSpark</a> for slot reuse, output options, command-line examples and editor compatibility.</p></main>
   <aside>
     <section>
       <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
       <div class="news">
+        <time>1 Jan 2027</time>
+        <a href="olympus-c720uz-raw.html">C-720UZ firmware V2.1</a>
+        <p>ISO 80, Auto ISO limits and RAW EXIF.</p>
+        <time>1 Jan 2027</time>
+        <a href="rawspark.html">RAWSpark V0.6.1</a>
+        <p>C-720UZ RAW EXIF and ISO 64 highlight correction.</p>
         <time>30 Dec 2026</time>
         <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
         <p>Viewfinder support and new display controls.</p>
-        <time>30 Dec 2026</time>
-        <a href="rawspark.html">RAWSpark V0.5</a>
-        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
-        <time>25 Dec 2026</time>
-        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
-        <p>Confirmed on a C-720UZ Bayer DNG.</p>
       </div>
       <a class="more" href="downloads.html">Downloads and checksums →</a>
     </section>
-    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.1</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
   </aside>
 </div>
 <dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>

@@ -75,7 +75,7 @@ try {
  <h2 id="how-to-unlock-raw-on-the-dimage-z2">How to unlock RAW on the DiMAGE Z2</h2>
  <p>The DiMAGE Z2 firmware hack unlocks 12-bit Bayer RAW capture on SD. Each RAW needs about 5.6 MiB, plus space for a JPEG if you save both.</p>
  <p>Check the original firmware before installing EXSpark V1.1. Follow the guide for this model and use the matching Core on SD.</p>
- <p><strong>SX745 1.02</strong> · Core V1.5 · <a href="install-konica-minolta-dimage-z2.html">Installation guide</a></p>
+ <p><strong>SX745 1.02</strong> · Core V1.5 or V1.5.1 · <a href="install-konica-minolta-dimage-z2.html">Installation guide</a></p>
  <p>Tap OK in still live view on the LCD or in the viewfinder. Check the Status tab for the installed firmware and Core.</p><p>In Features → Save As, select RAW or RAW+JPG. Turn on RAW EXIF before shooting to keep exposure settings in the RAW file.</p>
  <div class="links"><a href="downloads.html">Downloads and checksums</a><a href="raw-to-dng.html">RAW to DNG</a></div>
  <details class="contents"><summary>On this page</summary><a href="#photography-highlights">Photography highlights</a><a href="#stock-dimage-z2-vs-exspark">Stock DiMAGE Z2 vs. EXSpark</a><a href="#how-to-unlock-raw-on-the-dimage-z2">How to unlock RAW on the DiMAGE Z2</a><a href="#iso-800-before-and-after-editing">ISO 800 before and after editing</a><a href="#exsgui-on-the-dimage-z2">EXSGUI on the DiMAGE Z2</a><a href="#live-view-on-the-z2">Live view on the Z2</a><a href="#what-the-z2-af-labels-mean">What the Z2 AF labels mean</a><a href="#raw-and-jpeg-on-the-z2">RAW and JPEG on the Z2</a><a href="#iso-800-on-the-z2">ISO 800 on the Z2</a><a href="#manual-exposure-on-the-z2">Manual exposure on the Z2</a><a href="#lightroom-settings-for-the-dimage-z2">Lightroom settings for the DiMAGE Z2</a><a href="#other-changes-and-limitations">Other changes and limitations</a></details>
@@ -146,7 +146,7 @@ try {
 </tbody>
 </table>
 <h2 id="live-view-on-the-z2">Live view on the Z2</h2>
-<p><strong>V1.1 brings EXSGUI, Quick ISO and the live meter to the viewfinder.</strong> With the Flash button assigned to ISO, you can frame a shot in the EVF, change sensitivity and watch the meter respond without switching to the rear LCD. The fix and the new display controls have been tested on a DiMAGE Z2. V1.1 uses the same <strong>Core V1.5</strong> and keeps your saved settings.</p>
+<p><strong>V1.1 brings EXSGUI, Quick ISO and the live meter to the viewfinder.</strong> With the Flash button assigned to ISO, you can frame a shot in the EVF, change sensitivity and watch the meter respond without switching to the rear LCD. The fix and the new display controls have been tested on a DiMAGE Z2. Both V1.0 and V1.1 support Core V1.5 and V1.5.1. The Z2 menu is unchanged, so Status shows V1.5 with either file. The firmware applies the Auto ISO limits selected in Image.</p>
 <p>Press <strong>OK</strong>, then <strong>Right</strong> twice to reach <strong>Display</strong>. Each readout has its own switch. The manual meter and ISO display default to on. AF and battery level default to off.</p>
 <table>
 <thead>
@@ -217,7 +217,7 @@ try {
 <p><strong>Why can the lens move back and forth even after HYB?</strong> The distance estimate gives the lens a starting point. The camera can still widen its search. Lens movement alone can’t tell you which sensor was used.</p>
 <h2 id="raw-and-jpeg-on-the-z2">RAW and JPEG on the Z2</h2>
 <p>In <strong>Features → Save As</strong>, select <strong>RAW</strong> to save only the sensor data, or <strong>RAW+JPG</strong> to keep the camera’s JPEG too. Both files share a number, such as <code>PICT0001.RAW</code> and <code>PICT0001.JPG</code>. Each RAW uses about <strong>5.6 MiB</strong> of card space. Allow additional room for the JPEG.</p>
-<p>Enable <strong>Features → RAW EXIF</strong> before shooting to record ISO, shutter speed, aperture and exposure mode. <a href="rawspark.html">RAWSpark V0.5</a> writes these values into the DNG’s standard EXIF fields, even when you shoot RAW alone. The DNG retains all 2,288 × 1,710 sensor samples with a suggested 2,272 × 1,704 crop.</p>
+<p>Enable <strong>Features → RAW EXIF</strong> before shooting to record ISO, shutter speed, aperture and exposure mode. <a href="rawspark.html">RAWSpark V0.6.1</a> writes these values into the DNG’s standard EXIF fields, even when you shoot RAW alone. The DNG retains all 2,288 × 1,710 sensor samples with a suggested 2,272 × 1,704 crop.</p>
 <h2 id="iso-800-on-the-z2">ISO 800 on the Z2</h2>
 <p>Set <strong>Features → Flash Key → ISO</strong> to open the Image tab with the Flash button. You can also select <strong>Sensitivity</strong> in the camera’s <strong>Key func.</strong> menu. For automatic sensitivity, enable <strong>Ext Auto</strong> and choose <strong>Min Auto</strong> and <strong>Max Auto</strong>. For example, try <strong>100–400</strong> in daylight and raise the ceiling to <strong>800</strong> indoors.</p>
 <table>
@@ -342,19 +342,19 @@ try {
     <section>
       <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
       <div class="news">
+        <time>1 Jan 2027</time>
+        <a href="olympus-c720uz-raw.html">C-720UZ firmware V2.1</a>
+        <p>ISO 80, Auto ISO limits and RAW EXIF.</p>
+        <time>1 Jan 2027</time>
+        <a href="rawspark.html">RAWSpark V0.6.1</a>
+        <p>C-720UZ RAW EXIF and ISO 64 highlight correction.</p>
         <time>30 Dec 2026</time>
         <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
         <p>Viewfinder support and new display controls.</p>
-        <time>30 Dec 2026</time>
-        <a href="rawspark.html">RAWSpark V0.5</a>
-        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
-        <time>25 Dec 2026</time>
-        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
-        <p>Confirmed on a C-720UZ Bayer DNG.</p>
       </div>
       <a class="more" href="downloads.html">Downloads and checksums →</a>
     </section>
-    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.1</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
   </aside>
 </div>
 <dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>

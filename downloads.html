@@ -60,11 +60,11 @@ try {
   <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
 </div></nav>
 <div class="wrap columns">
-  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="firmware.html">Firmware</a></div><h1>Downloads and checksums</h1><details class="contents"><summary>On this page</summary><a href="#c-2-d-230-v3-3">C-2 / D-230 V3.3</a><a href="#c-720uz-v2-0">C-720UZ V2.0</a><a href="#dimage-z2-v1-1">DiMAGE Z2 V1.1</a><a href="rawspark.html">RAWSpark</a></details>
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="firmware.html">Firmware</a></div><h1>Downloads and checksums</h1><details class="contents"><summary>On this page</summary><a href="#c-2-d-230-v3-3">C-2 / D-230 V3.3</a><a href="#c-720uz-v2-1">C-720UZ V2.1</a><a href="#dimage-z2-v1-1">DiMAGE Z2 V1.1</a><a href="rawspark.html">RAWSpark</a></details>
  <p>Each model has its own installation guide. The three firmware files are incompatible with one another.</p>
  <p class="note"><strong>Installing custom firmware can brick the camera.</strong> Each download requires acknowledgement of the firmware safety notice.</p>
  <details><summary>How to verify a download</summary><p>In PowerShell, open the download folder and run the command below with your filename. Compare all 64 characters with the SHA-256 value. If they differ, stop and download the file again.</p><pre>Get-FileHash -Algorithm SHA256 .\CORE.BIN</pre></details>
- <h2 id="c-2-d-230-v3-3">C-2 / D-230 V3.3</h2><p><strong>Global SR973 v973u-75</strong> · Core V1.4.1 or V1.5 · <a href="install-olympus-c2-d230.html">Installation guide</a></p><table>
+ <h2 id="c-2-d-230-v3-3">C-2 / D-230 V3.3</h2><p><strong>Global SR973 v973u-75</strong> · Core V1.4.1, V1.5 or V1.5.1 · <a href="install-olympus-c2-d230.html">Installation guide</a></p><p>We recommend <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning">Core V1.5.1</button> in place of the older Core in this card package. Keep your existing settings.</p><table>
 <thead>
 <tr>
 <th>Download</th>
@@ -86,7 +86,7 @@ try {
 </tr>
 </tbody>
 </table>
-<h2 id="c-720uz-v2-0">C-720UZ V2.0</h2><p><strong>BOOT 1.000 / USER 1.030</strong> · Core V1.4, V1.4.1 or V1.5 · <a href="install-olympus-c720uz.html">Installation guide</a></p><table>
+<span id="c-720uz-v2-0"></span><h2 id="c-720uz-v2-1">C-720UZ V2.1</h2><p><strong>BOOT 1.000 / USER 1.030</strong> · Core V1.4 or V1.4.1 (V2.0 menu) · V1.5 or V1.5.1 (full menu) · <a href="install-olympus-c720uz.html">Installation guide</a></p><table>
 <thead>
 <tr>
 <th>Download</th>
@@ -94,33 +94,12 @@ try {
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning">CORE.BIN</button></td>
-<td><code>3d3ab6bbef2dc72171b7d405a19e0a0393cf66c97024d9bc0ae2775885c48028</code></td>
-</tr>
-<tr>
-<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/E0031030.bin" aria-haspopup="dialog" aria-controls="download-warning">E0031030.bin</button></td>
-<td><code>d1ea10ecef9408347adc6e75cf29aa0ab425693362edf7bd9de4ddcad69165c5</code></td>
-</tr>
-<tr>
-<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/EXSpark-C720UZ-USB-V2.0.zip" aria-haspopup="dialog" aria-controls="download-warning">EXSpark-C720UZ-USB-V2.0.zip</button></td>
-<td><code>7d6e159b472440b40c70e03044c526a4742431d9988f6148f3a109062d341f89</code></td>
-</tr>
-<tr>
-<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/EXSpark-C720UZ-V2.0-ISO1800-showcase.zip" aria-haspopup="dialog" aria-controls="download-warning">EXSpark-C720UZ-V2.0-ISO1800-showcase.zip</button></td>
-<td><code>035464eb1cb5f153e7aeab59d534627347f17900ebb79df1833681abb9745ca5</code></td>
-</tr>
-<tr>
-<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/EXSpark-Core-V1.4.zip" aria-haspopup="dialog" aria-controls="download-warning">EXSpark-Core-V1.4.zip</button></td>
-<td><code>751f5daa83b4f5871ffec8eb78014cf1fe4195a12016282f3c0ccb31b8c1a221</code></td>
-</tr>
-<tr>
-<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/P1010010.JPG" aria-haspopup="dialog" aria-controls="download-warning">P1010010.JPG</button></td>
-<td><code>85a0d6c30bea8ef0161cce379e423587436153a2c5cd85b2a440c91e935a8967</code></td>
-</tr>
+<tr><td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/EXSpark-C720UZ-V2.1-Core-V1.5.1.zip" aria-haspopup="dialog" aria-controls="download-warning">EXSpark-C720UZ-V2.1-Core-V1.5.1.zip</button></td><td><code>557d086b02722a45e5261106df4e5f5baa9f4313030377519c65a72a7f6cacd5</code></td></tr>
+<tr><td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning">CORE.BIN</button></td><td><code>e8ea9530ce34a0fc85eb93aa4a2fcf068c5d9203033904a4022a4b94b68778fb</code></td></tr>
+<tr><td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/E0031030.bin" aria-haspopup="dialog" aria-controls="download-warning">E0031030.bin</button></td><td><code>8b43190dc05bd17f6ef1091d0895527531a7dd9041666a9ea4532d92331b1bfe</code></td></tr>
 </tbody>
 </table>
-<h2 id="dimage-z2-v1-1">DiMAGE Z2 V1.1</h2><p><strong>SX745 1.02</strong> · Core V1.5 · <a href="install-konica-minolta-dimage-z2.html">Installation guide</a></p><table>
+<h2 id="dimage-z2-v1-1">DiMAGE Z2 V1.1</h2><p><strong>SX745 1.02</strong> · Core V1.5 or V1.5.1 · <a href="install-konica-minolta-dimage-z2.html">Installation guide</a></p><p>We recommend <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning">Core V1.5.1</button> in place of the older Core in this card package. Keep your existing settings.</p><table>
 <thead>
 <tr>
 <th>Download</th>
@@ -142,25 +121,24 @@ try {
 </tr>
 </tbody>
 </table>
-
- <h2 id="rawspark">RAWSpark</h2><p><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/RAWSpark/releases/download/V0.5-b0018/RAWSpark-V0.5-b0018.zip" aria-haspopup="dialog" aria-controls="download-warning">Download RAWSpark V0.5 Build 0018 for Windows x64 ↓</button></p><p>SHA-256 <code>1d96a9a11ecb29d04c8e279abbe688c5e39632cbb3969ff0f4443cf6fd95772b</code></p></main>
+ <h2 id="rawspark">RAWSpark</h2><p><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/RAWSpark/releases/download/V0.6.1-b0021/RAWSpark-V0.6.1-b0021.zip" aria-haspopup="dialog" aria-controls="download-warning">Download RAWSpark V0.6.1 Build 0021 for Windows x64 ↓</button></p><p>SHA-256 <code>590ac48eb2103b3caae36f504e9bdc3f68a77dcaf29a54de5ae870f2567ba27e</code></p></main>
   <aside>
     <section>
       <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
       <div class="news">
+        <time>1 Jan 2027</time>
+        <a href="olympus-c720uz-raw.html">C-720UZ firmware V2.1</a>
+        <p>ISO 80, Auto ISO limits and RAW EXIF.</p>
+        <time>1 Jan 2027</time>
+        <a href="rawspark.html">RAWSpark V0.6.1</a>
+        <p>C-720UZ RAW EXIF and ISO 64 highlight correction.</p>
         <time>30 Dec 2026</time>
         <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
         <p>Viewfinder support and new display controls.</p>
-        <time>30 Dec 2026</time>
-        <a href="rawspark.html">RAWSpark V0.5</a>
-        <p>Convert DiMAGE Z2 RAW files to native Bayer DNG.</p>
-        <time>25 Dec 2026</time>
-        <a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a>
-        <p>Confirmed on a C-720UZ Bayer DNG.</p>
       </div>
       <a class="more" href="downloads.html">Downloads and checksums →</a>
     </section>
-    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.1</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
   </aside>
 </div>
 <dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
