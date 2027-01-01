@@ -1,0 +1,19 @@
+{
+  "firmware_sha256": "8b43190dc05bd17f6ef1091d0895527531a7dd9041666a9ea4532d92331b1bfe",
+  "core_sha256": "e8ea9530ce34a0fc85eb93aa4a2fcf068c5d9203033904a4022a4b94b68778fb",
+  "version": "V2.1",
+  "core": "V1.5.1",
+  "target": "C720UZ S0031000 / E0031030",
+  "files": {
+    "README.md": "7e60d97f0121695c7353f20c08457c8d305df33178f960f8dde9dc53661c5106",
+    "optional-defaults/C7200.CFG": "75e92c7483cbeb4bae77edbaecce4f06a6bc2e155586ababb3246567a088995a",
+    "optional-defaults/C7201.CFG": "55bd53f9035d6e423c7fcb7d9f49b361f3c6b4de78cf83c728bfa0d02fe0d774",
+    "pc-client/README.md": "307362282c064e8996c940dfa7a8490ec3fab3eef51240e8a67027dd674c2df4",
+    "pc-client/iso-example.json": "07c6b3476a249f43fb5548fb2638566f91c27b12532de5116f320d7403812e82",
+    "pc-client/pc.py": "777b2ad8532746a0e5025b429fc291cc1a2a4e6aff66a0ab3d69d17032ab9132",
+    "pc-client/spti.py": "b4de58d1aec742ed0bc4c3849898cb1b5b12f0fd266d888e272bb1fe7c28e5ab",
+    "pc-client/wb-example.json": "a221e30e792181a17984876a741d7f7fdfb77ba0cbee292090b04551bc6a6306",
+    "shooting-32MB/EXSPARK/CORE/CORE.BIN": "e8ea9530ce34a0fc85eb93aa4a2fcf068c5d9203033904a4022a4b94b68778fb",
+    "update-8MB/DCOLYMP/E0031030.bin": "8b43190dc05bd17f6ef1091d0895527531a7dd9041666a9ea4532d92331b1bfe"
+  }
+}

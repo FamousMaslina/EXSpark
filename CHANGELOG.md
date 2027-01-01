@@ -1,5 +1,10 @@
 # Changelog
 
+## [Olympus C-720 Ultra Zoom V2.1 and Core V1.5.1](versions/c720uz-v2.1/RELEASE-NOTES.md) · 1 January 2027
+
+- Added ISO 80, Auto ISO limits, RAW exposure metadata, Flash shortcuts and Windows USB preview and control.
+- Verified Core V1.5.1 on all three supported camera models.
+
 ## [Konica Minolta DiMAGE Z2 V1.1 and Core V1.5](versions/z2-v1.1/README.md) · 30 December 2026
 
 - Restored EXSGUI, Quick ISO and live meter updates in the electronic viewfinder.
