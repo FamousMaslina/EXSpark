@@ -1,0 +1,376 @@
+{
+  "firmware_sha256": "763652c756e02d7a0dab74a53363f4f257abd27c20f2079ad7331e3017e997d8",
+  "core_sha256": "314a5a7234be4b5c06dee655643fef37838d2cd8f472929464d1d21dee402dc7",
+  "version": "V3.0",
+  "core": "V1.6",
+  "target": "C720UZ S0031000 / E0031030",
+  "hal": "V1.3",
+  "user_checksum": "70B83444",
+  "exslua3": {
+    "source": 65536,
+    "extended": 262144,
+    "offset_bits": 32,
+    "essential_data": 3072,
+    "optional_bytes_granted": 0,
+    "services": {
+      "hal": [
+        1,
+        0
+      ],
+      "model": [
+        2,
+        0
+      ],
+      "caps": [
+        3,
+        0
+      ],
+      "ram": [
+        4,
+        0
+      ],
+      "ticks": [
+        5,
+        0
+      ],
+      "live_view": [
+        6,
+        0
+      ],
+      "dial": [
+        7,
+        0
+      ],
+      "zoom": [
+        8,
+        0
+      ],
+      "position": [
+        9,
+        0
+      ],
+      "focus_result": [
+        10,
+        0
+      ],
+      "shots": [
+        11,
+        0
+      ],
+      "shoot": [
+        12,
+        0
+      ],
+      "iso": [
+        13,
+        0
+      ],
+      "raw": [
+        14,
+        0
+      ],
+      "jpeg": [
+        15,
+        0
+      ],
+      "wb": [
+        16,
+        0
+      ],
+      "auto_iso": [
+        17,
+        0
+      ],
+      "auto_min": [
+        18,
+        0
+      ],
+      "auto_max": [
+        19,
+        0
+      ],
+      "exif": [
+        20,
+        0
+      ],
+      "af_tune": [
+        21,
+        0
+      ],
+      "af_retry": [
+        22,
+        0
+      ],
+      "af_label": [
+        23,
+        0
+      ],
+      "bulb": [
+        24,
+        0
+      ],
+      "manual": [
+        25,
+        0
+      ],
+      "coarse": [
+        26,
+        0
+      ],
+      "magnify": [
+        27,
+        0
+      ],
+      "peaking": [
+        28,
+        0
+      ],
+      "color": [
+        29,
+        0
+      ],
+      "area": [
+        30,
+        0
+      ],
+      "density": [
+        31,
+        0
+      ],
+      "theme": [
+        32,
+        0
+      ],
+      "stop_rows": [
+        33,
+        0
+      ],
+      "recall": [
+        34,
+        0
+      ],
+      "flash_tap": [
+        35,
+        0
+      ],
+      "flash_double": [
+        36,
+        0
+      ],
+      "flash_hold": [
+        37,
+        0
+      ],
+      "pc_link": [
+        38,
+        0
+      ],
+      "native_iso": [
+        39,
+        0
+      ],
+      "native_wb": [
+        40,
+        0
+      ],
+      "focus_low": [
+        41,
+        0
+      ],
+      "focus_high": [
+        42,
+        0
+      ],
+      "focus_active": [
+        43,
+        0
+      ],
+      "focus_saved": [
+        44,
+        0
+      ],
+      "sleep": [
+        45,
+        1
+      ],
+      "set_iso": [
+        46,
+        1
+      ],
+      "set_raw": [
+        47,
+        1
+      ],
+      "set_jpeg": [
+        48,
+        1
+      ],
+      "set_wb": [
+        49,
+        1
+      ],
+      "set_auto_iso": [
+        50,
+        1
+      ],
+      "set_auto_min": [
+        51,
+        1
+      ],
+      "set_auto_max": [
+        52,
+        1
+      ],
+      "set_exif": [
+        53,
+        1
+      ],
+      "set_af_tune": [
+        54,
+        1
+      ],
+      "set_af_retry": [
+        55,
+        1
+      ],
+      "set_af_label": [
+        56,
+        1
+      ],
+      "set_bulb": [
+        57,
+        1
+      ],
+      "set_manual": [
+        58,
+        1
+      ],
+      "set_coarse": [
+        59,
+        1
+      ],
+      "set_magnify": [
+        60,
+        1
+      ],
+      "set_peaking": [
+        61,
+        1
+      ],
+      "set_color": [
+        62,
+        1
+      ],
+      "set_area": [
+        63,
+        1
+      ],
+      "set_density": [
+        64,
+        1
+      ],
+      "set_theme": [
+        65,
+        1
+      ],
+      "set_stop_rows": [
+        66,
+        1
+      ],
+      "set_recall": [
+        67,
+        1
+      ],
+      "set_flash_tap": [
+        68,
+        1
+      ],
+      "set_flash_double": [
+        69,
+        1
+      ],
+      "set_flash_hold": [
+        70,
+        1
+      ],
+      "focus_move": [
+        71,
+        1
+      ],
+      "focus_enable": [
+        72,
+        1
+      ],
+      "focus_store": [
+        73,
+        1
+      ],
+      "wb_lock": [
+        74,
+        1
+      ],
+      "print": [
+        75,
+        1
+      ],
+      "workspace": [
+        76,
+        0
+      ],
+      "generation": [
+        77,
+        0
+      ],
+      "cache": [
+        78,
+        0
+      ],
+      "scratch_read": [
+        79,
+        1
+      ],
+      "scratch_write": [
+        80,
+        2
+      ],
+      "wb_sample": [
+        81,
+        1
+      ]
+    },
+    "script_count": 16,
+    "directory": "SCRIPTS",
+    "extension": "XL3",
+    "portability": [
+      "ST20 firmware",
+      "SPARC test HAL",
+      "ARM test HAL"
+    ]
+  },
+  "camera_tests": [
+    "TEST",
+    "INTERVAL",
+    "BRACKET (P and M)"
+  ],
+  "files": {
+    "BUTTONS.md": "cfd202612151922276293e85b30033e37705c31e048702e8a71349f035c1e9cd",
+    "EXSLUA3.md": "71651fcdd8a2304f129e950f265f6c5fac520d36740cee2462fb460cdf59461d",
+    "README.md": "f1d3cf170507b9fdc106f565400e4ca724e7dc14bf94470cc300a1b8b1d8ac8d",
+    "examples/BRACKET.LUA": "399285505ff698186bfc727c0957dfca0d55f03f0abba9ee9aec01eb8634f81b",
+    "examples/INTERVAL.LUA": "bc6122fc93a79cd1effce64944d68b74e8fa947d150d8152461acb3bc4a943e1",
+    "examples/TEST.LUA": "465705e693bcb14d3d51458c7d317171623ac5ab87f3780d3c8b96418885c42f",
+    "exslua3.py": "9803a9a09b9e31256988e42874b6fd765567bdbcded95fb297049f1a94e2f2f5",
+    "optional-defaults/C7200.CFG": "75e92c7483cbeb4bae77edbaecce4f06a6bc2e155586ababb3246567a088995a",
+    "optional-defaults/C7201.CFG": "55bd53f9035d6e423c7fcb7d9f49b361f3c6b4de78cf83c728bfa0d02fe0d774",
+    "pc-client/README.md": "8beb5395b8ddd4bedbf5378da588e29c93922dbd51cc20309075cf743df63c55",
+    "pc-client/iso-example.json": "07c6b3476a249f43fb5548fb2638566f91c27b12532de5116f320d7403812e82",
+    "pc-client/pc.py": "257813269c538117b708ea67fd8820ab009a828c57228179d472b6bf07343e1b",
+    "pc-client/spti.py": "b4de58d1aec742ed0bc4c3849898cb1b5b12f0fd266d888e272bb1fe7c28e5ab",
+    "pc-client/wb-example.json": "a221e30e792181a17984876a741d7f7fdfb77ba0cbee292090b04551bc6a6306",
+    "shooting-32MB/EXSPARK/CORE/CORE.BIN": "314a5a7234be4b5c06dee655643fef37838d2cd8f472929464d1d21dee402dc7",
+    "shooting-32MB/SCRIPTS/BRACKET.XL3": "9de32a2ff06404b2eca9da55d823cd9f75acd00ef7e0b245750ced141e8ae161",
+    "shooting-32MB/SCRIPTS/INTERVAL.XL3": "55a6cdf187492f73ad31d66fc1548855ed4a4cd9d6a583c898f6ac5aeaa33afa",
+    "shooting-32MB/SCRIPTS/TEST.XL3": "7b1f51de6afe203480a6a0fca1120dbcf937ea2e06f1594437793483cc28d193",
+    "update-8MB/DCOLYMP/E0031030.bin": "763652c756e02d7a0dab74a53363f4f257abd27c20f2079ad7331e3017e997d8"
+  }
+}

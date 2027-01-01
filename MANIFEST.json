@@ -13,8 +13,8 @@
       "sha256": "7da08ccebcb8ce66ca42fb2d530906a9900bcf33111038740e233c2d622bd593"
     },
     "CHANGELOG.md": {
-      "bytes": 12070,
-      "sha256": "d9bd40bed094e7fab92b63113d77c290ab9b97e597683e3a0f70736441691b84"
+      "bytes": 12494,
+      "sha256": "92ac393fcb8dc5a231ba684d6751d16bfc7ecac80d465be2ee0b074ca18251f6"
     },
     "CONTRIBUTING.md": {
       "bytes": 884,
@@ -41,8 +41,8 @@
       "sha256": "6a3525d1b373a4fb84bee6e5fb217964168a6ba0746a90a5632300d2db125ddf"
     },
     "README.md": {
-      "bytes": 49199,
-      "sha256": "f0119bba0f637ba2cea689c64fe45b5a1a1d1dfe3b7c8add73be1869e5d946b9"
+      "bytes": 53370,
+      "sha256": "5248793759389bf8628011a09d86ccc8d3fd34c1c7b28977278757777f586ad0"
     },
     "assets/exspark-wordmark.png": {
       "bytes": 433646,
@@ -7403,52 +7403,357 @@
     "versions/c720uz-v2.1/shooting-32MB/EXSPARK/CORE/CORE.BIN": {
       "bytes": 63196,
       "sha256": "e8ea9530ce34a0fc85eb93aa4a2fcf068c5d9203033904a4022a4b94b68778fb"
+    },
+    "versions/c720uz-v3.0/BUTTONS.md": {
+      "bytes": 10420,
+      "sha256": "cfd202612151922276293e85b30033e37705c31e048702e8a71349f035c1e9cd"
+    },
+    "versions/c720uz-v3.0/EXSLUA3.md": {
+      "bytes": 9921,
+      "sha256": "71651fcdd8a2304f129e950f265f6c5fac520d36740cee2462fb460cdf59461d"
+    },
+    "versions/c720uz-v3.0/README.md": {
+      "bytes": 4034,
+      "sha256": "f1d3cf170507b9fdc106f565400e4ca724e7dc14bf94470cc300a1b8b1d8ac8d"
+    },
+    "versions/c720uz-v3.0/RELEASE-NOTES.md": {
+      "bytes": 3360,
+      "sha256": "62726e45042c140d93df6c595bf9aea81553a50afcf598a7bc94e515ac560277"
+    },
+    "versions/c720uz-v3.0/examples/BRACKET.LUA": {
+      "bytes": 283,
+      "sha256": "399285505ff698186bfc727c0957dfca0d55f03f0abba9ee9aec01eb8634f81b"
+    },
+    "versions/c720uz-v3.0/examples/INTERVAL.LUA": {
+      "bytes": 295,
+      "sha256": "bc6122fc93a79cd1effce64944d68b74e8fa947d150d8152461acb3bc4a943e1"
+    },
+    "versions/c720uz-v3.0/examples/TEST.LUA": {
+      "bytes": 115,
+      "sha256": "465705e693bcb14d3d51458c7d317171623ac5ab87f3780d3c8b96418885c42f"
+    },
+    "versions/c720uz-v3.0/exslua3.py": {
+      "bytes": 20894,
+      "sha256": "9803a9a09b9e31256988e42874b6fd765567bdbcded95fb297049f1a94e2f2f5"
+    },
+    "versions/c720uz-v3.0/optional-defaults/C7200.CFG": {
+      "bytes": 512,
+      "sha256": "75e92c7483cbeb4bae77edbaecce4f06a6bc2e155586ababb3246567a088995a"
+    },
+    "versions/c720uz-v3.0/optional-defaults/C7201.CFG": {
+      "bytes": 512,
+      "sha256": "55bd53f9035d6e423c7fcb7d9f49b361f3c6b4de78cf83c728bfa0d02fe0d774"
+    },
+    "versions/c720uz-v3.0/patch-map.json": {
+      "bytes": 24296,
+      "sha256": "36bd648358607902b5fff3cce3b6b25be8ec34e977362cb93e6a38cfc78beb85"
+    },
+    "versions/c720uz-v3.0/pc-client/README.md": {
+      "bytes": 7822,
+      "sha256": "8beb5395b8ddd4bedbf5378da588e29c93922dbd51cc20309075cf743df63c55"
+    },
+    "versions/c720uz-v3.0/pc-client/iso-example.json": {
+      "bytes": 407,
+      "sha256": "07c6b3476a249f43fb5548fb2638566f91c27b12532de5116f320d7403812e82"
+    },
+    "versions/c720uz-v3.0/pc-client/pc.py": {
+      "bytes": 22510,
+      "sha256": "257813269c538117b708ea67fd8820ab009a828c57228179d472b6bf07343e1b"
+    },
+    "versions/c720uz-v3.0/pc-client/spti.py": {
+      "bytes": 5267,
+      "sha256": "b4de58d1aec742ed0bc4c3849898cb1b5b12f0fd266d888e272bb1fe7c28e5ab"
+    },
+    "versions/c720uz-v3.0/pc-client/wb-example.json": {
+      "bytes": 719,
+      "sha256": "a221e30e792181a17984876a741d7f7fdfb77ba0cbee292090b04551bc6a6306"
+    },
+    "versions/c720uz-v3.0/release.json": {
+      "bytes": 6741,
+      "sha256": "50da3fe123d837cc5f57886eabfa37f7b82fe9d351057d17d3c7d9142476eff1"
+    },
+    "versions/c720uz-v3.0/screens/density-3.png": {
+      "bytes": 1699,
+      "sha256": "a958cca12fb99dfdc9ce5fa4f561f425ee0c51e28c74294ee87c3bf6922f20d2"
+    },
+    "versions/c720uz-v3.0/screens/display.png": {
+      "bytes": 1700,
+      "sha256": "fd9d3328b3b9494dcacdbbb913b5a6cf37feebe65f78dd71b1d584a96f00705a"
+    },
+    "versions/c720uz-v3.0/screens/features.png": {
+      "bytes": 2083,
+      "sha256": "77794eb246d76da5cf58a8c7f70732ff38cd8804f6b738f44db0192e046fd6dd"
+    },
+    "versions/c720uz-v3.0/screens/help.png": {
+      "bytes": 1498,
+      "sha256": "0de4ae40eeb0a6bc9795a4941c702ba60d15628e928c44355572ab4eb928eb96"
+    },
+    "versions/c720uz-v3.0/screens/image-1600.png": {
+      "bytes": 1787,
+      "sha256": "4a1de0de978d2c8d75cf385d38e4a7a40e4fbc2339940936d852b6f042b31478"
+    },
+    "versions/c720uz-v3.0/screens/image-1800.png": {
+      "bytes": 1856,
+      "sha256": "6b1e9c4f5e974a2bcc1162adb292b24f42574bc599531ab311fc1f64bf21b2d9"
+    },
+    "versions/c720uz-v3.0/screens/mf-options.png": {
+      "bytes": 1704,
+      "sha256": "ae61f791d04992c02d458d5a8bd5ded0f02d412e4b2987b7a468aa1d96529a58"
+    },
+    "versions/c720uz-v3.0/screens/output.png": {
+      "bytes": 1342,
+      "sha256": "55db7092b59cd0ea359fcb2eb884a68d2a77244a682283bda201385b3ef1181d"
+    },
+    "versions/c720uz-v3.0/screens/scripts.png": {
+      "bytes": 1463,
+      "sha256": "46e2d678f6d714b9ff0d989e4223c171df0d53a013dfa837d120940a72dea93f"
+    },
+    "versions/c720uz-v3.0/screens/status.png": {
+      "bytes": 1686,
+      "sha256": "a0e1b498b44045d3afd9014111123e372db6d3a38cdfb566164440b85ad61e7c"
+    },
+    "versions/c720uz-v3.0/shooting-32MB/EXSPARK/CORE/CORE.BIN": {
+      "bytes": 63708,
+      "sha256": "314a5a7234be4b5c06dee655643fef37838d2cd8f472929464d1d21dee402dc7"
+    },
+    "versions/c720uz-v3.0/shooting-32MB/SCRIPTS/BRACKET.XL3": {
+      "bytes": 1536,
+      "sha256": "9de32a2ff06404b2eca9da55d823cd9f75acd00ef7e0b245750ced141e8ae161"
+    },
+    "versions/c720uz-v3.0/shooting-32MB/SCRIPTS/INTERVAL.XL3": {
+      "bytes": 1024,
+      "sha256": "55a6cdf187492f73ad31d66fc1548855ed4a4cd9d6a583c898f6ac5aeaa33afa"
+    },
+    "versions/c720uz-v3.0/shooting-32MB/SCRIPTS/TEST.XL3": {
+      "bytes": 1024,
+      "sha256": "7b1f51de6afe203480a6a0fca1120dbcf937ea2e06f1594437793483cc28d193"
+    },
+    "versions/c720uz-v3.0/source/README.md": {
+      "bytes": 879,
+      "sha256": "ab82382aef6e24e00a17a7288b80054299ddd06736ef7a73cab5739d2fb6744f"
+    },
+    "versions/c720uz-v3.0/source/af.h": {
+      "bytes": 9503,
+      "sha256": "053ab2601e41d700f7f6bea040a3bc7bd2be9e79ac604eca07233d9825672fe5"
+    },
+    "versions/c720uz-v3.0/source/af.s": {
+      "bytes": 1726,
+      "sha256": "5d5e7630a2da9b570493aefab93a2ec1fa547e2a14faf2d66ac280d704272998"
+    },
+    "versions/c720uz-v3.0/source/af_labels.s": {
+      "bytes": 1705,
+      "sha256": "ca681fcbb262779388368f51ea652ac4d33c70ed00130e7843a806dd0495999d"
+    },
+    "versions/c720uz-v3.0/source/asm.py": {
+      "bytes": 5395,
+      "sha256": "c557f1b302aa2c01754cf2dcb88309e2eabb5f0b67996cc006b02d6b566bf89b"
+    },
+    "versions/c720uz-v3.0/source/backend.py": {
+      "bytes": 18341,
+      "sha256": "637f8a3d8fa0f47840e1d1e42d4bc65bddd165d228d69964e34e1eb26022ddf7"
+    },
+    "versions/c720uz-v3.0/source/build_core.py": {
+      "bytes": 2220,
+      "sha256": "c07d63aee76ea210bea09db1b77087da7aff60dcde72295f379eabb47e1f03f7"
+    },
+    "versions/c720uz-v3.0/source/bulb.s": {
+      "bytes": 1035,
+      "sha256": "9889f6d849a04822c8c94e38fa99f4fa74214df1418bdcdf0aefc286a2b19aa1"
+    },
+    "versions/c720uz-v3.0/source/bundle.py": {
+      "bytes": 6822,
+      "sha256": "a6b9dc23d7733cc75b185a241dd4b0ae80a30db7fa2f02492ad33f0e32d737c3"
+    },
+    "versions/c720uz-v3.0/source/buttons.s": {
+      "bytes": 8876,
+      "sha256": "941eef139a23f8d55cc5bcf821cce6c57fa492746416ba399c68bdc819109b1e"
+    },
+    "versions/c720uz-v3.0/source/c720.h": {
+      "bytes": 597,
+      "sha256": "0b9dbf0fa832bb68c8c5d2b8226669da3bf49835b37126b7a0132ec707180e0b"
+    },
+    "versions/c720uz-v3.0/source/c720_osd.h": {
+      "bytes": 3543,
+      "sha256": "29410ce0f2cf906605c3efa6d95f95731cb6127343f13b4d16eb42768ef28579"
+    },
+    "versions/c720uz-v3.0/source/c720_storage.h": {
+      "bytes": 1947,
+      "sha256": "c9023882985f8b6ec26693ea39186c8d9cbe7386fd4a1a7790f10075c33ead77"
+    },
+    "versions/c720uz-v3.0/source/common.py": {
+      "bytes": 736,
+      "sha256": "5a442183b78f81cd8f0a320b785f6e170a81238a56322e7eab34114def209867"
+    },
+    "versions/c720uz-v3.0/source/density.h": {
+      "bytes": 7683,
+      "sha256": "0e1a590b79f0fda24ce471e7e5a2186a25417d56bd40d43e9b23b38df66c1240"
+    },
+    "versions/c720uz-v3.0/source/density.s": {
+      "bytes": 6854,
+      "sha256": "176c5714b58277ac094e534710c06d8ed977cd7630f7aaee1f340416f1f85abf"
+    },
+    "versions/c720uz-v3.0/source/focus.s": {
+      "bytes": 4076,
+      "sha256": "9006d8507af5500d7090d974cdd58e01a7fb8c5668b7a7c394b3a2ae02d0975e"
+    },
+    "versions/c720uz-v3.0/source/frontend.py": {
+      "bytes": 3926,
+      "sha256": "6e2addfcaa7411de07ade87cfd4bb29e90892d9d3b7d8e52ca75b36af8b7dd80"
+    },
+    "versions/c720uz-v3.0/source/glyphs.s": {
+      "bytes": 877,
+      "sha256": "72f90a375ff4fa3cd38e28d867f95d6ba726684eedc595c2cf63392acba26d5d"
+    },
+    "versions/c720uz-v3.0/source/hal.h": {
+      "bytes": 834,
+      "sha256": "eaa0a195a7bb50081048bcdaab24edc2b4cc229b264d659b7e146a34016d1e22"
+    },
+    "versions/c720uz-v3.0/source/helpers.c": {
+      "bytes": 1981,
+      "sha256": "1c22e123d753a07080089c9fd71772f5c452a09d421f6f905c3877ef41fdf81c"
+    },
+    "versions/c720uz-v3.0/source/hybrid.h": {
+      "bytes": 1608,
+      "sha256": "313a07ad9fcc95acd57421aeecc59d231963d1ac8b3fbd966157f9b88eb2c278"
+    },
+    "versions/c720uz-v3.0/source/image.h": {
+      "bytes": 3206,
+      "sha256": "16bcd79fd16c046369a19daa8e90e932411a4e2edd3ba49c5550d07f618ae1f9"
+    },
+    "versions/c720uz-v3.0/source/image.s": {
+      "bytes": 2489,
+      "sha256": "213308394e82949627c28c7d924b183c5383889bf1284fb16dc246aca0416925"
+    },
+    "versions/c720uz-v3.0/source/layout.py": {
+      "bytes": 3955,
+      "sha256": "4f43882d53748b76adbe63804b20c14f14f463cc8282bb40c0905b933f00b40b"
+    },
+    "versions/c720uz-v3.0/source/marker.s": {
+      "bytes": 1076,
+      "sha256": "c6969f405401156c0c0a53803f660690c67416208890674e7cfb405c6912c180"
+    },
+    "versions/c720uz-v3.0/source/mf.h": {
+      "bytes": 9414,
+      "sha256": "40042024344deb13de1f0f2f94afb91ddf1b4c5a790e9efbec4d7ce286baddac"
+    },
+    "versions/c720uz-v3.0/source/mf.s": {
+      "bytes": 1092,
+      "sha256": "87e98256a1d4492674745fc236d3df7e8546e05d31a9e1274191b80d70d6f7a0"
+    },
+    "versions/c720uz-v3.0/source/mf_display.h": {
+      "bytes": 10324,
+      "sha256": "c3dab0a5fdcdf06f028340e0576f08c4a471857a48ca208b6d8c19d933470ef1"
+    },
+    "versions/c720uz-v3.0/source/osd.s": {
+      "bytes": 2071,
+      "sha256": "3811ad97e17a82f522777f9f79eeaed5f3e25383462b0802aace856a9c64cab8"
+    },
+    "versions/c720uz-v3.0/source/pair.s": {
+      "bytes": 1035,
+      "sha256": "1c3f1b3dab9f6523a481a794f5e0237fe7f610291a977799fd73bb6d9d9fdfac"
+    },
+    "versions/c720uz-v3.0/source/partition.s": {
+      "bytes": 4265,
+      "sha256": "47f260c4b3f91e111aed7ebeaaaecc3c490a020069695e1da9179307511329b7"
+    },
+    "versions/c720uz-v3.0/source/photo.s": {
+      "bytes": 3656,
+      "sha256": "14fd6d1d19530afefc17b6800ac4f5e10882caa4d7b1ba33d9b904abc63c54e8"
+    },
+    "versions/c720uz-v3.0/source/playback.s": {
+      "bytes": 3541,
+      "sha256": "e47bfa364726c228b6c3175105d637c1b638436bbd3c7d6c3a21b3fd21677058"
+    },
+    "versions/c720uz-v3.0/source/present.s": {
+      "bytes": 10549,
+      "sha256": "082d55392721cc7fe6b7b85d3e5276d6d84fff6b754a44350dc7bc1e4e9c9866"
+    },
+    "versions/c720uz-v3.0/source/raw.s": {
+      "bytes": 10811,
+      "sha256": "c65f596b0afc864f98dfb74177f26f3766d19cc357d795bfdadc737465ba5937"
+    },
+    "versions/c720uz-v3.0/source/rebuild.py": {
+      "bytes": 8396,
+      "sha256": "78e97233ebbf8de9ef398277420ad995eb8754ec6636f90b0057c97dc6e9dd18"
+    },
+    "versions/c720uz-v3.0/source/remote.h": {
+      "bytes": 12331,
+      "sha256": "5079a139e2685a92b384e13c3260572b01dc04e245148275505d3559b0c5babc"
+    },
+    "versions/c720uz-v3.0/source/runtime.c": {
+      "bytes": 35816,
+      "sha256": "9e546e6212c53d751cba7c6dac7b0ffef104903146919d35feec968e2d624c7e"
+    },
+    "versions/c720uz-v3.0/source/script_hal.h": {
+      "bytes": 9243,
+      "sha256": "a1450ae5a72bf25018a0255f65600e5b89fc6050e8e850d619142135e03646de"
+    },
+    "versions/c720uz-v3.0/source/scripts.h": {
+      "bytes": 5834,
+      "sha256": "85d797e1b663c98e323fbffbb096ef2287f3da8a06d4fd6e8644679e3fa4f829"
+    },
+    "versions/c720uz-v3.0/source/services.h": {
+      "bytes": 1781,
+      "sha256": "73b8c8f4c5ac7a1e81e99a4787f62ff128c1ff4dac6372c3da2af16cc02b2ed9"
+    },
+    "versions/c720uz-v3.0/source/usb.s": {
+      "bytes": 4214,
+      "sha256": "f4eb61aca7254c97f39bbb049530badd1f67f9fa1813d14410bb9a67590c6192"
+    },
+    "versions/c720uz-v3.0/source/vm.h": {
+      "bytes": 6681,
+      "sha256": "70dcb6f4ca965b7bd1e7e5990464c3f183343559bae42eeb02aad7e796b3459b"
+    },
+    "versions/c720uz-v3.0/source/wb.h": {
+      "bytes": 2344,
+      "sha256": "127929abbe81fd5f308ffd790118cc089e71e669cfc9ee2c2e0900f4c15f7fec"
     }
   },
   "firmware_version": "3.3",
-  "core_version": "1.5.1",
+  "core_version": "1.6",
   "legacy_dumper_version": "0.1",
   "firmware_sha256": "129a08c3c577e74d145b986dd4f8662272c0dcbc531eecd56962addd39cb2b48",
-  "core_sha256": "e8ea9530ce34a0fc85eb93aa4a2fcf068c5d9203033904a4022a4b94b68778fb",
+  "core_sha256": "314a5a7234be4b5c06dee655643fef37838d2cd8f472929464d1d21dee402dc7",
   "prerelease": false,
   "cameras": {
     "C-2 / D-230": {
       "firmware_version": "3.3",
-      "core_version": "1.5.1",
+      "core_version": "1.6",
       "firmware_sha256": "129a08c3c577e74d145b986dd4f8662272c0dcbc531eecd56962addd39cb2b48",
-      "core_sha256": "e8ea9530ce34a0fc85eb93aa4a2fcf068c5d9203033904a4022a4b94b68778fb",
+      "core_sha256": "314a5a7234be4b5c06dee655643fef37838d2cd8f472929464d1d21dee402dc7",
       "prerelease": false,
-      "metadata": "versions/c720uz-v2.1/release.json",
+      "metadata": "versions/c720uz-v3.0/release.json",
       "compatible_core_versions": [
         "1.4.1",
         "1.5",
-        "1.5.1"
+        "1.5.1",
+        "1.6"
       ]
     },
     "C-720 Ultra Zoom": {
-      "firmware_version": "2.1",
-      "core_version": "1.5.1",
-      "firmware_sha256": "8b43190dc05bd17f6ef1091d0895527531a7dd9041666a9ea4532d92331b1bfe",
-      "core_sha256": "e8ea9530ce34a0fc85eb93aa4a2fcf068c5d9203033904a4022a4b94b68778fb",
+      "firmware_version": "3.0",
+      "core_version": "1.6",
+      "firmware_sha256": "763652c756e02d7a0dab74a53363f4f257abd27c20f2079ad7331e3017e997d8",
+      "core_sha256": "314a5a7234be4b5c06dee655643fef37838d2cd8f472929464d1d21dee402dc7",
       "prerelease": false,
-      "metadata": "versions/c720uz-v2.1/release.json",
+      "metadata": "versions/c720uz-v3.0/release.json",
       "compatible_core_versions": [
-        "1.4",
-        "1.4.1",
         "1.5",
-        "1.5.1"
+        "1.5.1",
+        "1.6"
       ]
     },
     "Konica Minolta DiMAGE Z2": {
       "firmware_version": "1.1",
-      "core_version": "1.5.1",
+      "core_version": "1.6",
       "firmware_sha256": "a893e69f501c283d35010ee1cf311353af51fed984e9e150ffdaec2b8a9ad177",
-      "core_sha256": "e8ea9530ce34a0fc85eb93aa4a2fcf068c5d9203033904a4022a4b94b68778fb",
+      "core_sha256": "314a5a7234be4b5c06dee655643fef37838d2cd8f472929464d1d21dee402dc7",
       "prerelease": false,
-      "metadata": "versions/c720uz-v2.1/release.json",
+      "metadata": "versions/c720uz-v3.0/release.json",
       "compatible_core_versions": [
         "1.5",
-        "1.5.1"
+        "1.5.1",
+        "1.6"
       ]
     }
   }

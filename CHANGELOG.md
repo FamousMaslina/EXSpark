@@ -1,5 +1,10 @@
 # Changelog
 
+## [Olympus C-720 Ultra Zoom V3.0 and Core V1.6](versions/c720uz-v3.0/RELEASE-NOTES.md) · 1 January 2027
+
+- Run EXSLUA3 scripts from SmartMedia with the new Scripts tab and 81 HAL V1.3 calls. Includes a Python compiler and three examples for arithmetic, interval shooting and ISO bracketing.
+- Tested Core V1.6 on the C-720UZ with V3.0 and V2.1, the C-2 with V3.3 and the DiMAGE Z2 with V1.1. Z2 V1.0 passed in emulation.
+
 ## [Olympus C-720 Ultra Zoom V2.1 and Core V1.5.1](versions/c720uz-v2.1/RELEASE-NOTES.md) · 1 January 2027
 
 - Added ISO 80, Auto ISO limits, RAW exposure metadata, Flash shortcuts and Windows USB preview and control.
