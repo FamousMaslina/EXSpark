@@ -61,10 +61,10 @@ try {
 </div></nav>
 <div class="wrap columns">
   <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="tools.html">Tools</a></div><h1>C-720UZ USB monitor</h1><details class="contents"><summary>On this page</summary><a href="#first-connection">First connection</a><a href="#watch-a-shot-or-button-press">Controls</a><a href="#troubleshooting">Troubleshooting</a></details>
-<p><strong>Firmware V2.1 · Windows x64 · Python 3 with Tk</strong></p><p>Enable <strong>Display → PC Link</strong> on the camera to use a 128 × 84 grayscale preview, navigate supported Olympus menus and take a single photo from Windows. PC Link starts off. Turn it off again before using manual focus.</p>
+<p><strong>Firmware V3.0 · Windows x64 · Python 3 with Tk</strong></p><p>Enable <strong>Display → PC Link</strong> on the camera to use a 128 × 84 grayscale preview, navigate supported Olympus menus and take a single photo from Windows. PC Link starts off. Turn it off before using manual focus or running a script.</p><p>Turn PC Link off before using <a href="olympus-c720uz-exslua3.html">EXSLUA3</a>. The saved switch stays on even when the cable is disconnected.</p>
 <blockquote><p><strong>Warning</strong><br>USB diagnostics expose camera memory, including private pictures and settings. Use a trusted computer. Transfer photographs using a SmartMedia reader. Cancel any Windows prompt to format the camera.</p></blockquote>
 <h2 id="first-connection">First connection</h2>
-<ol><li>Extract the <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/EXSpark-C720UZ-V2.1-Core-V1.5.1.zip" aria-haspopup="dialog" aria-controls="download-warning">C-720UZ V2.1 package</button> on your PC. Keep <code>pc-client</code> and <code>update-8MB</code> together.</li>
+<ol><li>Extract the <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v3.0/EXSpark-C720UZ-V3.0-Core-V1.6.zip" aria-haspopup="dialog" aria-controls="download-warning">C-720UZ V3.0 package</button> on your PC. Keep <code>pc-client</code> and <code>update-8MB</code> together.</li>
 <li>Choose single-shot still mode with the flash head down, manual focus off and BULB off. Enable <strong>Display → PC Link</strong> locally and close EXSGUI. A saved choice survives disconnection.</li>
 <li>Connect the camera, close other camera utilities and open PowerShell in <code>pc-client</code>. Replace <code>X:</code> with the camera drive letter. Windows may require an administrator terminal.</li></ol>
 <pre><code class="language-powershell">python -B pc.py X: --gui</code></pre>
@@ -83,8 +83,8 @@ try {
       <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
       <div class="news">
         <time>1 Jan 2027</time>
-        <a href="olympus-c720uz-raw.html">C-720UZ firmware V2.1</a>
-        <p>ISO 80, Auto ISO limits and RAW EXIF.</p>
+        <a href="olympus-c720uz-raw.html">C-720UZ firmware V3.0</a>
+        <p>EXSLUA3 scripts, interval shooting and ISO bracketing.</p>
         <time>1 Jan 2027</time>
         <a href="rawspark.html">RAWSpark V0.6.1</a>
         <p>C-720UZ RAW EXIF and ISO 64 highlight correction.</p>
@@ -94,7 +94,7 @@ try {
       </div>
       <a class="more" href="downloads.html">Downloads and checksums →</a>
     </section>
-    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.1</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V3.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c720uz-exslua3.html">C-720UZ EXSLUA3 scripting</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
   </aside>
 </div>
 <dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>

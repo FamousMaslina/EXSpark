@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>
+try {
+  const savedTheme=localStorage.getItem('wiki-theme')
+  if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme
+} catch {}
+</script>
+<title>EXSLUA3 scripting and HAL V1.3 for Olympus C-720UZ | EXSpark Wiki</title>
+<meta name="description" content="Run scripts on C-720UZ V3.0, compile Lua for SmartMedia, bracket ISO and automate interval shots. Search 81 HAL calls and troubleshoot blocked scripts.">
+<meta property="og:site_name" content="EXSpark Wiki">
+<meta property="og:type" content="article">
+<meta property="og:title" content="EXSLUA3 scripting and HAL V1.3 for Olympus C-720UZ">
+<meta property="og:description" content="Run scripts on C-720UZ V3.0, compile Lua for SmartMedia, bracket ISO and automate interval shots. Search 81 HAL calls and troubleshoot blocked scripts.">
+<link rel="canonical" href="https://famousmaslina.github.io/EXSpark/olympus-c720uz-exslua3.html">
+<meta property="og:url" content="https://famousmaslina.github.io/EXSpark/olympus-c720uz-exslua3.html">
+<meta property="og:image" content="https://famousmaslina.github.io/EXSpark/assets/gaste.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"EXSLUA3 scripting and HAL V1.3 for Olympus C-720UZ","description":"Run scripts on C-720UZ V3.0, compile Lua for SmartMedia, bracket ISO and automate interval shots. Search 81 HAL calls and troubleshoot blocked scripts.","inLanguage":"en","url":"https://famousmaslina.github.io/EXSpark/olympus-c720uz-exslua3.html","image":"https://famousmaslina.github.io/EXSpark/assets/gaste.jpg","headline":"EXSLUA3 scripting and HAL V1.3 for Olympus C-720UZ"}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="brand.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+<link rel="stylesheet" href="exslua3.css">
+<script defer src="exslua3.js"></script>
+</head>
+<body data-page="exslua3">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span></a>
+    <div class="search">
+      <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6"/></svg></span>
+      <input type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+      <kbd>/</kbd><div id="results" hidden></div>
+    </div>
+    <a class="git" href="downloads.html">Downloads ↓</a>
+    <label class="theme-picker" title="Colour theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg>
+      <select id="theme" aria-label="Colour theme">
+        <option value="device">Device</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </div>
+</header>
+<div class="hero">
+  <small>EXSpark-modified Olympus C-720UZ · RAW edited in Lightroom</small>
+  <div class="wrap">
+    <a href="index.html"><span class="wordmark" role="img" aria-label="EXSpark"></span> <b>Wiki</b></a>
+    <div>Custom firmware for classic digital cameras</div>
+  </div>
+</div>
+<nav><div class="wrap">
+  <a href="index.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9"/></svg>Home</a>
+  <a href="supported-cameras.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2-4h6l2 4h5v13H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Cameras</a>
+  <a href="firmware.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5Z M9 9h6v6H9Z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>Firmware</a>
+  <a class="active" href="guides.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Guides</a>
+  <a href="tools.html"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6l-5 5-3-3 5-5a7 7 0 0 0-9 9l-7 7 3 3 7-7a7 7 0 0 0 9-9Z"/></svg>Tools</a>
+  <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
+</div></nav>
+<div class="wrap columns">
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="guides.html">Guides</a> / Olympus C-720UZ</div>
+<h1>EXSLUA3 scripting on the C-720UZ</h1>
+<p><strong>Firmware V3.0 · Core V1.6 · HAL V1.3</strong></p>
+<p>Take a series of photographs, change ISO between shots or check a setting from a script. The camera runs one program at a time from SmartMedia. Start with <strong>TEST</strong>. It calculates a number and leaves the shutter alone.</p>
+<div class="links"><a href="#first-run">Run TEST</a><a href="#examples">Three examples</a><a href="#compile">Write a script</a><a href="#hal">81 HAL calls</a><a href="#errors">Troubleshooting</a></div>
+<h2 id="first-run">Run TEST on the camera</h2>
+<ol>
+<li>Install <a href="install-olympus-c720uz.html">C-720UZ V3.0</a> and copy the <code>EXSPARK</code> and <code>SCRIPTS</code> folders from <code>shooting-32MB</code> to the root of your shooting card. The <a href="downloads.html#c-720uz-v3-0">V3.0 package</a> includes compiled examples. Keep your existing settings.</li>
+<li>Select single-shot still photography and lower the flash. Hold the rear <strong>Flash</strong> button for one second with the default shortcuts. Check <strong>Display → PC Link → Off</strong>, even if the USB cable is disconnected.</li>
+<li>From <strong>Features</strong>, press <strong>Left</strong> once for <strong>Scripts</strong>. Highlight <strong>TEST</strong> and press <strong>OK</strong>. The cursor returns to <strong>RUN</strong> and TEST shows <strong>SELECTED</strong>.</li>
+<li>Press <strong>OK</strong> on <strong>RUN</strong>. The menu closes. Give TEST a moment to finish, then reopen <strong>Scripts</strong>. Highlight <strong>RUN</strong> to see <strong>DONE</strong> and <strong>OUTPUT 55</strong> in the footer.</li>
+</ol>
+<div class="xl-screens"><figure><img width="512" height="200" src="assets/c720-scripts.png" alt="Scripts tab with TEST selected and RUN highlighted"><figcaption><strong>Before running</strong> · Press OK on RUN.</figcaption></figure><figure><img width="512" height="200" src="assets/c720-output.png" alt="RUN shows DONE with OUTPUT 55 at the bottom of the Scripts tab"><figcaption><strong>After running</strong> · Read the footer.</figcaption></figure></div><p><em>Menu screens rendered in emulation with the three supplied files.</em></p>
+<p><strong>To stop a run</strong>, press an arrow. Olympus may also act on that key. A shot already submitted can still finish. Let the camera finish writing before removing the card. Opening the menu during a run can stop it.</p>
+<h2 id="examples">Three scripts to try</h2>
+<p>The following sources match the three compiled programs in the package. TEST, INTERVAL and BRACKET have all run on a physical C-720UZ. The two photographic examples use the current recording format. Check free space first. A RAW file alone takes 6,048,000 bytes.</p>
+<h3>TEST · No photographs</h3>
+<p>The function calls itself until it reaches zero, then adds the numbers from 1 to 10. Only the last integer printed appears in the footer. There is no live-view console.</p>
+<div class="xl-snippet"><div>TEST.LUA<button class="xl-copy" type="button" hidden>Copy</button></div><pre><code class="language-lua">--@ram 1024
+local function sum(n)
+    if n &lt;= 0 then return 0 end
+    return n + sum(n-1)
+end
+print(sum(10))
+</code></pre></div>
+<h3>INTERVAL · Three photographs</h3>
+<p>Put the camera on a stable surface. Allow three seconds for the first shot. After each of the first two saves the script waits five seconds. The actual shutter-to-shutter interval also includes focusing, exposure and card writing. Change <code>series(3, 5000)</code> to <code>series(10, 30000)</code> for ten frames with a 30-second pause after each save except the last. Recompile after editing.</p>
+<div class="xl-snippet"><div>INTERVAL.LUA<button class="xl-copy" type="button" hidden>Copy</button></div><pre><code class="language-lua">--@ram 512
+-- Allow time to put the camera down. Each shot waits for its save.
+local function series(count, gap)
+    for i = 1, count do
+        exs.shoot()
+        if i &lt; count then exs.sleep(gap) end
+    end
+end
+if exs.has(&quot;shoot&quot;) then
+    exs.sleep(3000)
+    series(3, 5000)
+end
+</code></pre></div>
+<h3>BRACKET · Three ISO settings</h3>
+<p>Set EXSpark ISO to 800 before starting if you want to check restoration. The script remembers the selected ISO, steps through a fixed array and restores the original value on normal completion. An interruption can skip the restore. Check ISO before the next photograph.</p>
+<div class="xl-snippet"><div>BRACKET.LUA<button class="xl-copy" type="button" hidden>Copy</button></div><pre><code class="language-lua">--@ram 512
+local levels = {100, 200, 400}
+local old = exs.iso()
+local function frame(iso)
+    exs.set_iso(iso)
+    exs.sleep(1000)
+    exs.shoot()
+end
+if exs.has(&quot;set_iso&quot;) and exs.has(&quot;shoot&quot;) then
+    for i = 1, #levels do frame(levels[i]) end
+    exs.set_iso(old)
+end
+</code></pre></div>
+<p>The exposure mode determines what changes. These are JPEG EXIF readings from the C-720UZ. Both series used f/2.8 with flash off.</p>
+<table>
+<thead>
+<tr>
+<th>Frame</th>
+<th style="text-align:right">Script ISO</th>
+<th style="text-align:right">Program AE shutter</th>
+<th style="text-align:right">Manual shutter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td style="text-align:right">100</td>
+<td style="text-align:right">1/2 s</td>
+<td style="text-align:right">1/30 s</td>
+</tr>
+<tr>
+<td>2</td>
+<td style="text-align:right">200</td>
+<td style="text-align:right">1/3 s</td>
+<td style="text-align:right">1/30 s</td>
+</tr>
+<tr>
+<td>3</td>
+<td style="text-align:right">400</td>
+<td style="text-align:right">1/6 s</td>
+<td style="text-align:right">1/30 s</td>
+</tr>
+</tbody>
+</table>
+<p>In <strong>P</strong>, the camera shortened the exposure as ISO rose. A separate photograph after the run recorded the original ISO 800 at 1/13 s. In <strong>M</strong>, the fixed shutter and aperture gave progressively brighter JPEGs. Use Manual to compare ISO at a fixed exposure. Choose an appropriate shutter speed for your scene. The script uses single shots, with Olympus DRIVE bracketing off.</p>
+<h2 id="compile">Write and compile a script</h2>
+<p>The camera reads <code>.XL3</code> bytecode. Edit the <code>.LUA</code> source on a computer. The compiler uses Python 3 and the standard library. Use a short name with one to eight letters, digits or underscores. Save this example as <code>CHECK.LUA</code> beside <code>exslua3.py</code> in the extracted package.</p>
+<div class="xl-snippet"><div>Lua<button class="xl-copy" type="button" hidden>Copy</button></div><pre><code class="language-lua">--@ram 256
+--@require iso
+print(exs.iso())
+</code></pre></div>
+<p>Run these commands from the extracted folder. The first builds your new file. The second rebuilds all three supplied examples.</p>
+<div class="xl-snippet"><div>PowerShell<button class="xl-copy" type="button" hidden>Copy</button></div><pre><code class="language-powershell">python -B exslua3.py CHECK.LUA -o compiled
+python -B exslua3.py examples -o compiled
+</code></pre></div>
+<p>Copy <code>compiled/CHECK.XL3</code> to <code>SCRIPTS/CHECK.XL3</code> on the shooting card. Restart the camera with that card. A result of <strong>0</strong> means the Olympus ISO setting is in control. The source can stay on your computer.</p>
+<ul>
+<li>The camera scans the first 32 directory sectors at the first eligible shooting idle event or menu opening. It lists up to 16 matching files in directory order and checks the selection again at launch. Nothing runs automatically.</li>
+<li>Use trusted scripts. Checksums detect damaged data. They cannot establish who wrote a program.</li>
+<li>Only C-720UZ firmware V3.0 currently runs EXSLUA3. The <a href="olympus-c2-lua-scripting.html">C-2 scripting guide</a> covers EXSLUA2 and its <code>.LUA</code> and <code>.LBC</code> pairs. Both formats can share a shooting card. The Z2 uses its own SD card.</li>
+</ul>
+<h2 id="language">Language and memory</h2>
+<p>EXSLUA3 is an integer subset of Lua. It supports local and global variables, named top-level functions, recursion, one return value, <code>if</code>/<code>elseif</code>/<code>else</code>, <code>while</code>, numeric <code>for</code>, <code>break</code>, <code>return</code>, booleans, <code>nil</code>, comparisons and short-circuit logic. Write single-line comments with <code>--</code>. Use decimal integers. <code>/</code> truncates toward zero, <code>//</code> rounds down and <code>%</code> follows floor division.</p>
+<p><strong>Zero is truthy.</strong> For a numeric switch, write <code>if exs.exif() == 1 then</code>. The special capability test <code>exs.has(&quot;shoot&quot;)</code> returns a boolean. Text literals are for capability names. The language omits floating point, general strings, closures, multiple assignment, general tables, arbitrary file access and standard Lua libraries.</p>
+<h3>Fixed integer arrays</h3>
+<p>Use <code>local levels = {100, 200, 400}</code> for initial values or <code>exs.array(8)</code> for eight zeros. Indices start at 1 and <code>#levels</code> returns the fixed length. Each element uses four bytes. An invalid index stops execution. Arrays cannot grow or be passed as function arguments.</p>
+<div class="xl-snippet"><div>Lua<button class="xl-copy" type="button" hidden>Copy</button></div><pre><code class="language-lua">--@ram 128
+local values = exs.array(3)
+for i = 1, #values do
+    values[i] = i * 10
+end
+print(values[1] + values[3])
+</code></pre></div>
+<p>This prints <strong>40</strong>. Leave space for loop variables, temporaries and function calls.</p>
+<table>
+<thead>
+<tr>
+<th>Limit</th>
+<th>C-720UZ V3.0</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source size</td>
+<td>1 to 65,536 ASCII bytes. Add <code>--@extended 1</code> for up to 262,144 bytes.</td>
+</tr>
+<tr>
+<td>Program</td>
+<td>524,288 instructions at most. The camera checks and streams 512-byte sectors with 32-bit branch offsets. Long programs can take longer to start.</td>
+</tr>
+<tr>
+<td>Script data</td>
+<td>3,072 bytes maximum, or 768 shared four-byte slots. Data stays in fixed RAM while the menu is closed.</td>
+</tr>
+<tr>
+<td>Function calls</td>
+<td>Up to 255 parameters, with three extra slots per live call plus arguments, locals and temporary values.</td>
+</tr>
+<tr>
+<td>Numbers</td>
+<td>−2,147,483,645 through 2,147,483,647. Arithmetic wraps at 32 bits. Three codes are reserved. Avoid overflow in fixed-point calculations.</td>
+</tr>
+<tr>
+<td>Execution</td>
+<td>Up to 64 instructions or one service call per turn. A million instructions without a shot or positive sleep ends the run.</td>
+</tr>
+</tbody>
+</table>
+<p>The 64 KiB and 256 KiB source tests ran in emulation on ST20, ARM and SPARC. These are source limits, independent of how much variable storage the program needs.</p>
+<h3>Resource declarations</h3>
+<p>Write each declaration on a separate line. A required service or memory request can prevent startup. Optional memory requests allow streaming to continue if no memory is available.</p>
+<table>
+<thead>
+<tr>
+<th>Directive</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--@ram 512</code></td>
+<td>Reserve 512 bytes for variables and execution. Choose a multiple of four from 64 to 3,072 bytes on this model. Omit for the full budget.</td>
+</tr>
+<tr>
+<td><code>--@require shoot</code></td>
+<td>Require one named service. Repeat for up to 96 requirements. For an optional branch use <code>exs.has(&quot;shoot&quot;)</code>.</td>
+</tr>
+<tr>
+<td><code>--@extended 1</code></td>
+<td>Enable the extended source limit.</td>
+</tr>
+<tr>
+<td><code>--@cache 16384</code></td>
+<td>Request disposable code caching in multiples of 512 bytes.</td>
+</tr>
+<tr>
+<td><code>--@workspace 4096</code></td>
+<td>Request disposable scratch storage in multiples of four, minimum 64 bytes.</td>
+</tr>
+</tbody>
+</table>
+<p>V3.0 always reports <strong>zero optional bytes</strong> on the C-720UZ. Its live-view MiB stays unused. The program and essential data must work with no grant. On a future port that grants space, keep a fallback value. If a transfer fails, both optional regions expire for the run.</p>
+<div class="xl-snippet"><div>Lua<button class="xl-copy" type="button" hidden>Copy</button></div><pre><code class="language-lua">--@workspace 4096
+local value = 125
+local id = exs.generation()
+if exs.scratch_write(0, value) then
+    exs.sleep(100)
+    local copy = exs.scratch_read(0)
+    if copy ~= nil and exs.generation() == id then
+        value = copy
+    end
+end
+print(value)
+</code></pre></div>
+<h2 id="hal">HAL V1.3 reference</h2>
+<p>The hardware abstraction layer (HAL) exposes <strong>81 native services</strong> on C-720UZ V3.0. Use the calls below with the <code>exs.</code> prefix. The compiler also recognises <code>print(n)</code>, <code>exsapi.delay(ms)</code>, <code>exs.has(&quot;name&quot;)</code> and <code>exs.array(n)</code>. These aliases and language helpers do not add service IDs.</p>
+<p><code>exs.hal()</code> returns <strong>259</strong> (0x0103), <code>exs.model()</code> returns <strong>2</strong> and <code>exs.caps()</code> returns <strong>2015</strong> (0x07DF). The capability mask describes firmware features. Test a specific call with <code>exs.has</code>. A supported call can still be blocked by the current mode.</p>
+<details><summary>Decode the capability mask</summary>
+<p>Active bits are RAW (1), preferences (2), Flash button (4), autofocus (8), white balance (16), scripts (64), exposure (128), display (256), EXSLUA3 (512) and shutter (1024). Film recipes (32) are absent.</p>
+<p>The firmware exposes no setters for shutter speed, aperture or zoom. It also provides no camera battery reading, arbitrary drawing commands, direct preference writes, flash power control or automated Bulb timing to EXSLUA3.</p></details>
+<p>Settings take effect immediately. Numeric switches use <strong>0</strong> for off and <strong>1</strong> for on. A successful setter normally returns 1. Scripts cannot save preferences directly, but a later manual save may persist changes. Check settings after a cancelled run.</p>
+<div id="catalog"><div class="xl-search" hidden><label for="xl-query">Find a call</label><input id="xl-query" type="search" autocomplete="off" placeholder="Try ISO, sleep or focus_move"><button type="button" id="xl-reset">Clear</button><span id="xl-total" aria-live="polite">81 calls</span></div><div class="xl-jumps"><a href="#group-0">Capture and timing</a><a href="#group-1">ISO and metering</a><a href="#group-2">Files and white balance</a><a href="#group-3">Autofocus and lens position</a><a href="#group-4">Focus aids and display</a><a href="#group-5">Rear Flash shortcuts</a><a href="#group-6">Camera and memory</a></div><div class="xl-group" id="group-0"><h3>Capture and timing</h3><p>Use single-shot drive with the flash head down, PC Link off and the shutter released. Finish manual focus adjustment or white balance sampling first.</p><dl><div class="xl-entry"><dt><a id="exs-shoot" data-call="shoot" href="#exs-shoot"><code>exs.shoot()</code><span>#12</span></a></dt><dd>Request one still. The program waits for the save result before continuing. A completed autofocus miss can still produce a photo. A failed save stops the run without retrying.</dd></div><div class="xl-entry"><dt><a id="exs-shots" data-call="shots" href="#exs-shots"><code>exs.shots()</code><span>#11</span></a></dt><dd>Number of confirmed saves in this run. A paired RAW+JPEG shot counts once.</dd></div><div class="xl-entry"><dt><a id="exs-sleep" data-call="sleep" href="#exs-sleep"><code>exs.sleep(ms)</code><span>#45</span></a></dt><dd>Wait 0 to 3,600,000 milliseconds. The next eligible camera event resumes execution. A positive delay also resets the instruction watchdog.</dd></div><div class="xl-entry"><dt><a id="exs-ticks" data-call="ticks" href="#exs-ticks"><code>exs.ticks()</code><span>#5</span></a></dt><dd>Read the wrapping camera timer, roughly 3 million ticks per second. It is not a wall clock.</dd></div><div class="xl-entry"><dt><a id="exs-focus_result" data-call="focus_result" href="#exs-focus_result"><code>exs.focus_result()</code><span>#10</span></a></dt><dd>Last focus result. 2 means locked and 3 means unconfirmed. Treat other codes as unresolved.</dd></div><div class="xl-entry"><dt><a id="exs-live_view" data-call="live_view" href="#exs-live_view"><code>exs.live_view()</code><span>#6</span></a></dt><dd>Returns true while the script is running in an eligible live view.</dd></div><div class="xl-entry"><dt><a id="exs-dial" data-call="dial" href="#exs-dial"><code>exs.dial()</code><span>#7</span></a></dt><dd>Physical dial position code. The P/A/S/M position shares a code between its exposure modes. Moving the dial stops the run.</dd></div><div class="xl-entry"><dt><a id="exs-zoom" data-call="zoom" href="#exs-zoom"><code>exs.zoom()</code><span>#8</span></a></dt><dd>Current optical zoom index, read only. The physical lens has 46 indexed positions.</dd></div><div class="xl-entry"><dt><a id="exs-pc_link" data-call="pc_link" href="#exs-pc_link"><code>exs.pc_link()</code><span>#38</span></a></dt><dd>Read the PC Link switch. It must be off to launch a script. Only the camera menu can enable it.</dd></div></dl></div><div class="xl-group" id="group-1"><h3>ISO and metering</h3><p>In Manual, choose aperture and shutter speed on the camera. In Program AE the camera can change exposure time when ISO changes.</p><dl><div class="xl-entry"><dt><a id="exs-iso" data-call="iso" href="#exs-iso"><code>exs.iso()</code><span>#13</span></a><a id="exs-set_iso" data-call="set_iso" href="#exs-set_iso"><code>exs.set_iso(value)</code><span>#46</span></a></dt><dd>0 leaves ISO to Olympus. Fixed values are 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000, 1250, 1600 and H-ISO 1800.</dd></div><div class="xl-entry"><dt><a id="exs-auto_iso" data-call="auto_iso" href="#exs-auto_iso"><code>exs.auto_iso()</code><span>#17</span></a><a id="exs-set_auto_iso" data-call="set_auto_iso" href="#exs-set_auto_iso"><code>exs.set_auto_iso(value)</code><span>#50</span></a></dt><dd>Extended Auto ISO switch. Requires ISO 0, Olympus Auto and a compatible automatic exposure mode. Manual exposure keeps its selected ISO.</dd></div><div class="xl-entry"><dt><a id="exs-auto_min" data-call="auto_min" href="#exs-auto_min"><code>exs.auto_min()</code><span>#18</span></a><a id="exs-set_auto_min" data-call="set_auto_min" href="#exs-set_auto_min"><code>exs.set_auto_min(value)</code><span>#51</span></a></dt><dd>Lower limit from the fixed ISO list, 80 through 1600. It cannot exceed the current upper limit.</dd></div><div class="xl-entry"><dt><a id="exs-auto_max" data-call="auto_max" href="#exs-auto_max"><code>exs.auto_max()</code><span>#19</span></a><a id="exs-set_auto_max" data-call="set_auto_max" href="#exs-set_auto_max"><code>exs.set_auto_max(value)</code><span>#52</span></a></dt><dd>Upper limit from the same list. It cannot be below the current lower limit. Raise this first if moving both limits higher.</dd></div><div class="xl-entry"><dt><a id="exs-native_iso" data-call="native_iso" href="#exs-native_iso"><code>exs.native_iso()</code><span>#39</span></a></dt><dd>Read the underlying Olympus ISO property 10. Its raw code can differ from the EXSpark override.</dd></div><div class="xl-entry"><dt><a id="exs-bulb" data-call="bulb" href="#exs-bulb"><code>exs.bulb()</code><span>#24</span></a><a id="exs-set_bulb" data-call="set_bulb" href="#exs-set_bulb"><code>exs.set_bulb(value)</code><span>#57</span></a></dt><dd>Enable or disable the physical Bulb control. The shutter must be held by hand. A scripted shot is blocked while Bulb is enabled.</dd></div></dl></div><div class="xl-group" id="group-2"><h3>Files and white balance</h3><p>A change to the recording format or white balance also affects later photos. Remember the old setting if you intend to restore it.</p><dl><div class="xl-entry"><dt><a id="exs-raw" data-call="raw" href="#exs-raw"><code>exs.raw()</code><span>#14</span></a><a id="exs-set_raw" data-call="set_raw" href="#exs-set_raw"><code>exs.set_raw(value)</code><span>#47</span></a></dt><dd>0 for JPEG, 1 for 10-bit Bayer RAW or 2 for RAW+JPEG. Use single-shot HQ or SHQ.</dd></div><div class="xl-entry"><dt><a id="exs-jpeg" data-call="jpeg" href="#exs-jpeg"><code>exs.jpeg()</code><span>#15</span></a><a id="exs-set_jpeg" data-call="set_jpeg" href="#exs-set_jpeg"><code>exs.set_jpeg(value)</code><span>#48</span></a></dt><dd>0 Auto, 1 Small, 2 Normal, 3 Fine or 4 Best. Applies to primary single-shot HQ and SHQ JPEGs, including paired captures.</dd></div><div class="xl-entry"><dt><a id="exs-exif" data-call="exif" href="#exs-exif"><code>exs.exif()</code><span>#20</span></a><a id="exs-set_exif" data-call="set_exif" href="#exs-set_exif"><code>exs.set_exif(value)</code><span>#53</span></a></dt><dd>Switch exposure metadata in RAW files on or off. Use RAWSpark V0.6.1 or later for tagged captures.</dd></div><div class="xl-entry"><dt><a id="exs-wb" data-call="wb" href="#exs-wb"><code>exs.wb()</code><span>#16</span></a><a id="exs-set_wb" data-call="set_wb" href="#exs-set_wb"><code>exs.set_wb(value)</code><span>#49</span></a></dt><dd>0 for Olympus or 3000, 3700, 4000, 4500, 5500, 6500 or 7500 Kelvin. A reading of 65535 indicates a paper lock and cannot be passed to the setter.</dd></div><div class="xl-entry"><dt><a id="exs-native_wb" data-call="native_wb" href="#exs-native_wb"><code>exs.native_wb()</code><span>#40</span></a></dt><dd>Read the stock white balance code. Property 13 occupies the low byte and property 14 the next byte.</dd></div><div class="xl-entry"><dt><a id="exs-wb_sample" data-call="wb_sample" href="#exs-wb_sample"><code>exs.wb_sample(value)</code><span>#81</span></a></dt><dd>With Olympus Auto WB selected, fill the frame with white paper. Pass 1 to begin sampling or 0 to stop. Shooting is blocked during sampling.</dd></div><div class="xl-entry"><dt><a id="exs-wb_lock" data-call="wb_lock" href="#exs-wb_lock"><code>exs.wb_lock(value)</code><span>#74</span></a></dt><dd>Pass 1 to lock after at least five fresh stable updates. The call can fail if readings are stale or inconsistent. Pass 0 to return to Olympus white balance.</dd></div></dl></div><div class="xl-group" id="group-3"><h3>Autofocus and lens position</h3><p>Lens codes are motor positions. They depend on zoom and do not give subject distance in metres. Obtain a valid focus position before enabling manual adjustment.</p><dl><div class="xl-entry"><dt><a id="exs-af_tune" data-call="af_tune" href="#exs-af_tune"><code>exs.af_tune()</code><span>#21</span></a><a id="exs-set_af_tune" data-call="set_af_tune" href="#exs-set_af_tune"><code>exs.set_af_tune(value)</code><span>#54</span></a></dt><dd>Toggle the experimental shortened AF search for eligible repeated shots at full optical zoom.</dd></div><div class="xl-entry"><dt><a id="exs-af_retry" data-call="af_retry" href="#exs-af_retry"><code>exs.af_retry()</code><span>#22</span></a><a id="exs-set_af_retry" data-call="set_af_retry" href="#exs-set_af_retry"><code>exs.set_af_retry(value)</code><span>#55</span></a></dt><dd>Enable or disable the automatic full search retry after a doubtful short search.</dd></div><div class="xl-entry"><dt><a id="exs-af_label" data-call="af_label" href="#exs-af_label"><code>exs.af_label()</code><span>#23</span></a><a id="exs-set_af_label" data-call="set_af_label" href="#exs-set_af_label"><code>exs.set_af_label(value)</code><span>#56</span></a></dt><dd>Show or hide the AF, AF+, AF-R and MF labels.</dd></div><div class="xl-entry"><dt><a id="exs-manual" data-call="manual" href="#exs-manual"><code>exs.manual()</code><span>#25</span></a><a id="exs-set_manual" data-call="set_manual" href="#exs-set_manual"><code>exs.set_manual(value)</code><span>#58</span></a></dt><dd>Toggle manual focus mode. A moving lens or a busy preview can prevent the change.</dd></div><div class="xl-entry"><dt><a id="exs-focus_enable" data-call="focus_enable" href="#exs-focus_enable"><code>exs.focus_enable(value)</code><span>#72</span></a></dt><dd>After set_manual(1), pass 1 to activate adjustment for the current zoom. Pass 0 to release adjustment before shoot().</dd></div><div class="xl-entry"><dt><a id="exs-focus_active" data-call="focus_active" href="#exs-focus_active"><code>exs.focus_active()</code><span>#43</span></a></dt><dd>Read whether manual adjustment is active. Enabling the menu mode alone does not activate it.</dd></div><div class="xl-entry"><dt><a id="exs-position" data-call="position" href="#exs-position"><code>exs.position()</code><span>#9</span></a></dt><dd>Current lens position code. Check it after a move.</dd></div><div class="xl-entry"><dt><a id="exs-focus_low" data-call="focus_low" href="#exs-focus_low"><code>exs.focus_low()</code><span>#41</span></a></dt><dd>Lower bound for the active zoom and focus range. Read after successful activation.</dd></div><div class="xl-entry"><dt><a id="exs-focus_high" data-call="focus_high" href="#exs-focus_high"><code>exs.focus_high()</code><span>#42</span></a></dt><dd>Upper bound for the active zoom and focus range. Both bounds are inclusive.</dd></div><div class="xl-entry"><dt><a id="exs-focus_move" data-call="focus_move" href="#exs-focus_move"><code>exs.focus_move(position)</code><span>#71</span></a></dt><dd>Request an absolute lens position in the active range. The script yields while the lens worker is busy. Invalid positions or a lens fault stop execution.</dd></div><div class="xl-entry"><dt><a id="exs-focus_store" data-call="focus_store" href="#exs-focus_store"><code>exs.focus_store(value)</code><span>#73</span></a></dt><dd>Pass 1 to remember the current position at this zoom, or 0 to clear it.</dd></div><div class="xl-entry"><dt><a id="exs-focus_saved" data-call="focus_saved" href="#exs-focus_saved"><code>exs.focus_saved()</code><span>#44</span></a></dt><dd>Read the remembered position code. Zero means no stored position.</dd></div></dl></div><div class="xl-group" id="group-4"><h3>Focus aids and display</h3><p>These settings use the same choices as the camera menus. Changing a focus aid does not initiate a focus move.</p><dl><div class="xl-entry"><dt><a id="exs-coarse" data-call="coarse" href="#exs-coarse"><code>exs.coarse()</code><span>#26</span></a><a id="exs-set_coarse" data-call="set_coarse" href="#exs-set_coarse"><code>exs.set_coarse(value)</code><span>#59</span></a></dt><dd>Manual focus step. 0 fine, 1 coarse.</dd></div><div class="xl-entry"><dt><a id="exs-magnify" data-call="magnify" href="#exs-magnify"><code>exs.magnify()</code><span>#27</span></a><a id="exs-set_magnify" data-call="set_magnify" href="#exs-set_magnify"><code>exs.set_magnify(value)</code><span>#60</span></a></dt><dd>Manual focus preview. 0 off, 1 for 1.5×, 2 for 2×, 3 for 3×.</dd></div><div class="xl-entry"><dt><a id="exs-peaking" data-call="peaking" href="#exs-peaking"><code>exs.peaking()</code><span>#28</span></a><a id="exs-set_peaking" data-call="set_peaking" href="#exs-set_peaking"><code>exs.set_peaking(value)</code><span>#61</span></a></dt><dd>Edge highlighting. 0 off, 1 low, 2 high.</dd></div><div class="xl-entry"><dt><a id="exs-color" data-call="color" href="#exs-color"><code>exs.color()</code><span>#29</span></a><a id="exs-set_color" data-call="set_color" href="#exs-set_color"><code>exs.set_color(value)</code><span>#62</span></a></dt><dd>Peaking colour. 0 white or 1 red.</dd></div><div class="xl-entry"><dt><a id="exs-area" data-call="area" href="#exs-area"><code>exs.area()</code><span>#30</span></a><a id="exs-set_area" data-call="set_area" href="#exs-set_area"><code>exs.set_area(value)</code><span>#63</span></a></dt><dd>Peaking area. 0 low, 1 medium, 2 high.</dd></div><div class="xl-entry"><dt><a id="exs-density" data-call="density" href="#exs-density"><code>exs.density()</code><span>#31</span></a><a id="exs-set_density" data-call="set_density" href="#exs-set_density"><code>exs.set_density(value)</code><span>#64</span></a></dt><dd>Peaking density. 0 default, 1 for 20%, 2 for 50%, 3 for 75%, 4 for 100%.</dd></div><div class="xl-entry"><dt><a id="exs-theme" data-call="theme" href="#exs-theme"><code>exs.theme()</code><span>#32</span></a><a id="exs-set_theme" data-call="set_theme" href="#exs-set_theme"><code>exs.set_theme(value)</code><span>#65</span></a></dt><dd>EXSGUI panel. 0 dark, 1 light.</dd></div><div class="xl-entry"><dt><a id="exs-stop_rows" data-call="stop_rows" href="#exs-stop_rows"><code>exs.stop_rows()</code><span>#33</span></a><a id="exs-set_stop_rows" data-call="set_stop_rows" href="#exs-set_stop_rows"><code>exs.set_stop_rows(value)</code><span>#66</span></a></dt><dd>At the end of a menu list, 0 wraps and 1 stops.</dd></div><div class="xl-entry"><dt><a id="exs-recall" data-call="recall" href="#exs-recall"><code>exs.recall()</code><span>#34</span></a><a id="exs-set_recall" data-call="set_recall" href="#exs-set_recall"><code>exs.set_recall(value)</code><span>#67</span></a></dt><dd>Reopen EXSGUI at 0 for Home or 1 for the last page.</dd></div><div class="xl-entry"><dt><a id="exs-print" data-call="print" href="#exs-print"><code>exs.print(number)</code><span>#75</span></a></dt><dd>Store one integer for the Scripts footer. Each call replaces the previous output. Highlight RUN after the script finishes.</dd></div></dl></div><div class="xl-group" id="group-5"><h3>Rear Flash shortcuts</h3><p>For each binding use 0 None, 1 RAW, 2 EXSGUI, 3 Olympus ISO, 4 RAW+JPEG or 5 EXSpark ISO. Keep one way to open EXSGUI. If none remains, hold Flash for three seconds.</p><dl><div class="xl-entry"><dt><a id="exs-flash_tap" data-call="flash_tap" href="#exs-flash_tap"><code>exs.flash_tap()</code><span>#35</span></a><a id="exs-set_flash_tap" data-call="set_flash_tap" href="#exs-set_flash_tap"><code>exs.set_flash_tap(value)</code><span>#68</span></a></dt><dd>Rear Flash single tap action.</dd></div><div class="xl-entry"><dt><a id="exs-flash_double" data-call="flash_double" href="#exs-flash_double"><code>exs.flash_double()</code><span>#36</span></a><a id="exs-set_flash_double" data-call="set_flash_double" href="#exs-set_flash_double"><code>exs.set_flash_double(value)</code><span>#69</span></a></dt><dd>Rear Flash double tap action. An assigned double tap delays the single tap decision.</dd></div><div class="xl-entry"><dt><a id="exs-flash_hold" data-call="flash_hold" href="#exs-flash_hold"><code>exs.flash_hold()</code><span>#37</span></a><a id="exs-set_flash_hold" data-call="set_flash_hold" href="#exs-set_flash_hold"><code>exs.set_flash_hold(value)</code><span>#70</span></a></dt><dd>Rear Flash hold action. The default opens EXSGUI.</dd></div></dl></div><div class="xl-group" id="group-6"><h3>Camera and memory</h3><p>These values describe the current execution context. No optional memory is granted on V3.0.</p><dl><div class="xl-entry"><dt><a id="exs-hal" data-call="hal" href="#exs-hal"><code>exs.hal()</code><span>#1</span></a></dt><dd>HAL version. V1.3 returns 259.</dd></div><div class="xl-entry"><dt><a id="exs-model" data-call="model" href="#exs-model"><code>exs.model()</code><span>#2</span></a></dt><dd>Camera ID. The C-720UZ returns 2.</dd></div><div class="xl-entry"><dt><a id="exs-caps" data-call="caps" href="#exs-caps"><code>exs.caps()</code><span>#3</span></a></dt><dd>Firmware feature mask. V3.0 returns 2015.</dd></div><div class="xl-entry"><dt><a id="exs-ram" data-call="ram" href="#exs-ram"><code>exs.ram()</code><span>#4</span></a></dt><dd>Data budget granted to this script in bytes, including stack and variables. This is not a free-memory counter.</dd></div><div class="xl-entry"><dt><a id="exs-workspace" data-call="workspace" href="#exs-workspace"><code>exs.workspace()</code><span>#76</span></a></dt><dd>Number of optional scratch bytes currently granted.</dd></div><div class="xl-entry"><dt><a id="exs-cache" data-call="cache" href="#exs-cache"><code>exs.cache()</code><span>#78</span></a></dt><dd>Number of optional code cache bytes currently granted.</dd></div><div class="xl-entry"><dt><a id="exs-generation" data-call="generation" href="#exs-generation"><code>exs.generation()</code><span>#77</span></a></dt><dd>Identity of the current optional grant. Zero means no grant. Invalidate cached values if the identity changes.</dd></div><div class="xl-entry"><dt><a id="exs-scratch_read" data-call="scratch_read" href="#exs-scratch_read"><code>exs.scratch_read(index)</code><span>#79</span></a></dt><dd>Read a zero-based scratch word. Returns nil when the index is outside the grant or the grant expires.</dd></div><div class="xl-entry"><dt><a id="exs-scratch_write" data-call="scratch_write" href="#exs-scratch_write"><code>exs.scratch_write(index, value)</code><span>#80</span></a></dt><dd>Write an integer to a zero-based scratch word. Returns true on success and false on denial or revocation.</dd></div></dl></div></div>
+<h2 id="errors">Status and troubleshooting</h2>
+<p>Reopen <strong>Scripts</strong> and highlight <strong>RUN</strong>. The footer shows the most recent printed integer or, for some errors, the source line. A printed value can hide the line. Line numbers stop increasing at 65,535.</p>
+<table>
+<thead>
+<tr>
+<th>Display</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>READY</td>
+<td>Choose one script with OK, then press OK on RUN.</td>
+</tr>
+<tr>
+<td>DONE</td>
+<td>The script finished. TEST should show OUTPUT 55.</td>
+</tr>
+<tr>
+<td>BLOCKED</td>
+<td>First turn <strong>Display → PC Link</strong> off. Unplugging USB leaves the saved switch on. Check SELECTED, lower the flash, release the shutter and wait for focus and storage activity to finish. For shooting, turn off Bulb and active manual adjustment.</td>
+</tr>
+<tr>
+<td>NO XL3 FILES</td>
+<td>Check the root SCRIPTS folder, short filenames, compiled extension and directory limit.</td>
+</tr>
+<tr>
+<td>READ ERROR or READ ERR</td>
+<td>Check the card and copy a fresh compiled file. The program may be incomplete or damaged.</td>
+</tr>
+<tr>
+<td>NEEDS HAL</td>
+<td>Check the firmware, Core and the required service names.</td>
+</tr>
+<tr>
+<td>RAM LIMIT</td>
+<td>Reduce array sizes, variables or recursion depth. Check the requested budget.</td>
+</tr>
+<tr>
+<td>BAD CODE</td>
+<td>Recompile the source. Check array bounds, argument values, division by zero and arithmetic overflow.</td>
+</tr>
+<tr>
+<td>STOPPED</td>
+<td>A key, mode change or loss of the shooting context interrupted execution. Check any settings that were due to be restored.</td>
+</tr>
+<tr>
+<td>TIMEOUT or SHOT ERR</td>
+<td>Let the camera finish writing and check the card before repeating a shot. Check free space. For long calculations, yield with a positive sleep.</td>
+</tr>
+</tbody>
+</table>
+<p>For a missing Scripts tab, check <a href="install-olympus-c720uz.html">firmware installation</a> and <a href="exspark-core.html">Core compatibility</a>. Firmware V2.1 can use Core V1.6, but the EXSLUA3 engine requires V3.0.</p></main>
+  <aside>
+    <section>
+      <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
+      <div class="news">
+        <time>1 Jan 2027</time>
+        <a href="olympus-c720uz-raw.html">C-720UZ firmware V3.0</a>
+        <p>EXSLUA3 scripts, interval shooting and ISO bracketing.</p>
+        <time>1 Jan 2027</time>
+        <a href="rawspark.html">RAWSpark V0.6.1</a>
+        <p>C-720UZ RAW EXIF and ISO 64 highlight correction.</p>
+        <time>30 Dec 2026</time>
+        <a href="konica-minolta-dimage-z2-raw.html">DiMAGE Z2 firmware V1.1</a>
+        <p>Viewfinder support and new display controls.</p>
+      </div>
+      <a class="more" href="downloads.html">Downloads and checksums →</a>
+    </section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V3.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c720uz-exslua3.html">C-720UZ EXSLUA3 scripting</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+  </aside>
+</div>
+<dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<dialog id="download-warning" aria-labelledby="download-title" aria-describedby="firmware-risk warranty">
+  <h2 id="download-title">Firmware safety notice</h2>
+  <div id="selected-file"></div>
+  <p id="firmware-risk">EXSpark installs custom firmware. <strong>An unsuitable power supply, a power interruption or a mismatch with the camera model or original firmware version can brick the camera</strong>, leaving it permanently unusable.</p>
+  <p><strong>Every EXSpark firmware release was tested on a physical camera before publication.</strong> Installation still requires a compatible camera, the correct firmware version and a stable power source.</p>
+  <p id="warranty">EXSpark is provided as is, without any warranty, express or implied. <strong>EXSpark is not responsible for any damage or data loss resulting from installation or use.</strong></p>
+  <label><input id="understand" type="checkbox" autocomplete="off"> I understand</label>
+  <div class="actions">
+    <button type="button" id="cancel-download" autofocus>Cancel</button>
+    <button type="button" id="confirm-download" disabled>Download ↓</button>
+  </div>
+</dialog>
+<noscript><p class="wrap">Enable JavaScript to review the firmware warning and download files.</p></noscript>
+<footer class="wrap">EXSpark Wiki &nbsp; · &nbsp; <a href="supported-cameras.html">Supported Cameras</a> &nbsp; · &nbsp; <a href="downloads.html">Downloads and checksums</a></footer>
+</body>
+</html>

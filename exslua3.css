@@ -1,0 +1,36 @@
+.xl-screens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}
+.xl-screens figure{margin:0}
+.xl-screens img{width:100%;border-radius:5px;border:1px solid var(--line);image-rendering:pixelated}
+.xl-screens figcaption{font-size:14px;color:var(--muted);margin-top:7px}
+.xl-screens strong{color:var(--ink)}
+.xl-search:not([hidden]){display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+.xl-search label{font-weight:600}
+#xl-query{flex:1 1 190px;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:7px 10px;border-radius:4px}
+#xl-query::placeholder{color:var(--muted)}
+#xl-query:focus-visible{outline:2px solid var(--link)}
+#xl-total{font-size:14px;color:var(--muted)}
+#xl-reset,.xl-copy{color:var(--link);font-size:14px;font-weight:600}
+.xl-jumps{display:flex;flex-wrap:wrap;column-gap:18px;row-gap:5px;font-size:14px;margin:14px 0 30px}
+.xl-group,.xl-entry a{scroll-margin-top:15px}
+.xl-group h3{margin:30px 0 8px;font-size:20px}
+.xl-group p{margin:8px 0 12px;color:var(--muted);font-size:16px}
+.xl-entry{display:grid;grid-template-columns:minmax(265px,41%) 1fr;gap:14px;border-top:1px solid var(--line);padding:13px 0;font-size:15px}
+.xl-entry dt a{display:flex;align-items:baseline;gap:6px;justify-content:space-between}
+.xl-entry dt a+a{margin-top:6px}
+.xl-entry span{font-size:12px;color:var(--muted);font-weight:400}
+.xl-entry dd{margin:0}
+.xl-entry a:target code{outline:2px solid var(--link)}
+#catalog [hidden]{display:none}
+.xl-snippet{margin:14px 0 22px;background:var(--bg);border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.xl-snippet>div{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-bottom:1px solid var(--line);font-size:13px;font-weight:600;letter-spacing:.03em;color:var(--muted)}
+.xl-snippet pre{margin:0;border-radius:0}
+.xl-snippet code{padding:0}
+body[data-page="exslua3"] main h2{border-top:1px solid var(--line);padding-top:23px;margin-top:32px}
+body[data-page="exslua3"] td{overflow-wrap:anywhere}
+body[data-page="exslua3"] td:first-child{min-width:105px}
+@media(max-width:720px){
+.xl-screens,.xl-entry{grid-template-columns:1fr}
+.xl-entry{gap:7px}
+.xl-search label{width:100%}
+.xl-snippet code,.xl-snippet pre{font-size:13px}
+}

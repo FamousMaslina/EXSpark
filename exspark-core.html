@@ -60,7 +60,7 @@ try {
   <button id="random" title="Random page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h3c6 0 7 12 13 12h4l-3-3m3 3-3 3M2 18h3q2 0 4-3M14 9q2-3 4-3h4l-3-3m3 3-3 3"/></svg>Random page</button>
 </div></nav>
 <div class="wrap columns">
-  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="firmware.html">Firmware</a></div><h1>EXSpark Core</h1><details class="contents"><summary>On this page</summary><a href="#one-core-three-architectures">One Core, three architectures</a><a href="#under-the-hood">Under the hood</a><a href="#ram-and-nor-code-space">RAM and NOR code space</a></details><p>We recommend Core V1.5.1. It passed on-camera tests across all three supported models. When upgrading a compatible Olympus installation, back up and replace only <code>EXSPARK/CORE/CORE.BIN</code>. Keep the launcher, scripts, preferences and RAW slots. Z2 firmware and Z2PREF files belong on the Z2 SD card.</p><table>
+  <main id="content"><div class="crumb"><a href="index.html">Home</a> / <a href="firmware.html">Firmware</a></div><h1>EXSpark Core</h1><details class="contents"><summary>On this page</summary><a href="#one-core-three-architectures">One Core, three architectures</a><a href="#under-the-hood">Under the hood</a><a href="#ram-and-nor-code-space">RAM and NOR code space</a></details><p><strong>Core V1.6 works with C-720UZ V3.0 and V2.1, DiMAGE Z2 V1.0 and V1.1, and C-2 / D-230 V3.3.</strong> Core V1.6 ran on all three cameras with C-720UZ V3.0, DiMAGE Z2 V1.1 and C-2 V3.3. Z2 V1.0 also passed the menu and settings checks in emulation.</p><p>Back up and replace only <code>EXSPARK/CORE/CORE.BIN</code> for a Core update. Preserve your launchers, settings, recipes, scripts, RAW slots and pictures.</p><table>
 <thead>
 <tr>
 <th></th>
@@ -73,7 +73,7 @@ try {
 <tr>
 <td>Firmware</td>
 <td><a href="downloads.html"><strong>V1.1</strong></a></td>
-<td><a href="downloads.html"><strong>V2.1</strong></a></td>
+<td><a href="downloads.html"><strong>V3.0</strong></a></td>
 <td><a href="downloads.html"><strong>V3.3</strong></a></td>
 </tr>
 <tr>
@@ -85,14 +85,14 @@ try {
 <tr>
 <td>Hardware abstraction layer</td>
 <td>HAL V1.2 · ARM</td>
-<td>HAL V1.2 · ST20</td>
+<td>HAL V1.3 · ST20</td>
 <td>HAL V1.1 · SPARC</td>
 </tr>
 <tr>
 <td><strong>Compatible Core</strong></td>
-<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.5</strong></button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.5.1</strong></button></td>
-<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.4</strong></button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.4.1</strong></button> (V2.0 menu)<br><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.5</strong></button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.5.1</strong></button> (full menu)</td>
-<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.4.1</strong></button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.5</strong></button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.5.1</strong></button></td>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.5</strong></button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.5.1</strong></button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v3.0/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.6</strong></button></td>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v3.0/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.6</strong></button> for Scripts<br>V1.5 and V1.5.1 for the V2.1 menu</td>
+<td><button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/fw-v3.3-core-v1.4.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.4.1</strong></button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/z2-fw-v1.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.5</strong></button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.1/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.5.1</strong></button> · <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v3.0/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning"><strong>V1.6</strong></button></td>
 </tr>
 <tr>
 <td>Still capture</td>
@@ -103,28 +103,28 @@ try {
 <tr>
 <td>EXSGUI</td>
 <td>Five tabs on the rear LCD and in the electronic viewfinder</td>
-<td>Six tabs in live view</td>
+<td>Seven tabs in live view</td>
 <td>Six tabs in playback</td>
 </tr>
 <tr>
 <td>Highlights</td>
 <td>ISO 50–800, Quick ISO, live EV meter, <a href="konica-minolta-dimage-z2-raw.html">AF labels</a> and a seven-level battery display</td>
-<td>ISO 80–1800, Auto ISO limits, RAW EXIF and focus peaking</td>
+<td><a href="olympus-c720uz-exslua3.html">EXSLUA3</a>, ISO 80–1800, RAW EXIF and focus peaking</td>
 <td>ISO 100–1600, manual exposure and focus, film recipes and Lua scripts</td>
 </tr>
 <tr>
-<td><strong>Core V1.5.1 verified on camera</strong></td>
-<td>✅ Yes!</td>
-<td>✅ Yes!</td>
-<td>✅ Yes!</td>
+<td><strong>Core V1.6 on camera</strong></td>
+<td>Confirmed on V1.1</td>
+<td>Confirmed on V3.0</td>
+<td>Confirmed on V3.3</td>
 </tr>
 </tbody>
 </table>
 <h2 id="one-core-three-architectures">One Core, three architectures</h2>
-<p><strong>Core V1.5.1</strong> contains the programs for all three cameras in a single <code>CORE.BIN</code> file. Each camera reads its own section of the EXC5 file. The DiMAGE Z2 and C-720 Ultra Zoom interpret menu programs in firmware. The C-2 / D-230 loads native code banks.</p>
-<p>The <strong>hardware abstraction layer (HAL)</strong> connects Core to the camera’s buttons, display, exposure controls and storage. The C-720UZ and DiMAGE Z2 use HAL V1.2. The C-2 / D-230 uses HAL V1.1. The Z2 menu still displays V1.5 with Core V1.5.1.</p>
-<p>On the C-720UZ, firmware V2.0 reads the older menu from Core V1.5 and V1.5.1, so the controls stay the same as with V1.4 and V1.4.1. Auto ISO limits, the RAW EXIF switch and PC Link require firmware V2.1 with Core V1.5 or V1.5.1.</p>
-<p>The DiMAGE Z2 supports Core V1.5.1 on both V1.0 and V1.1. Upgrading Core alone does not require a firmware flash.</p>
+<p><strong>Core V1.6</strong> contains the programs for all three cameras in a single <code>CORE.BIN</code> file. Each camera reads its own section of the EXC5 file. The DiMAGE Z2 and C-720 Ultra Zoom interpret menu programs in firmware. The C-2 / D-230 loads native code banks.</p>
+<p>The hardware abstraction layer (HAL) connects scripts and menus to the camera. The C-720UZ uses HAL V1.3 with firmware V3.0. The DiMAGE Z2 uses HAL V1.2 and the C-2 uses HAL V1.1. The Z2 keeps its original V1.5 menu label with Core V1.6.</p>
+<p>Core V1.6 also works on C-720UZ V3.0 with the six-tab menu. The seventh tab and EXSLUA3 require both firmware V3.0 and Core V1.6. See <a href="olympus-c720uz-exslua3.html">C-720UZ EXSLUA3 scripting</a> for the language and service list.</p>
+<p>On C-2 V3.3, keep using <a href="olympus-c2-lua-scripting.html">EXSLUA2</a>. The Z2 has no script menu.</p><p>For an older C-720UZ V2.0 installation, the original <button type="button" class="file-link" disabled data-download="https://github.com/FamousMaslina/EXSpark/releases/download/c720uz-fw-v2.0/CORE.BIN" aria-haspopup="dialog" aria-controls="download-warning">Core V1.4</button> remains available.</p>
 <h2 id="under-the-hood">Under the hood</h2>
 <table>
 <thead>
@@ -168,7 +168,7 @@ try {
 <tr>
 <th>Headroom in these builds</th>
 <th>DiMAGE Z2 V1.1</th>
-<th>C-720 Ultra Zoom V2.1</th>
+<th>C-720 Ultra Zoom V3.0</th>
 <th>C-2 / D-230 V3.3</th>
 </tr>
 </thead>
@@ -194,13 +194,13 @@ try {
 <tr>
 <td>Firmware code space in NOR</td>
 <td><strong>4,040 bytes</strong> left under the update image size limit</td>
-<td><strong>1,746 bytes</strong> contiguous in the 64 KiB extension</td>
+<td><strong>52,843 bytes</strong> contiguous in the first two 64 KiB extension sectors</td>
 <td><strong>2,915 bytes</strong> across 18 regions. The largest gap is <strong>380 bytes</strong>.</td>
 </tr>
 </tbody>
 </table>
 <p>The DiMAGE Z2 menu uses 994 bytes. The V1.1 firmware extension uses 15,760 of the 19,800 bytes available under the image size limit. The Z2 and C-720UZ release their live-view reservations for review and playback. Both keep persistent state outside that space. Exclusive access to the Z2 reservation remains unverified.</p>
-<p>The C-2 reserves 55 KiB for the native Core image, 100 KiB for display storage and 32 KiB for the monitor. The C-720UZ menu cache sits inside the fixed USER area. The figures exclude BOOT, calibration data, updater code and unverified memory.</p>
+<p>The C-2 reserves 55 KiB for the native Core image, 100 KiB for display storage and 32 KiB for the monitor. The C-720UZ reads scripts from the card and uses up to 3,072 bytes of fixed RAM for variables and execution. The live-view MiB stays unused. The figures exclude BOOT, calibration data, updater code and unverified memory.</p>
 <p>EXS-Harness emulates selected routines from all three cameras and parts of EXSpark. It supports menu rendering, button replay, storage and allocation tests. Physical cameras provide the final check.</p>
 </main>
   <aside>
@@ -208,8 +208,8 @@ try {
       <h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>Latest updates</h2>
       <div class="news">
         <time>1 Jan 2027</time>
-        <a href="olympus-c720uz-raw.html">C-720UZ firmware V2.1</a>
-        <p>ISO 80, Auto ISO limits and RAW EXIF.</p>
+        <a href="olympus-c720uz-raw.html">C-720UZ firmware V3.0</a>
+        <p>EXSLUA3 scripts, interval shooting and ISO bracketing.</p>
         <time>1 Jan 2027</time>
         <a href="rawspark.html">RAWSpark V0.6.1</a>
         <p>C-720UZ RAW EXIF and ISO 64 highlight correction.</p>
@@ -219,7 +219,7 @@ try {
       </div>
       <a class="more" href="downloads.html">Downloads and checksums →</a>
     </section>
-    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V2.1</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
+    <section><h2><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Wiki index</h2><div id="index"><a href="olympus-c2-d230-raw.html">Olympus C-2 / D-230</a><a href="olympus-c720uz-raw.html">Olympus C-720UZ</a><a href="konica-minolta-dimage-z2-raw.html">Konica Minolta DiMAGE Z2</a><a href="getting-started.html">Getting started</a><a href="install-olympus-c2-d230.html">Install C-2 / D-230 V3.3</a><a href="install-olympus-c720uz.html">Install C-720UZ V3.0</a><a href="install-konica-minolta-dimage-z2.html">Install DiMAGE Z2 V1.1</a><a href="downloads.html">Downloads and checksums</a><a href="exspark-core.html">EXSpark Core</a><a href="raw-to-dng.html">RAW to DNG</a><a href="lightroom-ai-denoise.html">Lightroom AI Denoise</a><a href="rawspark.html">RAWSpark</a><a href="olympus-c720uz-usb-monitor.html">C-720UZ USB monitor</a><a href="olympus-c720uz-exslua3.html">C-720UZ EXSLUA3 scripting</a><a href="olympus-c2-lua-scripting.html">C-2 Lua scripting</a></div></section>
   </aside>
 </div>
 <dialog id="photo-preview" aria-label="Image preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
